@@ -1,27 +1,33 @@
 {
- "generated": "2026-11-27T13:53:02.744833-08:00",
+ "generated": "2026-11-28T12:49:45.052732-08:00",
  "ai": true,
  "ai_status": {
   "state": "ok",
   "detail": "gemini-3.5-flash-lite"
  },
- "overview": "Today's briefing covers key national and international developments, including Supreme Court rulings and ongoing conflicts, alongside regional updates that impact local communities. In commercial real estate, tight supply and rising interest rates remain primary drivers shaping project financing and development challenges. Meanwhile, local developments highlight important transparency measures for county government in Kauai and community efforts regarding housing and travel adjustments. Readers can review specific updates across the general, commercial real estate, San Francisco, and Hawaii sections below.",
+ "overview": "Global developments include military strikes in Myanmar and escalating deep-strike campaigns by Ukraine. In local news, the National Weather Service issued a high surf advisory for the east shores of Kauai and neighboring islands, while the Kauai County Council made written testimony accessible online. Meanwhile, San Francisco apartment hunters and property managers are increasingly utilizing AI agents to navigate the competitive rental market, and an SFPD vehicle crash caused major damage to a Mission district bar.",
  "sections": [
   {
    "key": "general",
    "title": "Top news",
    "items": [
     {
-     "title": "Quebec Can Keep Its Ban on Religious Symbols, Canada’s Top Court Rules",
-     "summary": "Canada's Supreme Court upheld Quebec's ban on religious symbols for public servants, backing the province's use of a constitutional override.",
-     "url": "https://www.nytimes.com/2026/11/27/world/canada/canada-supreme-court-quebec-religion-bill-21.html",
+     "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
+     "summary": "Ukraine has scaled up deep strikes targeting Russia's war machine of fuel, weapons, and money, despite criticism from the Trump administration.",
+     "url": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
      "source": "NYT"
     },
     {
-     "title": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
-     "summary": "Ukraine faces another punishing and weary winter of war with no clear sign of an end in sight.",
-     "url": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss",
+     "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+     "summary": "Myanmar's military government carried out air strikes that killed dozens of civilians at a wedding venue and school.",
+     "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
      "source": "BBC"
+    },
+    {
+     "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
+     "summary": "U.N. climate talks collapsed after failing to reach an agreement on whether to mention fossil fuels in the final proposal.",
+     "url": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
+     "source": "NPR"
     }
    ]
   },
@@ -30,9 +36,9 @@
    "title": "Commercial real estate",
    "items": [
     {
-     "title": "In Long Island Real Estate in 2027, Tight Supply Will Be a Key Driver",
-     "summary": "As 2027 approaches, tight supply, higher interest rates, and tighter lending standards will be key drivers and pressures for Long Island real estate development.",
-     "url": "https://commercialobserver.com/2026/11/long-island-real-estate-2027-drivers/",
+     "title": "This Holiday Season, New York City Retail’s Split Recovery Reaches a Critical Point",
+     "summary": "New York City's retail sector is experiencing a split recovery near the finish line of the holiday season, balancing two distinct market extremes.",
+     "url": "https://commercialobserver.com/2026/11/new-york-city-retail-split-recovery-vacancies/",
      "source": "Commercial Observer"
     }
    ]
@@ -40,65 +46,57 @@
   {
    "key": "sf",
    "title": "San Francisco",
-   "items": []
+   "items": [
+    {
+     "title": "You thought the SF apartment hunt sucked already. Now you’re up against an AI agent",
+     "summary": "San Francisco renters are deploying AI bots to search for apartments, while property managers use them to schedule tours.",
+     "url": "https://sfstandard.com/2026/11/28/ai-agents-sf-apartment-hunt/",
+     "source": "SF Standard"
+    },
+    {
+     "title": "SFPD vehicle slams into Mission restaurant, causing major damage",
+     "summary": "An SFPD vehicle crashed into a Mission district restaurant, causing major damage and forcing the business to close indefinitely.",
+     "url": "https://sfstandard.com/2026/11/27/sfpd-vehicle-crash-sycamore-mission/",
+     "source": "SF Standard"
+    }
+   ]
   },
   {
    "key": "hawaii",
    "title": "Hawaii",
    "items": [
     {
+     "title": "High surf advisory covers east shores of most Hawaiian islands",
+     "summary": "The National Weather Service has issued a high surf advisory covering the east shores of Kauai, Oahu, Maui, Molokai, and the Big Island.",
+     "url": "https://www.staradvertiser.com/2026/11/28/breaking-news/high-surf-advisory-covers-east-shores-of-most-hawaiian-islands/",
+     "source": "Star-Advertiser"
+    },
+    {
      "title": "Kaua‘i County Council Now Posts Written Testimony Online",
-     "summary": "The Kaua‘i County Council now posts written testimony online so the public can view records without submitting requests.",
+     "summary": "The Kaua‘i County Council now posts written testimony online for public viewing without requiring formal records requests.",
      "url": "https://www.civilbeat.org/2026/11/kauai-county-council-now-posts-written-testimony-online/",
      "source": "Civil Beat"
     },
     {
-     "title": "The show will go on for Hawaii marching band at Macy’s parade",
-     "summary": "The Na Koa Alii Hawaii All-State Marching Band overcame unexpected parade delays with heavy donations and airline support to cover costs.",
-     "url": "https://www.staradvertiser.com/2026/11/27/hawaii-news/the-show-will-go-on-for-hawaii-marching-band-at-macys-parade/",
+     "title": "Hawaii island teacher performs experiments during zero-G flight in France",
+     "summary": "A Hawaii island teacher conducted scientific research experiments in zero-gravity aboard a parabolic aircraft in France.",
+     "url": "https://www.staradvertiser.com/2026/11/28/hawaii-news/big-island-teacher-performs-experiments-during-zero-g-flight-in-france/",
      "source": "Star-Advertiser"
     }
    ]
   }
  ],
  "sports": {
-  "date": "20261127",
+  "date": "20261128",
   "nba": {
-   "count": 11,
-   "warriors": [
-    {
-     "matchup": "Warriors at Trail Blazers",
-     "time": "6:30 PM",
-     "network": "KUNP 16, BlazerVision",
-     "state": "pre"
-    }
-   ],
-   "national": [
-    {
-     "matchup": "Heat at Knicks",
-     "time": "4:00 PM",
-     "network": "Prime Video",
-     "state": "pre"
-    },
-    {
-     "matchup": "Lakers at Spurs",
-     "time": "6:30 PM",
-     "network": "Prime Video",
-     "state": "pre"
-    }
-   ]
+   "count": 5,
+   "warriors": [],
+   "national": []
   },
   "nfl": {
-   "count": 1,
+   "count": 0,
    "primetime": [],
-   "all": [
-    {
-     "matchup": "Broncos at Steelers",
-     "time": "12:00 PM",
-     "network": "Prime Video",
-     "state": "in"
-    }
-   ]
+   "all": []
   },
   "golf": {
    "none": false,
@@ -110,19 +108,19 @@
   }
  },
  "wiki": {
-  "title": "1909 Chinese provincial elections",
-  "url": "https://en.wikipedia.org/wiki/1909_Chinese_provincial_elections",
-  "extract": "The Qing dynasty held its first set of provincial assembly elections from February to June 1909. Following a lengthy period of political turmoil which included the failure of the 1898 Hundred Days' Reform and the 1899–1901 Boxer Rebellion, the constitutionalist movement gained approval from the imperial court and Empress Dowager Cixi. Seeing local self-governance as a first step towards constitutionalism, in 1907, the Qing Government approved the creation of provincial assemblies. The following year, an indirect election system was outlined to fill these assemblies. They were held in 21 of the country's 22 provinces; Xinjiang elections were postponed due to low rates of literacy in Chinese. Suffrage and candidacy were limited to a small population of wealthy men, most of whom were members of the scholar-gentry. Public attitudes towards the elections were generally apathetic, and corruption, fraud, and vote buying were common across the country. Turnout greatly varied between provinces and regions, but was generally low.",
+  "title": "Indiana-class battleship",
+  "url": "https://en.wikipedia.org/wiki/Indiana-class_battleship",
+  "extract": "The Indiana class was a class of three pre-dreadnought battleships launched in 1893. These were the first battleships built by the United States Navy comparable to contemporary European ships, such as the British HMS Hood. Authorized in 1890 and commissioned between November 1895 and April 1896, these were relatively small battleships with heavy armor and ordnance that pioneered the use of an intermediate battery. Specifically intended for coastal defense, they were built with insufficient freeboard to deal well with the waves of the open ocean. The turrets lacked counterweights, and the main belt armor was placed too low to be effective under most conditions.",
   "otd": [
    {
-    "year": 2020,
-    "text": "Nuclear physicist Mohsen Fakhrizadeh, regarded as the chief of Iran's nuclear program, was assassinated, allegedly by Mossad.",
-    "url": "https://en.wikipedia.org/wiki/Mohsen_Fakhrizadeh"
+    "year": 2016,
+    "text": "LaMia Flight 2933 crashed near Medellín, Colombia, killing 71 people, many of whom were players from Chapecoense Football Club.",
+    "url": "https://en.wikipedia.org/wiki/LaMia_Flight_2933"
    },
    {
-    "year": 2009,
-    "text": "A bomb exploded under, and derailed, a Russian high-speed train travelling between Moscow and Saint Petersburg, killing 28 passengers.",
-    "url": "https://en.wikipedia.org/wiki/2009_Nevsky_Express_bombing"
+    "year": 1991,
+    "text": "Tropical Storm Zelda struck the Marshall Islands, leaving 6,000 residents homeless.",
+    "url": "https://en.wikipedia.org/wiki/Tropical_Storm_Zelda_(1991)"
    }
   ]
  },
