@@ -1,62 +1,55 @@
 {
- "generated": "2026-11-28T12:49:45.052732-08:00",
+ "generated": "2026-11-29T13:13:25.231793-08:00",
  "ai": true,
  "ai_status": {
   "state": "ok",
   "detail": "gemini-3.5-flash-lite"
  },
- "overview": "Global developments include military strikes in Myanmar and escalating deep-strike campaigns by Ukraine. In local news, the National Weather Service issued a high surf advisory for the east shores of Kauai and neighboring islands, while the Kauai County Council made written testimony accessible online. Meanwhile, San Francisco apartment hunters and property managers are increasingly utilizing AI agents to navigate the competitive rental market, and an SFPD vehicle crash caused major damage to a Mission district bar.",
+ "overview": "Global developments include rising gold prices fueling illegal mining and disease outbreaks, alongside ongoing travel disruptions and international political shifts. In San Francisco and the broader Bay Area, technology and artificial intelligence continue to reshape the housing hunt and local professional landscapes. Hawaii news features state and local government turmoil, including a harassment complaint splitting the Honolulu Ethics Commission.",
  "sections": [
   {
    "key": "general",
    "title": "Top news",
    "items": [
     {
-     "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
-     "summary": "Ukraine has scaled up deep strikes targeting Russia's war machine of fuel, weapons, and money, despite criticism from the Trump administration.",
-     "url": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
+     "title": "Record Gold Prices Are Fueling Deadly Disease Outbreaks",
+     "summary": "Record-breaking demand for gold has fueled a boom in illegal mining, turning the mines into incubators for deadly diseases.",
+     "url": "https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html",
      "source": "NYT"
     },
     {
-     "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-     "summary": "Myanmar's military government carried out air strikes that killed dozens of civilians at a wedding venue and school.",
-     "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC"
+     "title": "Storms expected to affect travel for some as millions head home after Thanksgiving",
+     "summary": "Stormy weather is expected to impact travel for millions heading home after the Thanksgiving holiday weekend.",
+     "url": "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather",
+     "source": "NPR"
     },
     {
-     "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
-     "summary": "U.N. climate talks collapsed after failing to reach an agreement on whether to mention fossil fuels in the final proposal.",
-     "url": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
-     "source": "NPR"
+     "title": "Switzerland votes to ease strict arms export rules",
+     "summary": "Switzerland voted to ease strict arms export rules, allowing sales to 36 Western countries even if they are at war.",
+     "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC"
     }
    ]
   },
   {
    "key": "cre",
    "title": "Commercial real estate",
-   "items": [
-    {
-     "title": "This Holiday Season, New York City Retail’s Split Recovery Reaches a Critical Point",
-     "summary": "New York City's retail sector is experiencing a split recovery near the finish line of the holiday season, balancing two distinct market extremes.",
-     "url": "https://commercialobserver.com/2026/11/new-york-city-retail-split-recovery-vacancies/",
-     "source": "Commercial Observer"
-    }
-   ]
+   "items": []
   },
   {
    "key": "sf",
    "title": "San Francisco",
    "items": [
     {
-     "title": "You thought the SF apartment hunt sucked already. Now you’re up against an AI agent",
-     "summary": "San Francisco renters are deploying AI bots to search for apartments, while property managers use them to schedule tours.",
-     "url": "https://sfstandard.com/2026/11/28/ai-agents-sf-apartment-hunt/",
+     "title": "SF’s AI boom is driving a shortage of elite private chefs",
+     "summary": "San Francisco's artificial intelligence boom is driving a shortage of elite private chefs as top-tier talent is quickly snapped up.",
+     "url": "https://sfstandard.com/2026/11/29/sf-private-chef-demand-shortage/",
      "source": "SF Standard"
     },
     {
-     "title": "SFPD vehicle slams into Mission restaurant, causing major damage",
-     "summary": "An SFPD vehicle crashed into a Mission district restaurant, causing major damage and forcing the business to close indefinitely.",
-     "url": "https://sfstandard.com/2026/11/27/sfpd-vehicle-crash-sycamore-mission/",
+     "title": "You thought the SF apartment hunt sucked already. Now you’re up against an AI agent",
+     "summary": "San Francisco renters are deploying automated bots to search for apartments while property managers use them to schedule tours.",
+     "url": "https://sfstandard.com/2026/11/28/ai-agents-sf-apartment-hunt/",
      "source": "SF Standard"
     }
    ]
@@ -66,36 +59,38 @@
    "title": "Hawaii",
    "items": [
     {
-     "title": "High surf advisory covers east shores of most Hawaiian islands",
-     "summary": "The National Weather Service has issued a high surf advisory covering the east shores of Kauai, Oahu, Maui, Molokai, and the Big Island.",
-     "url": "https://www.staradvertiser.com/2026/11/28/breaking-news/high-surf-advisory-covers-east-shores-of-most-hawaiian-islands/",
-     "source": "Star-Advertiser"
-    },
-    {
-     "title": "Kaua‘i County Council Now Posts Written Testimony Online",
-     "summary": "The Kaua‘i County Council now posts written testimony online for public viewing without requiring formal records requests.",
-     "url": "https://www.civilbeat.org/2026/11/kauai-county-council-now-posts-written-testimony-online/",
+     "title": "ʻGiant Boot On My Neck’: Turmoil Splits Honolulu Ethics Commission",
+     "summary": "A harassment complaint filed by the new executive director against the commission chair has split the Honolulu Ethics Commission amid a power struggle.",
+     "url": "https://www.civilbeat.org/2026/11/giant-boot-on-my-neck-turmoil-divides-honolulu-ethics-commission/",
      "source": "Civil Beat"
-    },
-    {
-     "title": "Hawaii island teacher performs experiments during zero-G flight in France",
-     "summary": "A Hawaii island teacher conducted scientific research experiments in zero-gravity aboard a parabolic aircraft in France.",
-     "url": "https://www.staradvertiser.com/2026/11/28/hawaii-news/big-island-teacher-performs-experiments-during-zero-g-flight-in-france/",
-     "source": "Star-Advertiser"
     }
    ]
   }
  ],
  "sports": {
-  "date": "20261128",
+  "date": "20261129",
   "nba": {
-   "count": 5,
-   "warriors": [],
+   "count": 10,
+   "warriors": [
+    {
+     "matchup": "Clippers at Warriors",
+     "time": "5:30 PM",
+     "network": "ClipperVision",
+     "state": "pre"
+    }
+   ],
    "national": []
   },
   "nfl": {
-   "count": 0,
-   "primetime": [],
+   "count": 10,
+   "primetime": [
+    {
+     "matchup": "Raiders at Browns",
+     "time": "5:20 PM",
+     "network": "NBC",
+     "state": "pre"
+    }
+   ],
    "all": []
   },
   "golf": {
@@ -108,19 +103,19 @@
   }
  },
  "wiki": {
-  "title": "Indiana-class battleship",
-  "url": "https://en.wikipedia.org/wiki/Indiana-class_battleship",
-  "extract": "The Indiana class was a class of three pre-dreadnought battleships launched in 1893. These were the first battleships built by the United States Navy comparable to contemporary European ships, such as the British HMS Hood. Authorized in 1890 and commissioned between November 1895 and April 1896, these were relatively small battleships with heavy armor and ordnance that pioneered the use of an intermediate battery. Specifically intended for coastal defense, they were built with insufficient freeboard to deal well with the waves of the open ocean. The turrets lacked counterweights, and the main belt armor was placed too low to be effective under most conditions.",
+  "title": "1927 World Snooker Championship",
+  "url": "https://en.wikipedia.org/wiki/1927_World_Snooker_Championship",
+  "extract": "The 1927 World Snooker Championship was a snooker tournament held at several venues in England from 29 November 1926 to 12 May 1927. At the time, it was titled the Professional Championship of Snooker, but it is now recognised as the inaugural edition of the World Snooker Championship. The impetus for the championship came from professional English billiards player Joe Davis and billiard hall manager Bill Camkin, who had both observed the growing popularity of snooker and proposed the event to the Billiards Association and Control Council. Ten players entered the competition, including most of the leading English billiards players. The two matches in the preliminary round were held at Thurston's Hall in London, and the semi-finals and final took place at Camkin's Hall in Birmingham. The players involved determined the venues for the quarter-finals, resulting in matches in London, Birmingham, Nottingham and Liverpool.",
   "otd": [
    {
-    "year": 2016,
-    "text": "LaMia Flight 2933 crashed near Medellín, Colombia, killing 71 people, many of whom were players from Chapecoense Football Club.",
-    "url": "https://en.wikipedia.org/wiki/LaMia_Flight_2933"
+    "year": 2012,
+    "text": "In resolution 67/19, the United Nations General Assembly voted to accord the status of a non-member observer state to Palestine.",
+    "url": "https://en.wikipedia.org/wiki/United_Nations_General_Assembly_resolution_67%2F19"
    },
    {
-    "year": 1991,
-    "text": "Tropical Storm Zelda struck the Marshall Islands, leaving 6,000 residents homeless.",
-    "url": "https://en.wikipedia.org/wiki/Tropical_Storm_Zelda_(1991)"
+    "year": 2007,
+    "text": "During their trial for the 2003 Oakwood mutiny, Philippine soldiers led by Senator Antonio Trillanes mutinied and seized a conference room at The Peninsula Manila in Makati.",
+    "url": "https://en.wikipedia.org/wiki/Oakwood_mutiny"
    }
   ]
  },
