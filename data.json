@@ -1,26 +1,32 @@
 {
- "generated": "2026-11-30T19:43:28.526088-08:00",
- "ai": true,
+ "generated": "2026-12-02T03:42:14.530226-08:00",
+ "ai": false,
  "ai_status": {
-  "state": "ok",
-  "detail": "gemini-3.5-flash-lite"
+  "state": "failed",
+  "detail": "gemini-3.5-flash-lite: HTTP 503 {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",     \"status\": \"UNAVAILABLE\"   } }  | gemini-2.5-flash: HTTP 404 {   \"error\": {     \"code\": 404,     \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your c"
  },
- "overview": "Los Angeles faces life-threatening winter storms and flash floods following a recent earthquake. In commercial real estate, a massive mixed-use district has been proposed around Baltimore's Camden Yards. San Francisco politics and transit draw attention as local figures look toward national roles. Meanwhile, significant developments unfold in Hawaii, including the start of settlement payments for Maui wildfire survivors and a Coast Guard rescue off Kauai.",
+ "overview": "",
  "sections": [
   {
    "key": "general",
    "title": "Top news",
    "items": [
     {
-     "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
-     "summary": "Los Angeles is bracing for a powerful winter storm just days after California experienced a powerful earthquake and record-high tidal waves.",
-     "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+     "title": "Several injured in fire at Central African Republic facility housing US-deported migrants",
+     "summary": "",
+     "url": "https://www.bbc.co.uk/news/articles/cme8766k31l5o?at_medium=RSS&at_campaign=rss",
      "source": "BBC"
     },
     {
-     "title": "Judge Delays Execution of Fort Hood Shooter",
-     "summary": "A judge delayed the execution of former Major Nidal Malik Hasan until June 1 to allow time for a full challenge.",
-     "url": "https://www.nytimes.com/2026/11/30/us/politics/fort-hood-nidal-hasan-execution.html",
+     "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
+     "summary": "",
+     "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
+     "source": "NPR"
+    },
+    {
+     "title": "Emails Describe Closing of Corruption Investigation Into Tom Homan, Trump’s Border Czar",
+     "summary": "",
+     "url": "https://www.nytimes.com/2026/12/02/us/politics/tom-homan-investigation-corruption-trump.html",
      "source": "NYT"
     }
    ]
@@ -30,21 +36,21 @@
    "title": "Commercial real estate",
    "items": [
     {
-     "title": "$3B Mixed-Use District Proposed Around Baltimore’s Camden Yards",
-     "summary": "Baltimore could see a $3 billion mixed-use district anchored by Oriole Park at Camden Yards and a replacement convention center.",
-     "url": "https://commercialobserver.com/2026/11/baltimore-orioles-seregh-3b-mixed-use-district-camden-yards/",
+     "title": "The Plan: The 74 Is an Unusual Addition to Third Avenue — in a Good Way",
+     "summary": "",
+     "url": "https://commercialobserver.com/2026/12/the-plan-the-74-201-e-74/",
      "source": "Commercial Observer"
     },
     {
-     "title": "Deutsche Bank, Morgan Stanley Refi Indiana Office Campus With $131M CMBS Loan",
-     "summary": "Tryperion Holdings and Interamar secured a $31 million CMBS loan to refinance an office campus in Indianapolis.",
-     "url": "https://commercialobserver.com/2026/11/deutsche-bank-morgan-stanley-indianapolis-office/",
+     "title": "What’s Behind the Resurgence of America’s Best Malls",
+     "summary": "",
+     "url": "https://commercialobserver.com/2026/12/whats-behind-the-resurgence-of-americas-best-malls/",
      "source": "Commercial Observer"
     },
     {
-     "title": "L.A. Multifamily Investment Sales Rise in 2026 as Apartment Construction Slows",
-     "summary": "Los Angeles multifamily investment sales are rising in 2026 even as apartment construction slows and rents remain stagnant.",
-     "url": "https://commercialobserver.com/2026/11/la-multifamily-investment-sales-rent-construction/",
+     "title": "Related Ross Lands $175M Refi for Palm Beach County Convention Center Hotel",
+     "summary": "",
+     "url": "https://commercialobserver.com/2026/12/related-ross-palm-beach-county-convention-center-hotel-hilton-west-palm-beach-bank-of-america/",
      "source": "Commercial Observer"
     }
    ]
@@ -54,22 +60,22 @@
    "title": "San Francisco",
    "items": [
     {
-     "title": "‘I am not a moderate’: Scott Wiener gears up for his national debut",
-     "summary": "Congressman-elect Scott Wiener discussed the risks of AI, nationalizing YIMBY policies, and trans rights in a wide-ranging interview.",
-     "url": "https://sfstandard.com/2026/11/30/i-moderate-scott-wiener-gears-national-debut/",
+     "title": "‘This is our show today’: Stud Alley arrests called excessive, violent in new report",
+     "summary": "",
+     "url": "https://sfstandard.com/2026/12/01/stud-alley-arrests-called-excessive-violent-new-report/",
      "source": "SF Standard"
     },
     {
-     "title": "SFPD says civilian driver caused police SUV to crash into the Sycamore",
-     "summary": "Police stated that a civilian driver caused an SFPD SUV to crash into a Mission restaurant while responding to an incident.",
-     "url": "https://sfstandard.com/2026/11/30/sfpd-civilian-driver-fault-sycamore-crash-video/",
-     "source": "SF Standard"
-    },
-    {
-     "title": "In for fingerprints, out in cuffs: San Francisco’s hidden ICE arrests",
-     "summary": "Immigrants showing up for fingerprinting, asylum interviews, and electronic-monitor appointments have faced hidden ICE arrests in San Francisco.",
-     "url": "https://missionlocal.org/2026/11/in-for-fingerprints-out-in-cuffs-san-franciscos-hidden-ice-arrests/",
+     "title": "California set to give military and surveillance firm Anduril a $50 million tax break",
+     "summary": "",
+     "url": "https://missionlocal.org/2026/12/anduril-california-peter-thiel-surveillance-defense-ai-tax-break/",
      "source": "Mission Local"
+    },
+    {
+     "title": "Spin ends San Francisco scooter operations, plans to exit California",
+     "summary": "",
+     "url": "https://sfstandard.com/2026/12/01/spin-ends-san-francisco-scooter-operations-plans-exit-california/",
+     "source": "SF Standard"
     }
    ]
   },
@@ -78,58 +84,37 @@
    "title": "Hawaii",
    "items": [
     {
-     "title": "3 swimmers rescued off Kalapaki Beach on Kauai",
-     "summary": "The U.S. Coast Guard rescued three distressed swimmers out of the ocean off Kalapaki Beach in Lihue on Saturday.",
-     "url": "https://www.staradvertiser.com/2026/11/30/breaking-news/3-swimmers-rescued-off-kalapaki-beach-on-kauai/",
+     "title": "UH LB Otis, KR Lacaden earn All-MWC second-team honors",
+     "summary": "",
+     "url": "https://www.staradvertiser.com/2026/12/02/sports/uh-lb-otis-kr-lacaden-earn-all-mwc-second-team-honors/",
      "source": "Star-Advertiser"
     },
     {
-     "title": "Newly renovated Kilauea Visitor Center opens Tuesday",
-     "summary": "Hawaiʻi Volcanoes National Park is opening the doors to its newly renovated Kilauea Visitor Center on Tuesday.",
-     "url": "https://www.staradvertiser.com/2026/11/30/breaking-news/newly-renovated-kilauea-visitor-center-opens-tuesday/",
-     "source": "Star-Advertiser"
+     "title": "Kakaʻako Raised Me. Now We Must Shape Its Future",
+     "summary": "",
+     "url": "https://www.civilbeat.org/2026/12/kaka%ca%bbako-raised-me-now-we-must-shape-its-future/",
+     "source": "Civil Beat"
     },
     {
-     "title": "Settlement payments begin for Maui wildfire survivors",
-     "summary": "Settlement payments have officially started flowing to Maui wildfire victims from a $4 billion litigation settlement.",
-     "url": "https://www.staradvertiser.com/2026/11/30/hawaii-news/settlement-payments-begin-for-maui-wildfire-survivors/",
+     "title": "Sen. Schatz elected as majority whip",
+     "summary": "",
+     "url": "https://www.staradvertiser.com/2026/12/02/hawaii-news/sen-schatz-elected-as-majority-whip/",
      "source": "Star-Advertiser"
     }
    ]
   }
  ],
  "sports": {
-  "date": "20261130",
+  "date": "20261202",
   "nba": {
-   "count": 7,
+   "count": 11,
    "warriors": [],
-   "national": [
-    {
-     "matchup": "Lakers at Rockets",
-     "time": "4:30 PM",
-     "network": "NBCSN",
-     "state": "post"
-    }
-   ]
+   "national": []
   },
   "nfl": {
-   "count": 1,
-   "primetime": [
-    {
-     "matchup": "Panthers at Buccaneers",
-     "time": "5:15 PM",
-     "network": "ESPN",
-     "state": "in"
-    }
-   ],
-   "all": [
-    {
-     "matchup": "Panthers at Buccaneers",
-     "time": "5:15 PM",
-     "network": "ESPN",
-     "state": "in"
-    }
-   ]
+   "count": 0,
+   "primetime": [],
+   "all": []
   },
   "golf": {
    "none": false,
@@ -141,19 +126,19 @@
   }
  },
  "wiki": {
-  "title": "Archie MacLaren",
-  "url": "https://en.wikipedia.org/wiki/Archie_MacLaren",
-  "extract": "Archibald Campbell MacLaren was an English cricketer who captained the England cricket team at various times between 1898 and 1909. A right-handed batsman, he played 35 Test matches for England, as captain in 22 of those games, and led the team to defeat in four Ashes series against Australia. An amateur, MacLaren played first-class cricket for Lancashire, captaining that county for most of his career. As a batsman, MacLaren was one of the leading cricketers of his time and had a reputation as a fast-scoring stylist. In 1895, he scored 424 runs in an innings against Somerset which was the highest individual score in first-class cricket until 1923 and remained a record in English cricket until 1994. Opinions were divided over his captaincy. He was a deep thinker on the game and critics believed him to be tactically advanced, but his pessimism, clashes with the selectors and inability to get the best out of his players led most commentators to rate him a poor leader.",
+  "title": "Chilean cruiser Esmeralda (1883)",
+  "url": "https://en.wikipedia.org/wiki/Chilean_cruiser_Esmeralda_(1883)",
+  "extract": "The Chilean cruiser Esmeralda was the first protected cruiser, a ship type named for an arched armoured deck that protected vital areas such as propulsion machinery and ammunition magazines. The British shipbuilder Armstrong Mitchell constructed Esmeralda in the early 1880s, and it was hailed by the company's founder \"the swiftest and most powerfully armed cruiser in the world\". After Esmeralda entered service, the Chileans deployed it to Panama in 1885 to show the flag during an emerging crisis in the region. The cruiser was later used to support the Congressionalist cause during the 1891 Chilean Civil War.",
   "otd": [
    {
-    "year": 2019,
-    "text": "Vivianne Miedema scored six goals and had four assists for Arsenal W.F.C. in their 11–1 victory over Bristol City W.F.C., which broke the record for the most goals scored in a FA Women's Super League match.",
-    "url": "https://en.wikipedia.org/wiki/Vivianne_Miedema"
+    "year": 2016,
+    "text": "A fire broke out at an illegally converted warehouse in Oakland, California, killing 36 people.",
+    "url": "https://en.wikipedia.org/wiki/Ghost_Ship_warehouse_fire"
    },
    {
-    "year": 1991,
-    "text": "A referendum held to ratify the Act of Declaration of Independence of Ukraine passed with more than 92 percent of the vote.",
-    "url": "https://en.wikipedia.org/wiki/1991_Ukrainian_independence_referendum"
+    "year": 2015,
+    "text": "In San Bernardino, California, a married couple carried out a mass shooting at a Christmas party before fleeing and dying in a shootout with police.",
+    "url": "https://en.wikipedia.org/wiki/San_Bernardino%2C_California"
    }
   ]
  },
