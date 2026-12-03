@@ -1,33 +1,33 @@
 {
- "generated": "2026-12-02T03:42:14.530226-08:00",
- "ai": false,
+ "generated": "2026-12-03T07:45:37.243619-08:00",
+ "ai": true,
  "ai_status": {
-  "state": "failed",
-  "detail": "gemini-3.5-flash-lite: HTTP 503 {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",     \"status\": \"UNAVAILABLE\"   } }  | gemini-2.5-flash: HTTP 404 {   \"error\": {     \"code\": 404,     \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your c"
+  "state": "ok",
+  "detail": "gemini-3.5-flash-lite"
  },
- "overview": "",
+ "overview": "Global tensions and political shifts dominated international news headlines, highlighted by intense strikes in Kyiv and leadership developments in India and Israel. In San Francisco, local reporting revealed that housing production is on track for its worst year in three decades alongside ongoing debates over real-estate taxes and municipal permits. Meanwhile, commercial real estate activity included significant industrial refinancing in Southern California and major lease transactions in New York. Hawaii residents faced severe cost of living pressures, with a new survey showing many cutting back on food to afford healthcare, while local developments continued across the islands.",
  "sections": [
   {
    "key": "general",
    "title": "Top news",
    "items": [
     {
-     "title": "Several injured in fire at Central African Republic facility housing US-deported migrants",
-     "summary": "",
-     "url": "https://www.bbc.co.uk/news/articles/cme8766k31l5o?at_medium=RSS&at_campaign=rss",
+     "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+     "summary": "Russian strikes targeting a shopping centre and other areas in Kyiv have caused widespread chaos, bloodshed, and overwhelmed air defenses.",
+     "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
      "source": "BBC"
     },
     {
-     "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
-     "summary": "",
-     "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
-     "source": "NPR"
+     "title": "Modi Reasserts Grip on Power in India After Months of Struggle",
+     "summary": "Indian Prime Minister Narendra Modi has reasserted his grip on power, securing a path to a larger Parliament after months of struggle.",
+     "url": "https://www.nytimes.com/2026/12/03/world/asia/india-modi-parliament-women.html",
+     "source": "NYT"
     },
     {
-     "title": "Emails Describe Closing of Corruption Investigation Into Tom Homan, Trump’s Border Czar",
-     "summary": "",
-     "url": "https://www.nytimes.com/2026/12/02/us/politics/tom-homan-investigation-corruption-trump.html",
-     "source": "NYT"
+     "title": "Tech companies issue urgent call for advanced security over AI threat",
+     "summary": "Major technology companies issued an urgent call for advanced encryption upgrades following a warning from the US security agency NSA regarding AI threats.",
+     "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+     "source": "BBC"
     }
    ]
   },
@@ -36,21 +36,9 @@
    "title": "Commercial real estate",
    "items": [
     {
-     "title": "The Plan: The 74 Is an Unusual Addition to Third Avenue — in a Good Way",
-     "summary": "",
-     "url": "https://commercialobserver.com/2026/12/the-plan-the-74-201-e-74/",
-     "source": "Commercial Observer"
-    },
-    {
-     "title": "What’s Behind the Resurgence of America’s Best Malls",
-     "summary": "",
-     "url": "https://commercialobserver.com/2026/12/whats-behind-the-resurgence-of-americas-best-malls/",
-     "source": "Commercial Observer"
-    },
-    {
-     "title": "Related Ross Lands $175M Refi for Palm Beach County Convention Center Hotel",
-     "summary": "",
-     "url": "https://commercialobserver.com/2026/12/related-ross-palm-beach-county-convention-center-hotel-hilton-west-palm-beach-bank-of-america/",
+     "title": "Affinius Capital Originates $38M Refi for San Bernardino Industrial Warehouse",
+     "summary": "A joint venture between Hillwood and Clarion Partners secured $38 million to refinance a 300,000-square-foot industrial warehouse in San Bernardino, California.",
+     "url": "https://commercialobserver.com/2026/12/affinius-capital-38m-san-bernardino-industrial-warehouse/",
      "source": "Commercial Observer"
     }
    ]
@@ -60,22 +48,22 @@
    "title": "San Francisco",
    "items": [
     {
-     "title": "‘This is our show today’: Stud Alley arrests called excessive, violent in new report",
-     "summary": "",
-     "url": "https://sfstandard.com/2026/12/01/stud-alley-arrests-called-excessive-violent-new-report/",
+     "title": "Housing production in SF is on track for the worst year in three decades",
+     "summary": "Housing production in San Francisco is currently on track for its worst year in three decades, drawing sharp criticism from local observers.",
+     "url": "https://sfstandard.com/2026/12/03/housing-production-sf-thirty-year-low/",
      "source": "SF Standard"
     },
     {
-     "title": "California set to give military and surveillance firm Anduril a $50 million tax break",
-     "summary": "",
-     "url": "https://missionlocal.org/2026/12/anduril-california-peter-thiel-surveillance-defense-ai-tax-break/",
+     "title": "Once a plumbing disaster, Spera is now a $286M trophy",
+     "summary": "A luxury apartment building in San Francisco that was once infamous for flooding has sold as a high-water-mark trophy for $286 million.",
+     "url": "https://sfstandard.com/2026/12/03/spera-luxury-apartments-investors/",
+     "source": "SF Standard"
+    },
+    {
+     "title": "Attempts to pare back S.F. real-estate tax cut rejected",
+     "summary": "San Francisco supervisors debated potential cuts to the real-estate transfer tax paid when expensive properties change hands.",
+     "url": "https://missionlocal.org/2026/12/san-francisco-housing-transfer-tax-development-fees/",
      "source": "Mission Local"
-    },
-    {
-     "title": "Spin ends San Francisco scooter operations, plans to exit California",
-     "summary": "",
-     "url": "https://sfstandard.com/2026/12/01/spin-ends-san-francisco-scooter-operations-plans-exit-california/",
-     "source": "SF Standard"
     }
    ]
   },
@@ -84,37 +72,57 @@
    "title": "Hawaii",
    "items": [
     {
-     "title": "UH LB Otis, KR Lacaden earn All-MWC second-team honors",
-     "summary": "",
-     "url": "https://www.staradvertiser.com/2026/12/02/sports/uh-lb-otis-kr-lacaden-earn-all-mwc-second-team-honors/",
-     "source": "Star-Advertiser"
-    },
-    {
-     "title": "Kakaʻako Raised Me. Now We Must Shape Its Future",
-     "summary": "",
-     "url": "https://www.civilbeat.org/2026/12/kaka%ca%bbako-raised-me-now-we-must-shape-its-future/",
+     "title": "1 In 3 Cut Back On Food To Afford Hawaiʻi Healthcare, Survey Says",
+     "summary": "A new survey reveals that one in three Hawaii residents have cut back on food in order to afford healthcare costs.",
+     "url": "https://www.civilbeat.org/2026/12/1-in-3-cut-back-on-food-in-hawai%ca%bbi-to-afford-healthcare-survey/",
      "source": "Civil Beat"
     },
     {
-     "title": "Sen. Schatz elected as majority whip",
-     "summary": "",
-     "url": "https://www.staradvertiser.com/2026/12/02/hawaii-news/sen-schatz-elected-as-majority-whip/",
+     "title": "Unprecedented hurricane season breaks records",
+     "summary": "This year's hurricane season broke records with the highest number of cyclones passing near Hawaii, causing widespread impacts.",
+     "url": "https://www.staradvertiser.com/2026/12/03/hawaii-news/unprecedented-hurricane-season-breaks-records/",
      "source": "Star-Advertiser"
+    },
+    {
+     "title": "Surveillance cameras ruled out for immigration enforcement use",
+     "summary": "The Hawaii Department of Law Enforcement stated that automated license plate readers will not be used or shared for federal immigration enforcement.",
+     "url": "https://www.staradvertiser.com/2026/12/03/hawaii-news/surveillance-cameras-ruled-out-for-immigration-enforcement-use/",
+     "source": "Star-Advertiser"
+    },
+    {
+     "title": "Hōʻike ʻo Grove Farm I Ke Kāmua Papahana No Ke Kūkulu Hou I Kahi ʻĀina Mahi Kō",
+     "summary": "Grove Farm released plans proposing to build 2,500 homes on Kauai over the next five years.",
+     "url": "https://www.civilbeat.org/2026/12/ho%ca%bbike-%ca%bbo-grove-farm-i-ke-kamua-papahana-no-ke-kukulu-hou-i-kahi-%ca%bbaina-mahi-ko/",
+     "source": "Civil Beat"
     }
    ]
   }
  ],
  "sports": {
-  "date": "20261202",
+  "date": "20261203",
   "nba": {
-   "count": 11,
+   "count": 3,
    "warriors": [],
    "national": []
   },
   "nfl": {
-   "count": 0,
-   "primetime": [],
-   "all": []
+   "count": 1,
+   "primetime": [
+    {
+     "matchup": "Chiefs at Rams",
+     "time": "5:15 PM",
+     "network": "Prime Video",
+     "state": "pre"
+    }
+   ],
+   "all": [
+    {
+     "matchup": "Chiefs at Rams",
+     "time": "5:15 PM",
+     "network": "Prime Video",
+     "state": "pre"
+    }
+   ]
   },
   "golf": {
    "none": false,
@@ -126,19 +134,19 @@
   }
  },
  "wiki": {
-  "title": "Chilean cruiser Esmeralda (1883)",
-  "url": "https://en.wikipedia.org/wiki/Chilean_cruiser_Esmeralda_(1883)",
-  "extract": "The Chilean cruiser Esmeralda was the first protected cruiser, a ship type named for an arched armoured deck that protected vital areas such as propulsion machinery and ammunition magazines. The British shipbuilder Armstrong Mitchell constructed Esmeralda in the early 1880s, and it was hailed by the company's founder \"the swiftest and most powerfully armed cruiser in the world\". After Esmeralda entered service, the Chileans deployed it to Panama in 1885 to show the flag during an emerging crisis in the region. The cruiser was later used to support the Congressionalist cause during the 1891 Chilean Civil War.",
+  "title": "Forever & Always",
+  "url": "https://en.wikipedia.org/wiki/Forever_%26_Always",
+  "extract": "\"Forever & Always\" is a song written and recorded by the American singer-songwriter Taylor Swift for her second studio album, Fearless (2008). Inspired by her relationship with Joe Jonas, which lasted for several months in 2008, the lyrics are about an abrupt breakup that leaves the narrator angered and confused. Produced by Swift and Nathan Chapman, \"Forever & Always\" is a country pop and pop rock song instrumented by guitars and fiddles. It was the last track recorded for Fearless, being added to the album shortly before it was mastered and published. A \"Piano Version\" was released as part of the Fearless: Platinum Edition reissue in 2009.",
   "otd": [
    {
-    "year": 2016,
-    "text": "A fire broke out at an illegally converted warehouse in Oakland, California, killing 36 people.",
-    "url": "https://en.wikipedia.org/wiki/Ghost_Ship_warehouse_fire"
+    "year": 2024,
+    "text": "South Korean President Yoon Suk Yeol (pictured) declares martial law.",
+    "url": "https://en.wikipedia.org/wiki/Yoon_Suk_Yeol"
    },
    {
-    "year": 2015,
-    "text": "In San Bernardino, California, a married couple carried out a mass shooting at a Christmas party before fleeing and dying in a shootout with police.",
-    "url": "https://en.wikipedia.org/wiki/San_Bernardino%2C_California"
+    "year": 2009,
+    "text": "A suicide bombing in Mogadishu, Somalia, killed 25 people, including three ministers of the Transitional Federal Government.",
+    "url": "https://en.wikipedia.org/wiki/2009_Hotel_Shamo_bombing"
    }
   ]
  },
