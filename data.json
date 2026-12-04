@@ -1,33 +1,33 @@
 {
- "generated": "2026-12-03T07:45:37.243619-08:00",
- "ai": true,
+ "generated": "2026-12-04T13:26:01.961781-08:00",
+ "ai": false,
  "ai_status": {
-  "state": "ok",
-  "detail": "gemini-3.5-flash-lite"
+  "state": "failed",
+  "detail": "gemini-3.5-flash-lite: HTTP 503 {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",     \"status\": \"UNAVAILABLE\"   } }  | gemini-2.5-flash: HTTP 404 {   \"error\": {     \"code\": 404,     \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your c"
  },
- "overview": "Global tensions and political shifts dominated international news headlines, highlighted by intense strikes in Kyiv and leadership developments in India and Israel. In San Francisco, local reporting revealed that housing production is on track for its worst year in three decades alongside ongoing debates over real-estate taxes and municipal permits. Meanwhile, commercial real estate activity included significant industrial refinancing in Southern California and major lease transactions in New York. Hawaii residents faced severe cost of living pressures, with a new survey showing many cutting back on food to afford healthcare, while local developments continued across the islands.",
+ "overview": "",
  "sections": [
   {
    "key": "general",
    "title": "Top news",
    "items": [
     {
-     "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-     "summary": "Russian strikes targeting a shopping centre and other areas in Kyiv have caused widespread chaos, bloodshed, and overwhelmed air defenses.",
-     "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+     "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+     "summary": "",
+     "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
      "source": "BBC"
     },
     {
-     "title": "Modi Reasserts Grip on Power in India After Months of Struggle",
-     "summary": "Indian Prime Minister Narendra Modi has reasserted his grip on power, securing a path to a larger Parliament after months of struggle.",
-     "url": "https://www.nytimes.com/2026/12/03/world/asia/india-modi-parliament-women.html",
+     "title": "Taiwan Chip Giant’s U.S. Factory In the Spotlight Amid Global A.I. Contest",
+     "summary": "",
+     "url": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
      "source": "NYT"
     },
     {
-     "title": "Tech companies issue urgent call for advanced security over AI threat",
-     "summary": "Major technology companies issued an urgent call for advanced encryption upgrades following a warning from the US security agency NSA regarding AI threats.",
-     "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-     "source": "BBC"
+     "title": "Federal court allows Kennedy Center's main building to close for renovations",
+     "summary": "",
+     "url": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations",
+     "source": "NPR"
     }
    ]
   },
@@ -36,9 +36,21 @@
    "title": "Commercial real estate",
    "items": [
     {
-     "title": "Affinius Capital Originates $38M Refi for San Bernardino Industrial Warehouse",
-     "summary": "A joint venture between Hillwood and Clarion Partners secured $38 million to refinance a 300,000-square-foot industrial warehouse in San Bernardino, California.",
-     "url": "https://commercialobserver.com/2026/12/affinius-capital-38m-san-bernardino-industrial-warehouse/",
+     "title": "NorthPoint Buys Industrial Portfolio From Blackstone in SoCal’s Inland Empire",
+     "summary": "",
+     "url": "https://commercialobserver.com/2026/12/california-northpoint-industrial-blackstone-link-logistics-inland-empire/",
+     "source": "Commercial Observer"
+    },
+    {
+     "title": "The Herd Is Heard: Data Center Turned Away From Site Near Nashville Zoo",
+     "summary": "",
+     "url": "https://commercialobserver.com/2026/12/data-center-nashville-zoo-dc-blox/",
+     "source": "Commercial Observer"
+    },
+    {
+     "title": "High-Net-Worth Buyer Nabs SoHo Mixed-Use Property for $31M",
+     "summary": "",
+     "url": "https://commercialobserver.com/2026/12/521-broadway-sale-high-net-worth-buyer/",
      "source": "Commercial Observer"
     }
    ]
@@ -48,22 +60,22 @@
    "title": "San Francisco",
    "items": [
     {
-     "title": "Housing production in SF is on track for the worst year in three decades",
-     "summary": "Housing production in San Francisco is currently on track for its worst year in three decades, drawing sharp criticism from local observers.",
-     "url": "https://sfstandard.com/2026/12/03/housing-production-sf-thirty-year-low/",
+     "title": "Your 2026 in San Francisco, wrapped",
+     "summary": "",
+     "url": "https://sfstandard.com/2026/12/04/your-2026-san-francisco-wrapped/",
      "source": "SF Standard"
     },
     {
-     "title": "Once a plumbing disaster, Spera is now a $286M trophy",
-     "summary": "A luxury apartment building in San Francisco that was once infamous for flooding has sold as a high-water-mark trophy for $286 million.",
-     "url": "https://sfstandard.com/2026/12/03/spera-luxury-apartments-investors/",
-     "source": "SF Standard"
-    },
-    {
-     "title": "Attempts to pare back S.F. real-estate tax cut rejected",
-     "summary": "San Francisco supervisors debated potential cuts to the real-estate transfer tax paid when expensive properties change hands.",
-     "url": "https://missionlocal.org/2026/12/san-francisco-housing-transfer-tax-development-fees/",
+     "title": "Excelsior Buzz: ‘Tis the season to be jolly — and win a blender",
+     "summary": "",
+     "url": "https://missionlocal.org/2026/12/excelsior-buzz-holiday-raffle/",
      "source": "Mission Local"
+    },
+    {
+     "title": "The Oakland Roots soccer club is folding",
+     "summary": "",
+     "url": "https://sfstandard.com/2026/12/04/oakland-roots-soccer-folding-operations/",
+     "source": "SF Standard"
     }
    ]
   },
@@ -72,81 +84,87 @@
    "title": "Hawaii",
    "items": [
     {
-     "title": "1 In 3 Cut Back On Food To Afford Hawaiʻi Healthcare, Survey Says",
-     "summary": "A new survey reveals that one in three Hawaii residents have cut back on food in order to afford healthcare costs.",
-     "url": "https://www.civilbeat.org/2026/12/1-in-3-cut-back-on-food-in-hawai%ca%bbi-to-afford-healthcare-survey/",
-     "source": "Civil Beat"
-    },
-    {
-     "title": "Unprecedented hurricane season breaks records",
-     "summary": "This year's hurricane season broke records with the highest number of cyclones passing near Hawaii, causing widespread impacts.",
-     "url": "https://www.staradvertiser.com/2026/12/03/hawaii-news/unprecedented-hurricane-season-breaks-records/",
+     "title": "Pearl Harbor attack telegram recovered after 85 years",
+     "summary": "",
+     "url": "https://www.staradvertiser.com/2026/12/04/breaking-news/pearl-harbor-attack-telegram-recovered-after-85-years/",
      "source": "Star-Advertiser"
     },
     {
-     "title": "Surveillance cameras ruled out for immigration enforcement use",
-     "summary": "The Hawaii Department of Law Enforcement stated that automated license plate readers will not be used or shared for federal immigration enforcement.",
-     "url": "https://www.staradvertiser.com/2026/12/03/hawaii-news/surveillance-cameras-ruled-out-for-immigration-enforcement-use/",
-     "source": "Star-Advertiser"
+     "title": "Errors And AI In Hawaiʻi County Plan Fuel Conspiracy Theories",
+     "summary": "",
+     "url": "https://www.civilbeat.org/2026/12/errors-and-ai-in-hawaii-county-plan-fuel-conspiracy-theories/",
+     "source": "Civil Beat"
     },
     {
-     "title": "Hōʻike ʻo Grove Farm I Ke Kāmua Papahana No Ke Kūkulu Hou I Kahi ʻĀina Mahi Kō",
-     "summary": "Grove Farm released plans proposing to build 2,500 homes on Kauai over the next five years.",
-     "url": "https://www.civilbeat.org/2026/12/ho%ca%bbike-%ca%bbo-grove-farm-i-ke-kamua-papahana-no-ke-kukulu-hou-i-kahi-%ca%bbaina-mahi-ko/",
-     "source": "Civil Beat"
+     "title": "5 Questions: Alistair Dove, Waikiki Aquarium director",
+     "summary": "",
+     "url": "https://www.staradvertiser.com/2026/12/04/editorial/5-questions-with/5-questions-alistair-dove-waikiki-aquarium-director/",
+     "source": "Star-Advertiser"
     }
    ]
   }
  ],
  "sports": {
-  "date": "20261203",
+  "date": "20261204",
   "nba": {
-   "count": 3,
+   "count": 2,
    "warriors": [],
-   "national": []
-  },
-  "nfl": {
-   "count": 1,
-   "primetime": [
+   "national": [
     {
-     "matchup": "Chiefs at Rams",
-     "time": "5:15 PM",
+     "matchup": "76ers at Hawks",
+     "time": "4:00 PM",
      "network": "Prime Video",
      "state": "pre"
-    }
-   ],
-   "all": [
+    },
     {
-     "matchup": "Chiefs at Rams",
-     "time": "5:15 PM",
-     "network": "Prime Video",
+     "matchup": "Spurs at Mavericks",
+     "time": "6:30 PM",
+     "network": "Prime Video, DAZN SAS",
      "state": "pre"
     }
    ]
   },
+  "nfl": {
+   "count": 0,
+   "primetime": [],
+   "all": []
+  },
   "golf": {
    "none": false,
    "name": "Hero World Challenge",
-   "state": "pre",
+   "state": "in",
    "detail": "",
    "start": "Wed Dec 2",
-   "leaders": []
+   "leaders": [
+    {
+     "name": "Scottie Scheffler",
+     "score": "-10"
+    },
+    {
+     "name": "Xander Schauffele",
+     "score": "-10"
+    },
+    {
+     "name": "J.J. Spaun",
+     "score": "-8"
+    }
+   ]
   }
  },
  "wiki": {
-  "title": "Forever & Always",
-  "url": "https://en.wikipedia.org/wiki/Forever_%26_Always",
-  "extract": "\"Forever & Always\" is a song written and recorded by the American singer-songwriter Taylor Swift for her second studio album, Fearless (2008). Inspired by her relationship with Joe Jonas, which lasted for several months in 2008, the lyrics are about an abrupt breakup that leaves the narrator angered and confused. Produced by Swift and Nathan Chapman, \"Forever & Always\" is a country pop and pop rock song instrumented by guitars and fiddles. It was the last track recorded for Fearless, being added to the album shortly before it was mastered and published. A \"Piano Version\" was released as part of the Fearless: Platinum Edition reissue in 2009.",
+  "title": "Crocodylia",
+  "url": "https://en.wikipedia.org/wiki/Crocodylia",
+  "extract": "Crocodylia or Crocodilia is an order of semiaquatic, predatory reptiles that are known as crocodilians. The order includes the true crocodiles, the alligators and caimans, and the gharial and false gharial. Although the term \"crocodiles\" is sometimes used to refer to all these families, the term \"crocodilians\" is less ambiguous. Crocodilians appeared 83.5 million years ago in the Late Cretaceous period and are the closest living relatives of birds, as the two groups are the only known survivors of the Archosauria.",
   "otd": [
    {
-    "year": 2024,
-    "text": "South Korean President Yoon Suk Yeol (pictured) declares martial law.",
-    "url": "https://en.wikipedia.org/wiki/Yoon_Suk_Yeol"
+    "year": 2017,
+    "text": "\"Il Canto degli Italiani\", a patriotic song written by Goffredo Mameli and set to music by Michele Novaro in 1847, officially became the national anthem of Italy.",
+    "url": "https://en.wikipedia.org/wiki/Canto_degli_italiani"
    },
    {
-    "year": 2009,
-    "text": "A suicide bombing in Mogadishu, Somalia, killed 25 people, including three ministers of the Transitional Federal Government.",
-    "url": "https://en.wikipedia.org/wiki/2009_Hotel_Shamo_bombing"
+    "year": 2006,
+    "text": "Six black teenagers assaulted a white student in Jena, Louisiana; the subsequent court cases became a cause célèbre for perceived racial injustice in the United States.",
+    "url": "https://en.wikipedia.org/wiki/Jena_Six"
    }
   ]
  },
