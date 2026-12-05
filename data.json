@@ -1,33 +1,27 @@
 {
- "generated": "2026-12-04T13:26:01.961781-08:00",
- "ai": false,
+ "generated": "2026-12-05T13:14:27.393007-08:00",
+ "ai": true,
  "ai_status": {
-  "state": "failed",
-  "detail": "gemini-3.5-flash-lite: HTTP 503 {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",     \"status\": \"UNAVAILABLE\"   } }  | gemini-2.5-flash: HTTP 404 {   \"error\": {     \"code\": 404,     \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your c"
+  "state": "ok",
+  "detail": "gemini-3.5-flash-lite"
  },
- "overview": "",
+ "overview": "National headlines include the military execution of the Fort Hood attacker and Luigi Mangione asking for a 25-year sentence in the killing of UnitedHealthcare's CEO. In commercial real estate, November job growth fell short of expectations, and major lenders originated a $450 million CMBS loan for a Manhattan office tower. San Francisco news features the departure of ICE vehicles from a city-owned downtown garage and discussions over missing texts and housing complex hearings. In Hawaii, a survey found that most Kauai residents who sustained home damage from Hurricane Lowell did not report it, and Maui's police chief filed a lawsuit against the mayor and police commission.",
  "sections": [
   {
    "key": "general",
    "title": "Top news",
    "items": [
     {
-     "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-     "summary": "",
-     "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC"
-    },
-    {
-     "title": "Taiwan Chip Giant’s U.S. Factory In the Spotlight Amid Global A.I. Contest",
-     "summary": "",
-     "url": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
+     "title": "Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad",
+     "summary": "Nidal Malik Hasan, the former Army psychiatrist who killed 13 people in 2009, was executed by firing squad at Fort Hood in Texas.",
+     "url": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html",
      "source": "NYT"
     },
     {
-     "title": "Federal court allows Kennedy Center's main building to close for renovations",
-     "summary": "",
-     "url": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations",
-     "source": "NPR"
+     "title": "Luigi Mangione Asks for 25-Year Sentence, Says He Is ‘Not a Hero’ for CEO Killing",
+     "summary": "Luigi Mangione's lawyers said he was driven to kill a UnitedHealthcare chief executive after experiencing crippling pain and health care system struggles.",
+     "url": "https://www.nytimes.com/2026/12/05/nyregion/luigi-mangione-sentence-unitedhealthcare-ceo-killing.html",
+     "source": "NYT"
     }
    ]
   },
@@ -36,21 +30,9 @@
    "title": "Commercial real estate",
    "items": [
     {
-     "title": "NorthPoint Buys Industrial Portfolio From Blackstone in SoCal’s Inland Empire",
-     "summary": "",
-     "url": "https://commercialobserver.com/2026/12/california-northpoint-industrial-blackstone-link-logistics-inland-empire/",
-     "source": "Commercial Observer"
-    },
-    {
-     "title": "The Herd Is Heard: Data Center Turned Away From Site Near Nashville Zoo",
-     "summary": "",
-     "url": "https://commercialobserver.com/2026/12/data-center-nashville-zoo-dc-blox/",
-     "source": "Commercial Observer"
-    },
-    {
-     "title": "High-Net-Worth Buyer Nabs SoHo Mixed-Use Property for $31M",
-     "summary": "",
-     "url": "https://commercialobserver.com/2026/12/521-broadway-sale-high-net-worth-buyer/",
+     "title": "Wells Fargo, Deutsche Bank Originate $450M CMBS Loan for Hudson Commons",
+     "summary": "A joint venture secured a $450 million loan to refinance Hudson Commons, a 25-story Class A office tower in Midtown Manhattan.",
+     "url": "https://commercialobserver.com/2026/12/wells-fargo-deutsche-bank-450m-cmbs-loan-hudson-commons/",
      "source": "Commercial Observer"
     }
    ]
@@ -60,22 +42,16 @@
    "title": "San Francisco",
    "items": [
     {
-     "title": "Your 2026 in San Francisco, wrapped",
-     "summary": "",
-     "url": "https://sfstandard.com/2026/12/04/your-2026-san-francisco-wrapped/",
-     "source": "SF Standard"
-    },
-    {
-     "title": "Excelsior Buzz: ‘Tis the season to be jolly — and win a blender",
-     "summary": "",
-     "url": "https://missionlocal.org/2026/12/excelsior-buzz-holiday-raffle/",
+     "title": "ICE vehicles leave city-owned S.F. garage",
+     "summary": "The SFMTA confirmed that ICE vehicles that were parked for years in a city-owned downtown garage are finally gone.",
+     "url": "https://missionlocal.org/2026/12/ice-vehicles-leave-sfmta-garage-sanctuary-training/",
      "source": "Mission Local"
     },
     {
-     "title": "The Oakland Roots soccer club is folding",
-     "summary": "",
-     "url": "https://sfstandard.com/2026/12/04/oakland-roots-soccer-folding-operations/",
-     "source": "SF Standard"
+     "title": "Under oath, leader of troubled S.F. housing complex says, ‘I don’t recall’",
+     "summary": "Executives connected with Thomas Paine Square Apartments testified under oath during a San Francisco Board of Supervisors hearing.",
+     "url": "https://missionlocal.org/2026/12/thomas-paine-western-addition-housing-hearing/",
+     "source": "Mission Local"
     }
    ]
   },
@@ -84,42 +60,36 @@
    "title": "Hawaii",
    "items": [
     {
-     "title": "Pearl Harbor attack telegram recovered after 85 years",
-     "summary": "",
-     "url": "https://www.staradvertiser.com/2026/12/04/breaking-news/pearl-harbor-attack-telegram-recovered-after-85-years/",
+     "title": "Most Kauai residents did not report hurricane damage, survey finds",
+     "summary": "A new state Department of Health report found that most Kauai households that sustained home damage from Hurricane Lowell did not report it.",
+     "url": "https://www.staradvertiser.com/2026/12/05/hawaii-news/most-kauai-residents-did-not-report-hurricane-damage-survey-finds/",
      "source": "Star-Advertiser"
     },
     {
-     "title": "Errors And AI In Hawaiʻi County Plan Fuel Conspiracy Theories",
-     "summary": "",
-     "url": "https://www.civilbeat.org/2026/12/errors-and-ai-in-hawaii-county-plan-fuel-conspiracy-theories/",
-     "source": "Civil Beat"
-    },
-    {
-     "title": "5 Questions: Alistair Dove, Waikiki Aquarium director",
-     "summary": "",
-     "url": "https://www.staradvertiser.com/2026/12/04/editorial/5-questions-with/5-questions-alistair-dove-waikiki-aquarium-director/",
+     "title": "Maui police chief sues mayor, police commission, alleging interference",
+     "summary": "Maui Police Department Chief John Pelletier sued Mayor Richard Bissen and the police commission, alleging malicious interference to orchestrate his ouster.",
+     "url": "https://www.staradvertiser.com/2026/12/05/breaking-news/maui-police-chief-sues-mayor-police-commission-alleging-interference/",
      "source": "Star-Advertiser"
     }
    ]
   }
  ],
  "sports": {
-  "date": "20261204",
+  "date": "20261205",
   "nba": {
    "count": 2,
    "warriors": [],
    "national": [
     {
-     "matchup": "76ers at Hawks",
-     "time": "4:00 PM",
+     "matchup": "Celtics at Pistons",
+     "time": "4:30 PM",
      "network": "Prime Video",
      "state": "pre"
     },
     {
-     "matchup": "Spurs at Mavericks",
-     "time": "6:30 PM",
-     "network": "Prime Video, DAZN SAS",
+     "matchup": "Grizzlies at Trail Blazers",
+     "time": "7:00 PM",
+     "network": "Prime Video",
      "state": "pre"
     }
    ]
@@ -138,33 +108,33 @@
    "leaders": [
     {
      "name": "Scottie Scheffler",
-     "score": "-10"
+     "score": "-15"
+    },
+    {
+     "name": "Sam Burns",
+     "score": "-14"
     },
     {
      "name": "Xander Schauffele",
-     "score": "-10"
-    },
-    {
-     "name": "J.J. Spaun",
-     "score": "-8"
+     "score": "-14"
     }
    ]
   }
  },
  "wiki": {
-  "title": "Crocodylia",
-  "url": "https://en.wikipedia.org/wiki/Crocodylia",
-  "extract": "Crocodylia or Crocodilia is an order of semiaquatic, predatory reptiles that are known as crocodilians. The order includes the true crocodiles, the alligators and caimans, and the gharial and false gharial. Although the term \"crocodiles\" is sometimes used to refer to all these families, the term \"crocodilians\" is less ambiguous. Crocodilians appeared 83.5 million years ago in the Late Cretaceous period and are the closest living relatives of birds, as the two groups are the only known survivors of the Archosauria.",
+  "title": "Sachertorte",
+  "url": "https://en.wikipedia.org/wiki/Sachertorte",
+  "extract": "Sachertorte is a sponge cake that combines chocolate sponge, apricot jam, and a chocolate glaze. It was invented by the Austrian confectioner Franz Sacher in the mid-19th century. The ingredients include butter, chocolate, eggs, flour, and sugar.",
   "otd": [
    {
-    "year": 2017,
-    "text": "\"Il Canto degli Italiani\", a patriotic song written by Goffredo Mameli and set to music by Michele Novaro in 1847, officially became the national anthem of Italy.",
-    "url": "https://en.wikipedia.org/wiki/Canto_degli_italiani"
+    "year": 2013,
+    "text": "Militants attacked a Defense Ministry compound in Sanaa, Yemen, killing at least 56 people and injuring 200 others.",
+    "url": "https://en.wikipedia.org/wiki/2013_Yemeni_Ministry_of_Defense_attack"
    },
    {
-    "year": 2006,
-    "text": "Six black teenagers assaulted a white student in Jena, Louisiana; the subsequent court cases became a cause célèbre for perceived racial injustice in the United States.",
-    "url": "https://en.wikipedia.org/wiki/Jena_Six"
+    "year": 2007,
+    "text": "A gunman killed nine people at a shopping mall in Omaha, Nebraska.",
+    "url": "https://en.wikipedia.org/wiki/Westroads_Mall_shooting"
    }
   ]
  },
