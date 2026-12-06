@@ -1,57 +1,56 @@
 {
- "generated": "2026-12-05T13:14:27.393007-08:00",
+ "generated": "2026-12-06T13:10:42.349790-08:00",
  "ai": true,
  "ai_status": {
   "state": "ok",
   "detail": "gemini-3.5-flash-lite"
  },
- "overview": "National headlines include the military execution of the Fort Hood attacker and Luigi Mangione asking for a 25-year sentence in the killing of UnitedHealthcare's CEO. In commercial real estate, November job growth fell short of expectations, and major lenders originated a $450 million CMBS loan for a Manhattan office tower. San Francisco news features the departure of ICE vehicles from a city-owned downtown garage and discussions over missing texts and housing complex hearings. In Hawaii, a survey found that most Kauai residents who sustained home damage from Hurricane Lowell did not report it, and Maui's police chief filed a lawsuit against the mayor and police commission.",
+ "overview": "Today's top global and national developments feature major political shifts, including Gadi Eisenkot poised to become Israel's next prime minister and Senator Chuck Schumer announcing his retirement. In Washington, political fallout continues over the Nvidia scandal involving CEO Jensen Huang. Closer to home for our reader, Hawaii's Senator Brian Schatz stands alone among the state's congressional delegation in supporting a controversial new energy law signed by Trump. Meanwhile, San Francisco and Bay Area updates cover local business, tech figures, and regional developments.",
  "sections": [
   {
    "key": "general",
    "title": "Top news",
    "items": [
     {
-     "title": "Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad",
-     "summary": "Nidal Malik Hasan, the former Army psychiatrist who killed 13 people in 2009, was executed by firing squad at Fort Hood in Texas.",
-     "url": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html",
+     "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+     "summary": "Israeli opposition leader Gadi Eisenkot secured enough support to form a coalition government, paving the way for him to become Israel's 15th prime minister.",
+     "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+     "source": "NPR"
+    },
+    {
+     "title": "Chuck Schumer Announces Retirement After Recent Criticisms From Democrats",
+     "summary": "Senator Chuck Schumer announced his retirement after facing recent criticisms from Democrats regarding his support for Israel and health care policy.",
+     "url": "https://www.nytimes.com/2026/12/06/us/politics/schumers-decision-democrats-criticism.html",
      "source": "NYT"
     },
     {
-     "title": "Luigi Mangione Asks for 25-Year Sentence, Says He Is ‘Not a Hero’ for CEO Killing",
-     "summary": "Luigi Mangione's lawyers said he was driven to kill a UnitedHealthcare chief executive after experiencing crippling pain and health care system struggles.",
-     "url": "https://www.nytimes.com/2026/12/05/nyregion/luigi-mangione-sentence-unitedhealthcare-ceo-killing.html",
-     "source": "NYT"
+     "title": "Gambian president wins third term in tight election",
+     "summary": "Adama Barrow narrowly defeated his main rival and former vice-president Ousainu Darboe to win a third term as Gambian president.",
+     "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC"
     }
    ]
   },
   {
    "key": "cre",
    "title": "Commercial real estate",
-   "items": [
-    {
-     "title": "Wells Fargo, Deutsche Bank Originate $450M CMBS Loan for Hudson Commons",
-     "summary": "A joint venture secured a $450 million loan to refinance Hudson Commons, a 25-story Class A office tower in Midtown Manhattan.",
-     "url": "https://commercialobserver.com/2026/12/wells-fargo-deutsche-bank-450m-cmbs-loan-hudson-commons/",
-     "source": "Commercial Observer"
-    }
-   ]
+   "items": []
   },
   {
    "key": "sf",
    "title": "San Francisco",
    "items": [
     {
-     "title": "ICE vehicles leave city-owned S.F. garage",
-     "summary": "The SFMTA confirmed that ICE vehicles that were parked for years in a city-owned downtown garage are finally gone.",
-     "url": "https://missionlocal.org/2026/12/ice-vehicles-leave-sfmta-garage-sanctuary-training/",
-     "source": "Mission Local"
+     "title": "Ron Conway, the godfather of Silicon Valley, faces a crossroads",
+     "summary": "Legendary tech investor Ron Conway faces a crossroads as his efforts to bankroll the blue wave prompt questions about his standing in Washington.",
+     "url": "https://sfstandard.com/2026/12/06/ron-conway-project-blueprint-democrats-silicon-valley/",
+     "source": "SF Standard"
     },
     {
-     "title": "Under oath, leader of troubled S.F. housing complex says, ‘I don’t recall’",
-     "summary": "Executives connected with Thomas Paine Square Apartments testified under oath during a San Francisco Board of Supervisors hearing.",
-     "url": "https://missionlocal.org/2026/12/thomas-paine-western-addition-housing-hearing/",
-     "source": "Mission Local"
+     "title": "Someone is poisoning Tahoe’s trees. Locals know exactly who they blame",
+     "summary": "A spree of attempted tree killings in Tahoe exposes growing divisions between longtime dwellers and the Silicon Valley super-rich.",
+     "url": "https://sfstandard.com/2026/12/05/someone-poisoning-tahoe-s-trees-locals-know-exactly-who-blame/",
+     "source": "SF Standard"
     }
    ]
   },
@@ -60,43 +59,31 @@
    "title": "Hawaii",
    "items": [
     {
-     "title": "Most Kauai residents did not report hurricane damage, survey finds",
-     "summary": "A new state Department of Health report found that most Kauai households that sustained home damage from Hurricane Lowell did not report it.",
-     "url": "https://www.staradvertiser.com/2026/12/05/hawaii-news/most-kauai-residents-did-not-report-hurricane-damage-survey-finds/",
-     "source": "Star-Advertiser"
-    },
-    {
-     "title": "Maui police chief sues mayor, police commission, alleging interference",
-     "summary": "Maui Police Department Chief John Pelletier sued Mayor Richard Bissen and the police commission, alleging malicious interference to orchestrate his ouster.",
-     "url": "https://www.staradvertiser.com/2026/12/05/breaking-news/maui-police-chief-sues-mayor-police-commission-alleging-interference/",
-     "source": "Star-Advertiser"
+     "title": "‘Betrayal’? Schatz In Lonely Spot Over Controversial Energy Law",
+     "summary": "Hawai'i's senior senator Brian Schatz is the sole member of the state's delegation to support a controversial new energy law signed by Trump.",
+     "url": "https://www.civilbeat.org/2026/12/hawaii-schatz-defends-vote-permitting-reform-bill/",
+     "source": "Civil Beat"
     }
    ]
   }
  ],
  "sports": {
-  "date": "20261205",
+  "date": "20261206",
   "nba": {
-   "count": 2,
+   "count": 7,
    "warriors": [],
-   "national": [
-    {
-     "matchup": "Celtics at Pistons",
-     "time": "4:30 PM",
-     "network": "Prime Video",
-     "state": "pre"
-    },
-    {
-     "matchup": "Grizzlies at Trail Blazers",
-     "time": "7:00 PM",
-     "network": "Prime Video",
-     "state": "pre"
-    }
-   ]
+   "national": []
   },
   "nfl": {
-   "count": 0,
-   "primetime": [],
+   "count": 12,
+   "primetime": [
+    {
+     "matchup": "Texans at Steelers",
+     "time": "5:20 PM",
+     "network": "NBC",
+     "state": "pre"
+    }
+   ],
    "all": []
   },
   "golf": {
@@ -108,33 +95,33 @@
    "leaders": [
     {
      "name": "Scottie Scheffler",
-     "score": "-15"
+     "score": "-22"
     },
     {
-     "name": "Sam Burns",
-     "score": "-14"
+     "name": "Cameron Young",
+     "score": "-20"
     },
     {
-     "name": "Xander Schauffele",
+     "name": "Si Woo Kim",
      "score": "-14"
     }
    ]
   }
  },
  "wiki": {
-  "title": "Sachertorte",
-  "url": "https://en.wikipedia.org/wiki/Sachertorte",
-  "extract": "Sachertorte is a sponge cake that combines chocolate sponge, apricot jam, and a chocolate glaze. It was invented by the Austrian confectioner Franz Sacher in the mid-19th century. The ingredients include butter, chocolate, eggs, flour, and sugar.",
+  "title": "Ico",
+  "url": "https://en.wikipedia.org/wiki/Ico",
+  "extract": "Ico is a 2001 action-adventure video game by Sony Computer Entertainment for the PlayStation 2. It was first released in September and December 2001 for North America and Japan, respectively, with a March 2002 release for Europe. It was first re-released in Europe with its spiritual successor, Shadow of the Colossus, in 2006. A high-definition remaster, included in the Ico & Shadow of the Colossus Collection, was released for PlayStation 3 in 2011. The story follows Ico and Yorda as they escape an abandoned castle to save each other from being sacrificed. Players control Ico, who must protect Yorda from enemies, assist her across obstacles, and solve puzzles.",
   "otd": [
    {
-    "year": 2013,
-    "text": "Militants attacked a Defense Ministry compound in Sanaa, Yemen, killing at least 56 people and injuring 200 others.",
-    "url": "https://en.wikipedia.org/wiki/2013_Yemeni_Ministry_of_Defense_attack"
+    "year": 2017,
+    "text": "Under President Donald Trump, the United States government officially recognized Jerusalem as the capital of Israel.",
+    "url": "https://en.wikipedia.org/wiki/Donald_Trump"
    },
    {
-    "year": 2007,
-    "text": "A gunman killed nine people at a shopping mall in Omaha, Nebraska.",
-    "url": "https://en.wikipedia.org/wiki/Westroads_Mall_shooting"
+    "year": 1999,
+    "text": "The Recording Industry Association of America filed a lawsuit against the peer-to-peer file sharing network Napster, alleging that the service facilitated widespread copyright infringement.",
+    "url": "https://en.wikipedia.org/wiki/Recording_Industry_Association_of_America"
    }
   ]
  },
