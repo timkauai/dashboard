@@ -1,33 +1,27 @@
 {
- "generated": "2026-12-06T13:10:42.349790-08:00",
+ "generated": "2026-12-07T18:53:09.991786-08:00",
  "ai": true,
  "ai_status": {
   "state": "ok",
   "detail": "gemini-3.5-flash-lite"
  },
- "overview": "Today's top global and national developments feature major political shifts, including Gadi Eisenkot poised to become Israel's next prime minister and Senator Chuck Schumer announcing his retirement. In Washington, political fallout continues over the Nvidia scandal involving CEO Jensen Huang. Closer to home for our reader, Hawaii's Senator Brian Schatz stands alone among the state's congressional delegation in supporting a controversial new energy law signed by Trump. Meanwhile, San Francisco and Bay Area updates cover local business, tech figures, and regional developments.",
+ "overview": "National headlines feature legal disputes over federal funding and data releases alongside international developments and market shifts. In San Francisco, officials are advancing legislation to regulate AI labs and pursuing a new training facility to lure the 49ers back to the city. Hawaii is currently managing severe weather with high surf and red flag warnings affecting parts of the islands. Commercial real estate items were excluded due to a lack of matching major market news.",
  "sections": [
   {
    "key": "general",
    "title": "Top news",
    "items": [
     {
-     "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
-     "summary": "Israeli opposition leader Gadi Eisenkot secured enough support to form a coalition government, paving the way for him to become Israel's 15th prime minister.",
-     "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+     "title": "Federal court blocks Trump administration's posting of unredacted 'USAID files'",
+     "summary": "A federal court blocked the Trump administration from posting unredacted USAID files containing the names of employees and partners.",
+     "url": "https://www.npr.org/2026/12/07/g-s1-157890/trump-administration-usaid",
      "source": "NPR"
     },
     {
-     "title": "Chuck Schumer Announces Retirement After Recent Criticisms From Democrats",
-     "summary": "Senator Chuck Schumer announced his retirement after facing recent criticisms from Democrats regarding his support for Israel and health care policy.",
-     "url": "https://www.nytimes.com/2026/12/06/us/politics/schumers-decision-democrats-criticism.html",
-     "source": "NYT"
-    },
-    {
-     "title": "Gambian president wins third term in tight election",
-     "summary": "Adama Barrow narrowly defeated his main rival and former vice-president Ousainu Darboe to win a third term as Gambian president.",
-     "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC"
+     "title": "Trump wants to fund his arch with TikTok settlement money. Critics call it illegal",
+     "summary": "Critics are calling the White House's plan to fund a D.C. arch using settlement money from TikTok illegal.",
+     "url": "https://www.npr.org/2026/12/07/nx-s1-6067974/trump-arch-tiktok-settlement-money",
+     "source": "NPR"
     }
    ]
   },
@@ -41,15 +35,15 @@
    "title": "San Francisco",
    "items": [
     {
-     "title": "Ron Conway, the godfather of Silicon Valley, faces a crossroads",
-     "summary": "Legendary tech investor Ron Conway faces a crossroads as his efforts to bankroll the blue wave prompt questions about his standing in Washington.",
-     "url": "https://sfstandard.com/2026/12/06/ron-conway-project-blueprint-democrats-silicon-valley/",
-     "source": "SF Standard"
+     "title": "S.F. supervisors move to regulate AI labs",
+     "summary": "San Francisco supervisors advanced legislation to raise hurdles for tech companies using certain light industrial spaces for AI labs.",
+     "url": "https://missionlocal.org/2026/12/pdr-zoning-control-fielder-land-use/",
+     "source": "Mission Local"
     },
     {
-     "title": "Someone is poisoning Tahoe’s trees. Locals know exactly who they blame",
-     "summary": "A spree of attempted tree killings in Tahoe exposes growing divisions between longtime dwellers and the Silicon Valley super-rich.",
-     "url": "https://sfstandard.com/2026/12/05/someone-poisoning-tahoe-s-trees-locals-know-exactly-who-blame/",
+     "title": "Lurie pitches the 49ers on a San Francisco homecoming with a new training facility",
+     "summary": "The mayor and developer Fifth Space are pitching the 49ers on a homecoming with a new training facility in District 10.",
+     "url": "https://sfstandard.com/2026/12/07/lurie-pitches-49ers-san-francisco-homecoming-its-new-training-facility/",
      "source": "SF Standard"
     }
    ]
@@ -59,37 +53,58 @@
    "title": "Hawaii",
    "items": [
     {
-     "title": "‘Betrayal’? Schatz In Lonely Spot Over Controversial Energy Law",
-     "summary": "Hawai'i's senior senator Brian Schatz is the sole member of the state's delegation to support a controversial new energy law signed by Trump.",
-     "url": "https://www.civilbeat.org/2026/12/hawaii-schatz-defends-vote-permitting-reform-bill/",
-     "source": "Civil Beat"
+     "title": "High surf, red flag warnings in effect for parts of Hawaii",
+     "summary": "Strong winds and a large northwest swell are bringing dangerous high surf and heightened fire risks to parts of Hawaii.",
+     "url": "https://www.staradvertiser.com/2026/12/07/breaking-news/high-surf-red-flag-warnings-in-effect-for-parts-of-hawaii/",
+     "source": "Star-Advertiser"
     }
    ]
   }
  ],
  "sports": {
-  "date": "20261206",
+  "date": "20261207",
   "nba": {
-   "count": 7,
-   "warriors": [],
-   "national": []
-  },
-  "nfl": {
-   "count": 12,
-   "primetime": [
+   "count": 4,
+   "warriors": [
     {
-     "matchup": "Texans at Steelers",
-     "time": "5:20 PM",
-     "network": "NBC",
-     "state": "pre"
+     "matchup": "Warriors at Pelicans",
+     "time": "5:00 PM",
+     "network": "GCSEN, Pelicans.com",
+     "state": "in"
     }
    ],
-   "all": []
+   "national": [
+    {
+     "matchup": "Heat at Pacers",
+     "time": "4:00 PM",
+     "network": "NBCSN, Peacock, DAZN IND",
+     "state": "post"
+    }
+   ]
+  },
+  "nfl": {
+   "count": 1,
+   "primetime": [
+    {
+     "matchup": "Cowboys at Seahawks",
+     "time": "5:15 PM",
+     "network": "ESPN, ABC",
+     "state": "in"
+    }
+   ],
+   "all": [
+    {
+     "matchup": "Cowboys at Seahawks",
+     "time": "5:15 PM",
+     "network": "ESPN, ABC",
+     "state": "in"
+    }
+   ]
   },
   "golf": {
    "none": false,
    "name": "Hero World Challenge",
-   "state": "in",
+   "state": "post",
    "detail": "",
    "start": "Wed Dec 2",
    "leaders": [
@@ -109,19 +124,19 @@
   }
  },
  "wiki": {
-  "title": "Ico",
-  "url": "https://en.wikipedia.org/wiki/Ico",
-  "extract": "Ico is a 2001 action-adventure video game by Sony Computer Entertainment for the PlayStation 2. It was first released in September and December 2001 for North America and Japan, respectively, with a March 2002 release for Europe. It was first re-released in Europe with its spiritual successor, Shadow of the Colossus, in 2006. A high-definition remaster, included in the Ico & Shadow of the Colossus Collection, was released for PlayStation 3 in 2011. The story follows Ico and Yorda as they escape an abandoned castle to save each other from being sacrificed. Players control Ico, who must protect Yorda from enemies, assist her across obstacles, and solve puzzles.",
+  "title": "Hilda Dajč",
+  "url": "https://en.wikipedia.org/wiki/Hilda_Daj%C4%8D",
+  "extract": "Hilda Dajč was a Yugoslav Jewish student and Holocaust victim. Her letters from the Sajmište concentration camp are effectively the only surviving documents written by Jewish prisoners held there, and represent one of the few surviving first-person accounts from German-occupied Serbia during the Holocaust.",
   "otd": [
    {
-    "year": 2017,
-    "text": "Under President Donald Trump, the United States government officially recognized Jerusalem as the capital of Israel.",
-    "url": "https://en.wikipedia.org/wiki/Donald_Trump"
+    "year": 2024,
+    "text": "The Syrian civil war ended when Bashar al-Assad's party, the Syrian Ba'ath Party, surrendered to the Syrian opposition.",
+    "url": "https://en.wikipedia.org/wiki/Syrian_civil_war"
    },
    {
-    "year": 1999,
-    "text": "The Recording Industry Association of America filed a lawsuit against the peer-to-peer file sharing network Napster, alleging that the service facilitated widespread copyright infringement.",
-    "url": "https://en.wikipedia.org/wiki/Recording_Industry_Association_of_America"
+    "year": 2013,
+    "text": "After a fatal bus accident in the Little India subzone of Singapore, angry mobs of workers attacked the bus involved and emergency vehicles, the first riot in the country in over 40 years.",
+    "url": "https://en.wikipedia.org/wiki/Little_India%2C_Singapore"
    }
   ]
  },
