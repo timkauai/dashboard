@@ -1,26 +1,26 @@
 {
- "generated": "2026-12-07T18:53:09.991786-08:00",
+ "generated": "2026-12-08T15:58:51.249830-08:00",
  "ai": true,
  "ai_status": {
   "state": "ok",
   "detail": "gemini-3.5-flash-lite"
  },
- "overview": "National headlines feature legal disputes over federal funding and data releases alongside international developments and market shifts. In San Francisco, officials are advancing legislation to regulate AI labs and pursuing a new training facility to lure the 49ers back to the city. Hawaii is currently managing severe weather with high surf and red flag warnings affecting parts of the islands. Commercial real estate items were excluded due to a lack of matching major market news.",
+ "overview": "Today's top stories highlight major developments across national politics, local municipal issues, and coastal policy. In San Francisco, city officials are working to address a budget deficit and regulate artificial intelligence labs amid ongoing downtown recovery efforts. Meanwhile, Hawaii faces critical discussions regarding coastal property rules and sea level rise alongside local pushback on resort expansions. Commercial real estate markets continue to see localized leasing activity and zoning shifts.",
  "sections": [
   {
    "key": "general",
    "title": "Top news",
    "items": [
     {
-     "title": "Federal court blocks Trump administration's posting of unredacted 'USAID files'",
-     "summary": "A federal court blocked the Trump administration from posting unredacted USAID files containing the names of employees and partners.",
-     "url": "https://www.npr.org/2026/12/07/g-s1-157890/trump-administration-usaid",
-     "source": "NPR"
+     "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+     "summary": "Alexandria Ocasio-Cortez declared her intention to run for the Senate in 2028 to replace retiring Senator Chuck Schumer.",
+     "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC"
     },
     {
-     "title": "Trump wants to fund his arch with TikTok settlement money. Critics call it illegal",
-     "summary": "Critics are calling the White House's plan to fund a D.C. arch using settlement money from TikTok illegal.",
-     "url": "https://www.npr.org/2026/12/07/nx-s1-6067974/trump-arch-tiktok-settlement-money",
+     "title": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
+     "summary": "Scientists produced the annual Arctic Report Card after federal funding was cut, finding that climate change continues to rapidly warm the region.",
+     "url": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
      "source": "NPR"
     }
    ]
@@ -35,16 +35,22 @@
    "title": "San Francisco",
    "items": [
     {
-     "title": "S.F. supervisors move to regulate AI labs",
-     "summary": "San Francisco supervisors advanced legislation to raise hurdles for tech companies using certain light industrial spaces for AI labs.",
-     "url": "https://missionlocal.org/2026/12/pdr-zoning-control-fielder-land-use/",
+     "title": "Mayor instructs S.F. departments to close $386 million deficit",
+     "summary": "San Francisco's mayor instructed city departments to close a two-year $386 million budget deficit.",
+     "url": "https://missionlocal.org/2026/12/san-francisco-budget-deficit-millions-mayor-department-instructions/",
      "source": "Mission Local"
     },
     {
-     "title": "Lurie pitches the 49ers on a San Francisco homecoming with a new training facility",
-     "summary": "The mayor and developer Fifth Space are pitching the 49ers on a homecoming with a new training facility in District 10.",
-     "url": "https://sfstandard.com/2026/12/07/lurie-pitches-49ers-san-francisco-homecoming-its-new-training-facility/",
-     "source": "SF Standard"
+     "title": "Mayor Lurie extends El Niño emergency, opens $500K fund for flood damage",
+     "summary": "Mayor Lurie extended the El Niño emergency and opened a $500,000 fund to help residents with flood damage from rainstorms.",
+     "url": "https://missionlocal.org/2026/12/el-nino-2026-emergency-extension/",
+     "source": "Mission Local"
+    },
+    {
+     "title": "San Francisco supervisors move to regulate AI labs",
+     "summary": "San Francisco supervisors advanced legislation to raise hurdles for tech companies using certain light industrial spaces in the city to regulate AI labs.",
+     "url": "https://missionlocal.org/2026/12/pdr-zoning-control-fielder-land-use/",
+     "source": "Mission Local"
     }
    ]
   },
@@ -53,74 +59,52 @@
    "title": "Hawaii",
    "items": [
     {
-     "title": "High surf, red flag warnings in effect for parts of Hawaii",
-     "summary": "Strong winds and a large northwest swell are bringing dangerous high surf and heightened fire risks to parts of Hawaii.",
-     "url": "https://www.staradvertiser.com/2026/12/07/breaking-news/high-surf-red-flag-warnings-in-effect-for-parts-of-hawaii/",
-     "source": "Star-Advertiser"
+     "title": "‘Broken System’: New Rules May Force Tough Calls On Sea Level Rise",
+     "summary": "New rules in Hawaii may force tough decisions for coastal property owners attempting to protect their homes from sea level rise and erosion.",
+     "url": "https://www.civilbeat.org/2026/12/broken-system-new-rules-may-force-tough-calls-on-sea-level-rise/",
+     "source": "Civil Beat"
+    },
+    {
+     "title": "Hanalei’s Priciest Hotel Faces Local Pushback On Expansion Bid",
+     "summary": "Starwood faces local pushback in Hanalei over an expansion bid to build six homes starting around $10 million apiece.",
+     "url": "https://www.civilbeat.org/2026/12/hanaleis-priciest-hotel-faces-local-pushback-on-expansion-bid/",
+     "source": "Civil Beat"
     }
    ]
   }
  ],
  "sports": {
-  "date": "20261207",
+  "date": "20261208",
   "nba": {
-   "count": 4,
-   "warriors": [
-    {
-     "matchup": "Warriors at Pelicans",
-     "time": "5:00 PM",
-     "network": "GCSEN, Pelicans.com",
-     "state": "in"
-    }
-   ],
+   "count": 2,
+   "warriors": [],
    "national": [
     {
-     "matchup": "Heat at Pacers",
+     "matchup": "Celtics at Hawks",
      "time": "4:00 PM",
-     "network": "NBCSN, Peacock, DAZN IND",
-     "state": "post"
+     "network": "Prime Video, ERADM",
+     "state": "pre"
+    },
+    {
+     "matchup": "Spurs at Grizzlies",
+     "time": "6:30 PM",
+     "network": "Prime Video, ERADM",
+     "state": "pre"
     }
    ]
   },
   "nfl": {
-   "count": 1,
-   "primetime": [
-    {
-     "matchup": "Cowboys at Seahawks",
-     "time": "5:15 PM",
-     "network": "ESPN, ABC",
-     "state": "in"
-    }
-   ],
-   "all": [
-    {
-     "matchup": "Cowboys at Seahawks",
-     "time": "5:15 PM",
-     "network": "ESPN, ABC",
-     "state": "in"
-    }
-   ]
+   "count": 0,
+   "primetime": [],
+   "all": []
   },
   "golf": {
    "none": false,
-   "name": "Hero World Challenge",
-   "state": "post",
+   "name": "PGA Tour Q-School presented by Korn Ferry",
+   "state": "pre",
    "detail": "",
-   "start": "Wed Dec 2",
-   "leaders": [
-    {
-     "name": "Scottie Scheffler",
-     "score": "-22"
-    },
-    {
-     "name": "Cameron Young",
-     "score": "-20"
-    },
-    {
-     "name": "Si Woo Kim",
-     "score": "-14"
-    }
-   ]
+   "start": "Wed Dec 9",
+   "leaders": []
   }
  },
  "wiki": {
