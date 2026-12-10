@@ -1,56 +1,57 @@
 {
- "generated": "2026-12-08T15:58:51.249830-08:00",
+ "generated": "2026-12-09T20:00:15.024122-08:00",
  "ai": true,
  "ai_status": {
   "state": "ok",
   "detail": "gemini-3.5-flash-lite"
  },
- "overview": "Today's top stories highlight major developments across national politics, local municipal issues, and coastal policy. In San Francisco, city officials are working to address a budget deficit and regulate artificial intelligence labs amid ongoing downtown recovery efforts. Meanwhile, Hawaii faces critical discussions regarding coastal property rules and sea level rise alongside local pushback on resort expansions. Commercial real estate markets continue to see localized leasing activity and zoning shifts.",
+ "overview": "The Federal Reserve ended the year with an interest rate hike and signaled further borrowing cost increases for 2027, presenting ongoing challenges for commercial real estate markets. In San Francisco, local supervisors proposed competing restrictions on Flock surveillance data deletion timelines, and a 3.6 magnitude earthquake rattled the Bay Area. Meanwhile, the federal government pledged a three billion dollar loan to Hawaiian Electric for energy upgrades. State news also highlighted the selection of Todd Apo as the new CEO of the Office of Hawaiian Affairs.",
  "sections": [
   {
    "key": "general",
    "title": "Top news",
    "items": [
     {
-     "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-     "summary": "Alexandria Ocasio-Cortez declared her intention to run for the Senate in 2028 to replace retiring Senator Chuck Schumer.",
-     "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC"
-    },
-    {
-     "title": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
-     "summary": "Scientists produced the annual Arctic Report Card after federal funding was cut, finding that climate change continues to rapidly warm the region.",
-     "url": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
-     "source": "NPR"
+     "title": "Fed Raises Rates as Officials Signal More Increases Ahead",
+     "summary": "The Federal Reserve raised interest rates on Wednesday and signaled more increases are ahead to tame elevated inflation.",
+     "url": "https://www.nytimes.com/2026/12/09/business/economy/heres-the-latest.html",
+     "source": "NYT"
     }
    ]
   },
   {
    "key": "cre",
    "title": "Commercial real estate",
-   "items": []
+   "items": [
+    {
+     "title": "Fed Ends 2026 With Rate Hike and Signals Two More Increases for 2027",
+     "summary": "The commercial real estate market faces further math challenges heading into the new year after the Federal Reserve hiked interest rates.",
+     "url": "https://commercialobserver.com/2026/12/fed-interest-rate-hike-kevin-warsh-trump/",
+     "source": "Commercial Observer"
+    }
+   ]
   },
   {
    "key": "sf",
    "title": "San Francisco",
    "items": [
     {
-     "title": "Mayor instructs S.F. departments to close $386 million deficit",
-     "summary": "San Francisco's mayor instructed city departments to close a two-year $386 million budget deficit.",
-     "url": "https://missionlocal.org/2026/12/san-francisco-budget-deficit-millions-mayor-department-instructions/",
+     "title": "30 days or 3 minutes? S.F. supervisors propose dueling restrictions on Flock data.",
+     "summary": "San Francisco supervisors proposed dueling restrictions on how long the police department should retain Flock surveillance camera data.",
+     "url": "https://missionlocal.org/2026/12/dueling-flock-laws-sherrill-mccoy-fielder/",
      "source": "Mission Local"
     },
     {
-     "title": "Mayor Lurie extends El Niño emergency, opens $500K fund for flood damage",
-     "summary": "Mayor Lurie extended the El Niño emergency and opened a $500,000 fund to help residents with flood damage from rainstorms.",
-     "url": "https://missionlocal.org/2026/12/el-nino-2026-emergency-extension/",
-     "source": "Mission Local"
+     "title": "Earthquake jolts San Francisco",
+     "summary": "A magnitude 3.6 earthquake centered near Colma struck the region and was felt in parts of the Bay Area.",
+     "url": "https://sfstandard.com/2026/12/09/earthquake-jolts-san-francisco/",
+     "source": "SF Standard"
     },
     {
-     "title": "San Francisco supervisors move to regulate AI labs",
-     "summary": "San Francisco supervisors advanced legislation to raise hurdles for tech companies using certain light industrial spaces in the city to regulate AI labs.",
-     "url": "https://missionlocal.org/2026/12/pdr-zoning-control-fielder-land-use/",
-     "source": "Mission Local"
+     "title": "Fact-checking claims about San Francisco’s most controversial real estate tax break",
+     "summary": "An objective look examines what San Francisco's controversial BUILD Act real estate transfer tax cut would and wouldn't do.",
+     "url": "https://sfstandard.com/2026/12/09/build-act-mahmood-lurie-fact-check-housing/",
+     "source": "SF Standard"
     }
    ]
   },
@@ -59,39 +60,32 @@
    "title": "Hawaii",
    "items": [
     {
-     "title": "‘Broken System’: New Rules May Force Tough Calls On Sea Level Rise",
-     "summary": "New rules in Hawaii may force tough decisions for coastal property owners attempting to protect their homes from sea level rise and erosion.",
-     "url": "https://www.civilbeat.org/2026/12/broken-system-new-rules-may-force-tough-calls-on-sea-level-rise/",
+     "title": "Trump Lends HECO $3 Billion For Energy Upgrades",
+     "summary": "The federal government is lending HECO three billion dollars for energy upgrades, which is expected to save utility customers billions over 30 years.",
+     "url": "https://www.civilbeat.org/2026/12/trump-lends-heco-3-billion-for-energy-upgrades/",
      "source": "Civil Beat"
     },
     {
-     "title": "Hanalei’s Priciest Hotel Faces Local Pushback On Expansion Bid",
-     "summary": "Starwood faces local pushback in Hanalei over an expansion bid to build six homes starting around $10 million apiece.",
-     "url": "https://www.civilbeat.org/2026/12/hanaleis-priciest-hotel-faces-local-pushback-on-expansion-bid/",
-     "source": "Civil Beat"
+     "title": "Todd Apo becomes the next Office of Hawaiian Affairs CEO",
+     "summary": "Former Honolulu City Council member and real estate executive Todd Apo was selected as the new CEO of the Office of Hawaiian Affairs.",
+     "url": "https://www.staradvertiser.com/2026/12/09/breaking-news/todd-apo-becomes-the-next-office-of-hawaiian-affairs-ceo/",
+     "source": "Star-Advertiser"
+    },
+    {
+     "title": "Feds pledge $3B in loans to HECO for energy projects",
+     "summary": "Federal officials pledged three billion dollars in low-interest loans to Hawaiian Electric for statewide energy infrastructure projects.",
+     "url": "https://www.staradvertiser.com/2026/12/09/hawaii-news/feds-pledge-3b-in-loans-to-heco-for-energy-projects/",
+     "source": "Star-Advertiser"
     }
    ]
   }
  ],
  "sports": {
-  "date": "20261208",
+  "date": "20261209",
   "nba": {
-   "count": 2,
+   "count": 0,
    "warriors": [],
-   "national": [
-    {
-     "matchup": "Celtics at Hawks",
-     "time": "4:00 PM",
-     "network": "Prime Video, ERADM",
-     "state": "pre"
-    },
-    {
-     "matchup": "Spurs at Grizzlies",
-     "time": "6:30 PM",
-     "network": "Prime Video, ERADM",
-     "state": "pre"
-    }
-   ]
+   "national": []
   },
   "nfl": {
    "count": 0,
@@ -108,19 +102,19 @@
   }
  },
  "wiki": {
-  "title": "Hilda Dajč",
-  "url": "https://en.wikipedia.org/wiki/Hilda_Daj%C4%8D",
-  "extract": "Hilda Dajč was a Yugoslav Jewish student and Holocaust victim. Her letters from the Sajmište concentration camp are effectively the only surviving documents written by Jewish prisoners held there, and represent one of the few surviving first-person accounts from German-occupied Serbia during the Holocaust.",
+  "title": "Louis Slotin",
+  "url": "https://en.wikipedia.org/wiki/Louis_Slotin",
+  "extract": "Louis Alexander Slotin was a Canadian physicist and chemist who took part in the Manhattan Project. Born and raised in the North End of Winnipeg, Manitoba, Slotin earned both his Bachelor of Science and Master of Science degrees from the University of Manitoba, and his doctorate in physical chemistry at King's College London in 1936. Afterwards, he joined the University of Chicago as a research associate to help design a cyclotron.",
   "otd": [
    {
-    "year": 2024,
-    "text": "The Syrian civil war ended when Bashar al-Assad's party, the Syrian Ba'ath Party, surrendered to the Syrian opposition.",
-    "url": "https://en.wikipedia.org/wiki/Syrian_civil_war"
+    "year": 2021,
+    "text": "A tornado struck an Amazon warehouse in Edwardsville, Illinois, US, during a period of increased holiday demand, killing six sheltering workers.",
+    "url": "https://en.wikipedia.org/wiki/Edwardsville_Amazon_warehouse_collapse"
    },
    {
-    "year": 2013,
-    "text": "After a fatal bus accident in the Little India subzone of Singapore, angry mobs of workers attacked the bus involved and emergency vehicles, the first riot in the country in over 40 years.",
-    "url": "https://en.wikipedia.org/wiki/Little_India%2C_Singapore"
+    "year": 1993,
+    "text": "The video game Doom, later considered the \"father\" of the first-person shooter genre, is released.",
+    "url": "https://en.wikipedia.org/wiki/Doom_(1993_video_game)"
    }
   ]
  },
