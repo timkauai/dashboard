@@ -1,20 +1,32 @@
 {
- "generated": "2026-12-09T20:00:15.024122-08:00",
- "ai": true,
+ "generated": "2026-12-10T22:30:09.361639-08:00",
+ "ai": false,
  "ai_status": {
-  "state": "ok",
-  "detail": "gemini-3.5-flash-lite"
+  "state": "failed",
+  "detail": "gemini-3.5-flash-lite: HTTP 503 {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",     \"status\": \"UNAVAILABLE\"   } }  | gemini-2.5-flash: HTTP 404 {   \"error\": {     \"code\": 404,     \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your c"
  },
- "overview": "The Federal Reserve ended the year with an interest rate hike and signaled further borrowing cost increases for 2027, presenting ongoing challenges for commercial real estate markets. In San Francisco, local supervisors proposed competing restrictions on Flock surveillance data deletion timelines, and a 3.6 magnitude earthquake rattled the Bay Area. Meanwhile, the federal government pledged a three billion dollar loan to Hawaiian Electric for energy upgrades. State news also highlighted the selection of Todd Apo as the new CEO of the Office of Hawaiian Affairs.",
+ "overview": "",
  "sections": [
   {
    "key": "general",
    "title": "Top news",
    "items": [
     {
-     "title": "Fed Raises Rates as Officials Signal More Increases Ahead",
-     "summary": "The Federal Reserve raised interest rates on Wednesday and signaled more increases are ahead to tame elevated inflation.",
-     "url": "https://www.nytimes.com/2026/12/09/business/economy/heres-the-latest.html",
+     "title": "This Is the Heart of Europe’s Discontent",
+     "summary": "",
+     "url": "https://www.nytimes.com/2026/12/11/opinion/europe-economy-far-right.html",
+     "source": "NYT"
+    },
+    {
+     "title": "Africa's $10bn startup boom in question as firms close shop",
+     "summary": "",
+     "url": "https://www.bbc.co.uk/news/articles/cw2030nv7e46o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC"
+    },
+    {
+     "title": "Israel’s Eisenkot Plans a Sharp Course Change. He’ll Need to Work Fast.",
+     "summary": "",
+     "url": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html",
      "source": "NYT"
     }
    ]
@@ -24,9 +36,21 @@
    "title": "Commercial real estate",
    "items": [
     {
-     "title": "Fed Ends 2026 With Rate Hike and Signals Two More Increases for 2027",
-     "summary": "The commercial real estate market faces further math challenges heading into the new year after the Federal Reserve hiked interest rates.",
-     "url": "https://commercialobserver.com/2026/12/fed-interest-rate-hike-kevin-warsh-trump/",
+     "title": "Northwind Group, InterVest Provide $432M Loan for Brooklyn Luxury Condo Tower",
+     "summary": "",
+     "url": "https://commercialobserver.com/2026/12/northwind-group-intervest-provide-432m-loan-one-montague-place/",
+     "source": "Commercial Observer"
+    },
+    {
+     "title": "Cityview, Groma Launch $750M Multifamily Venture Targeting L.A., Boston",
+     "summary": "",
+     "url": "https://commercialobserver.com/2026/12/cityview-groma-750-multifamily-la-boston/",
+     "source": "Commercial Observer"
+    },
+    {
+     "title": "Aquarian Holdings Originates $49M Construction Loan on N.J. Senior Housing",
+     "summary": "",
+     "url": "https://commercialobserver.com/2026/12/aquarian-holdings-49m-construction-loan-copperwood-senior-living/",
      "source": "Commercial Observer"
     }
    ]
@@ -36,21 +60,21 @@
    "title": "San Francisco",
    "items": [
     {
-     "title": "30 days or 3 minutes? S.F. supervisors propose dueling restrictions on Flock data.",
-     "summary": "San Francisco supervisors proposed dueling restrictions on how long the police department should retain Flock surveillance camera data.",
-     "url": "https://missionlocal.org/2026/12/dueling-flock-laws-sherrill-mccoy-fielder/",
-     "source": "Mission Local"
-    },
-    {
-     "title": "Earthquake jolts San Francisco",
-     "summary": "A magnitude 3.6 earthquake centered near Colma struck the region and was felt in parts of the Bay Area.",
-     "url": "https://sfstandard.com/2026/12/09/earthquake-jolts-san-francisco/",
+     "title": "SF waives builder fees for Muni and childcare. Backers say the small fix is worth it",
+     "summary": "",
+     "url": "https://sfstandard.com/2026/12/10/sherrill-impact-fees-housing-development/",
      "source": "SF Standard"
     },
     {
-     "title": "Fact-checking claims about San Francisco’s most controversial real estate tax break",
-     "summary": "An objective look examines what San Francisco's controversial BUILD Act real estate transfer tax cut would and wouldn't do.",
-     "url": "https://sfstandard.com/2026/12/09/build-act-mahmood-lurie-fact-check-housing/",
+     "title": "S.F. supervisors cut taxes on sellers of pricey real estate",
+     "summary": "",
+     "url": "https://missionlocal.org/2026/12/san-francisco-real-estate-transfer-tax-cut-development-vote/",
+     "source": "Mission Local"
+    },
+    {
+     "title": "Why 2027 will be a defining year for women’s sports in the Bay Area",
+     "summary": "",
+     "url": "https://sfstandard.com/section-415/2026/12/10/2027-will-defining-year-women-s-sports-bay-area/",
      "source": "SF Standard"
     }
    ]
@@ -60,61 +84,95 @@
    "title": "Hawaii",
    "items": [
     {
-     "title": "Trump Lends HECO $3 Billion For Energy Upgrades",
-     "summary": "The federal government is lending HECO three billion dollars for energy upgrades, which is expected to save utility customers billions over 30 years.",
-     "url": "https://www.civilbeat.org/2026/12/trump-lends-heco-3-billion-for-energy-upgrades/",
+     "title": "Ex-Bissen Assistant Charged With Defrauding Maui County",
+     "summary": "",
+     "url": "https://www.civilbeat.org/2026/12/ex-bissen-assistant-charged-with-defrauding-maui-county/",
      "source": "Civil Beat"
     },
     {
-     "title": "Todd Apo becomes the next Office of Hawaiian Affairs CEO",
-     "summary": "Former Honolulu City Council member and real estate executive Todd Apo was selected as the new CEO of the Office of Hawaiian Affairs.",
-     "url": "https://www.staradvertiser.com/2026/12/09/breaking-news/todd-apo-becomes-the-next-office-of-hawaiian-affairs-ceo/",
+     "title": "Man reports being stabbed, beaten in Waipio",
+     "summary": "",
+     "url": "https://www.staradvertiser.com/2026/12/10/breaking-news/man-reports-being-stabbed-beaten-in-waipio/",
      "source": "Star-Advertiser"
     },
     {
-     "title": "Feds pledge $3B in loans to HECO for energy projects",
-     "summary": "Federal officials pledged three billion dollars in low-interest loans to Hawaiian Electric for statewide energy infrastructure projects.",
-     "url": "https://www.staradvertiser.com/2026/12/09/hawaii-news/feds-pledge-3b-in-loans-to-heco-for-energy-projects/",
-     "source": "Star-Advertiser"
+     "title": "Inmate Death Prompts Call To Stop Using Shipping Containers As Cells",
+     "summary": "",
+     "url": "https://www.civilbeat.org/2026/12/inmate-death-prompts-call-to-stop-using-shipping-containers-as-cells/",
+     "source": "Civil Beat"
     }
    ]
   }
  ],
  "sports": {
-  "date": "20261209",
+  "date": "20261210",
   "nba": {
-   "count": 0,
-   "warriors": [],
+   "count": 13,
+   "warriors": [
+    {
+     "matchup": "Nuggets at Warriors",
+     "time": "7:00 PM",
+     "network": "",
+     "state": "post"
+    }
+   ],
    "national": []
   },
   "nfl": {
-   "count": 0,
-   "primetime": [],
-   "all": []
+   "count": 1,
+   "primetime": [
+    {
+     "matchup": "Vikings at Patriots",
+     "time": "5:15 PM",
+     "network": "Prime Video",
+     "state": "post"
+    }
+   ],
+   "all": [
+    {
+     "matchup": "Vikings at Patriots",
+     "time": "5:15 PM",
+     "network": "Prime Video",
+     "state": "post"
+    }
+   ]
   },
   "golf": {
    "none": false,
    "name": "PGA Tour Q-School presented by Korn Ferry",
-   "state": "pre",
+   "state": "in",
    "detail": "",
    "start": "Wed Dec 9",
-   "leaders": []
+   "leaders": [
+    {
+     "name": "Travis Trace",
+     "score": "-6"
+    },
+    {
+     "name": "John Pak",
+     "score": "-6"
+    },
+    {
+     "name": "Adrien Dumont de Chassart",
+     "score": "-6"
+    }
+   ]
   }
  },
  "wiki": {
-  "title": "Louis Slotin",
-  "url": "https://en.wikipedia.org/wiki/Louis_Slotin",
-  "extract": "Louis Alexander Slotin was a Canadian physicist and chemist who took part in the Manhattan Project. Born and raised in the North End of Winnipeg, Manitoba, Slotin earned both his Bachelor of Science and Master of Science degrees from the University of Manitoba, and his doctorate in physical chemistry at King's College London in 1936. Afterwards, he joined the University of Chicago as a research associate to help design a cyclotron.",
+  "title": "Robert de Chesney",
+  "url": "https://en.wikipedia.org/wiki/Robert_de_Chesney",
+  "extract": "Robert de Chesney was a medieval English Bishop of Lincoln. He was the brother of an important royal official, William de Chesney, and the uncle of Gilbert Foliot, successively Bishop of Hereford and Bishop of London. Educated at Oxford or Paris, Chesney was Archdeacon of Leicester before he was elected bishop in December 1148.",
   "otd": [
    {
-    "year": 2021,
-    "text": "A tornado struck an Amazon warehouse in Edwardsville, Illinois, US, during a period of increased holiday demand, killing six sheltering workers.",
-    "url": "https://en.wikipedia.org/wiki/Edwardsville_Amazon_warehouse_collapse"
+    "year": 2024,
+    "text": "Urfan Sharif and Beinash Batool were found guilty of the murder of Sara Sharif, and were sentenced to life imprisonment.",
+    "url": "https://en.wikipedia.org/wiki/Murder_of_Sara_Sharif"
    },
    {
-    "year": 1993,
-    "text": "The video game Doom, later considered the \"father\" of the first-person shooter genre, is released.",
-    "url": "https://en.wikipedia.org/wiki/Doom_(1993_video_game)"
+    "year": 2008,
+    "text": "American stockbroker Bernie Madoff was arrested and charged with securities fraud in a $64.8 billion Ponzi scheme, the largest in history.",
+    "url": "https://en.wikipedia.org/wiki/Bernie_Madoff"
    }
   ]
  },
