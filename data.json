@@ -1,33 +1,27 @@
 {
- "generated": "2026-12-10T22:30:09.361639-08:00",
- "ai": false,
+ "generated": "2026-12-11T22:27:33.622712-08:00",
+ "ai": true,
  "ai_status": {
-  "state": "failed",
-  "detail": "gemini-3.5-flash-lite: HTTP 503 {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",     \"status\": \"UNAVAILABLE\"   } }  | gemini-2.5-flash: HTTP 404 {   \"error\": {     \"code\": 404,     \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your c"
+  "state": "ok",
+  "detail": "gemini-3.5-flash-lite"
  },
- "overview": "",
+ "overview": "Congress has passed a spending bill to avert a government shutdown, while international developments include ongoing ceasefire discussions regarding Ukraine and leadership shifts in Israel. In commercial real estate news, major medical office and corporate headquarters transactions highlight shifting strategies among prominent firms. San Francisco sees significant developments regarding local housing construction hurdles and public safety incidents. Meanwhile, in Hawaii, officials address corrections facilities and economic forecasts amidst ongoing regional updates.",
  "sections": [
   {
    "key": "general",
    "title": "Top news",
    "items": [
     {
-     "title": "This Is the Heart of Europe’s Discontent",
-     "summary": "",
-     "url": "https://www.nytimes.com/2026/12/11/opinion/europe-economy-far-right.html",
-     "source": "NYT"
-    },
-    {
-     "title": "Africa's $10bn startup boom in question as firms close shop",
-     "summary": "",
-     "url": "https://www.bbc.co.uk/news/articles/cw2030nv7e46o?at_medium=RSS&at_campaign=rss",
+     "title": "Senate passes funding bill to avert US government shutdown",
+     "summary": "The Senate voted in favour of spending legislation passed by the House, sending the bill to President Trump to avert a government shutdown.",
+     "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
      "source": "BBC"
     },
     {
-     "title": "Israel’s Eisenkot Plans a Sharp Course Change. He’ll Need to Work Fast.",
-     "summary": "",
-     "url": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html",
-     "source": "NYT"
+     "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+     "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and Trump-backed Christmas and New Year ceasefires.",
+     "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+     "source": "BBC"
     }
    ]
   },
@@ -36,21 +30,15 @@
    "title": "Commercial real estate",
    "items": [
     {
-     "title": "Northwind Group, InterVest Provide $432M Loan for Brooklyn Luxury Condo Tower",
-     "summary": "",
-     "url": "https://commercialobserver.com/2026/12/northwind-group-intervest-provide-432m-loan-one-montague-place/",
+     "title": "Chiron to Sell 179 Medical Office Properties to TPG for $1.2B",
+     "summary": "Chiron Real Estate agreed to sell 179 medical office properties and two mezzanine loans to TPG Real Estate for up to $1.2 billion.",
+     "url": "https://commercialobserver.com/2026/12/chiron-medical-office-tpg/",
      "source": "Commercial Observer"
     },
     {
-     "title": "Cityview, Groma Launch $750M Multifamily Venture Targeting L.A., Boston",
-     "summary": "",
-     "url": "https://commercialobserver.com/2026/12/cityview-groma-750-multifamily-la-boston/",
-     "source": "Commercial Observer"
-    },
-    {
-     "title": "Aquarian Holdings Originates $49M Construction Loan on N.J. Senior Housing",
-     "summary": "",
-     "url": "https://commercialobserver.com/2026/12/aquarian-holdings-49m-construction-loan-copperwood-senior-living/",
+     "title": "Jack in the Box Plans Orange County HQ Move, Sale of San Diego Office",
+     "summary": "Jack in the Box plans to relocate its headquarters to Orange County and sell its San Diego office property to reduce debt.",
+     "url": "https://commercialobserver.com/2026/12/jack-in-the-box-plans-orange-county-hq-move-sale-of-san-diego-office/",
      "source": "Commercial Observer"
     }
    ]
@@ -60,21 +48,15 @@
    "title": "San Francisco",
    "items": [
     {
-     "title": "SF waives builder fees for Muni and childcare. Backers say the small fix is worth it",
-     "summary": "",
-     "url": "https://sfstandard.com/2026/12/10/sherrill-impact-fees-housing-development/",
-     "source": "SF Standard"
-    },
-    {
-     "title": "S.F. supervisors cut taxes on sellers of pricey real estate",
-     "summary": "",
-     "url": "https://missionlocal.org/2026/12/san-francisco-real-estate-transfer-tax-cut-development-vote/",
+     "title": "Fed’s interest-rate hike makes S.F. housing harder to build, developers say",
+     "summary": "Developers say macroeconomic conditions, particularly the Fed's interest-rate hikes, are the largest factor preventing a housing boom in San Francisco.",
+     "url": "https://missionlocal.org/2026/12/san-francisco-interest-rate-housing-production-developers/",
      "source": "Mission Local"
     },
     {
-     "title": "Why 2027 will be a defining year for women’s sports in the Bay Area",
-     "summary": "",
-     "url": "https://sfstandard.com/section-415/2026/12/10/2027-will-defining-year-women-s-sports-bay-area/",
+     "title": "His case led to Chesa Boudin’s ouster. He was just sentenced to 21 years in prison",
+     "summary": "Troy McAlister was sentenced to 21 years in prison for a 2020 pedestrian crash case that led to the ouster of former District Attorney Chesa Boudin.",
+     "url": "https://sfstandard.com/2026/12/11/case-led-chesa-boudin-s-ouster-just-sentenced-21-years-prison/",
      "source": "SF Standard"
     }
    ]
@@ -84,58 +66,38 @@
    "title": "Hawaii",
    "items": [
     {
-     "title": "Ex-Bissen Assistant Charged With Defrauding Maui County",
-     "summary": "",
-     "url": "https://www.civilbeat.org/2026/12/ex-bissen-assistant-charged-with-defrauding-maui-county/",
+     "title": "Last Hawaiʻi Jail Inmates Removed From Shipping Containers",
+     "summary": "The director of Hawaii's correctional system issued a directive to state prisons and jails to end the use of shipping containers to house inmates.",
+     "url": "https://www.civilbeat.org/2026/12/last-hawaii-jail-inmates-removed-from-shipping-containers/",
      "source": "Civil Beat"
     },
     {
-     "title": "Man reports being stabbed, beaten in Waipio",
-     "summary": "",
-     "url": "https://www.staradvertiser.com/2026/12/10/breaking-news/man-reports-being-stabbed-beaten-in-waipio/",
+     "title": "Lihue man, 59, killed in crash after experiencing medical emergency",
+     "summary": "A 59-year-old Lihue man died after crashing a pickup truck on Kuhio Highway following a medical emergency, according to police.",
+     "url": "https://www.staradvertiser.com/2026/12/11/breaking-news/lihue-man-59-killed-in-crash-after-experiencing-medical-emergency/",
      "source": "Star-Advertiser"
-    },
-    {
-     "title": "Inmate Death Prompts Call To Stop Using Shipping Containers As Cells",
-     "summary": "",
-     "url": "https://www.civilbeat.org/2026/12/inmate-death-prompts-call-to-stop-using-shipping-containers-as-cells/",
-     "source": "Civil Beat"
     }
    ]
   }
  ],
  "sports": {
-  "date": "20261210",
+  "date": "20261211",
   "nba": {
-   "count": 13,
-   "warriors": [
-    {
-     "matchup": "Nuggets at Warriors",
-     "time": "7:00 PM",
-     "network": "",
-     "state": "post"
-    }
-   ],
-   "national": []
-  },
-  "nfl": {
    "count": 1,
-   "primetime": [
+   "warriors": [],
+   "national": [
     {
-     "matchup": "Vikings at Patriots",
-     "time": "5:15 PM",
-     "network": "Prime Video",
-     "state": "post"
-    }
-   ],
-   "all": [
-    {
-     "matchup": "Vikings at Patriots",
-     "time": "5:15 PM",
-     "network": "Prime Video",
+     "matchup": "Spurs at Celtics",
+     "time": "5:00 PM",
+     "network": "Prime Video, ERADM",
      "state": "post"
     }
    ]
+  },
+  "nfl": {
+   "count": 0,
+   "primetime": [],
+   "all": []
   },
   "golf": {
    "none": false,
@@ -145,34 +107,34 @@
    "start": "Wed Dec 9",
    "leaders": [
     {
+     "name": "Davis Riley",
+     "score": "-8"
+    },
+    {
      "name": "Travis Trace",
-     "score": "-6"
+     "score": "-8"
     },
     {
-     "name": "John Pak",
-     "score": "-6"
-    },
-    {
-     "name": "Adrien Dumont de Chassart",
-     "score": "-6"
+     "name": "Rico Hoey",
+     "score": "-7"
     }
    ]
   }
  },
  "wiki": {
-  "title": "Robert de Chesney",
-  "url": "https://en.wikipedia.org/wiki/Robert_de_Chesney",
-  "extract": "Robert de Chesney was a medieval English Bishop of Lincoln. He was the brother of an important royal official, William de Chesney, and the uncle of Gilbert Foliot, successively Bishop of Hereford and Bishop of London. Educated at Oxford or Paris, Chesney was Archdeacon of Leicester before he was elected bishop in December 1148.",
+  "title": "Hurricane Frances",
+  "url": "https://en.wikipedia.org/wiki/Hurricane_Frances",
+  "extract": "Hurricane Frances was the second of four Atlantic hurricanes to affect the U.S. state of Florida during the 2004 season. A deadly and destructive tropical cyclone, Frances also struck the Bahamas and other portions of the Southeastern United States. A Cape Verde hurricane, it formed on August 25 from a tropical wave in the tropical Atlantic Ocean. Within 18 hours of developing, the depression strengthened into Tropical Storm Frances, the sixth named storm of the season. By late the next day, Frances attained hurricane status, and it strengthened further to a major hurricane by August 27. On the following day, Frances became a Category 4 hurricane on the Saffir–Simpson scale, attaining maximum sustained winds of 145 mph (230 km/h). At the time, the hurricane was passing about 135 mi (215 km) north of Saint Thomas, U.S. Virgin Islands.",
   "otd": [
    {
-    "year": 2024,
-    "text": "Urfan Sharif and Beinash Batool were found guilty of the murder of Sara Sharif, and were sentenced to life imprisonment.",
-    "url": "https://en.wikipedia.org/wiki/Murder_of_Sara_Sharif"
+    "year": 2012,
+    "text": "North Korea made its first successful satellite launch, as Kwangmyŏngsŏng-3 Unit 2 reached orbit.",
+    "url": "https://en.wikipedia.org/wiki/Kwangmy%C5%8Fngs%C5%8Fng-3_Unit_2"
    },
    {
-    "year": 2008,
-    "text": "American stockbroker Bernie Madoff was arrested and charged with securities fraud in a $64.8 billion Ponzi scheme, the largest in history.",
-    "url": "https://en.wikipedia.org/wiki/Bernie_Madoff"
+    "year": 2000,
+    "text": "The U.S. Supreme Court halted the recount of ballots cast in Florida for the presidential election, effectively making George W. Bush the winner against Al Gore.",
+    "url": "https://en.wikipedia.org/wiki/Supreme_Court_of_the_United_States"
    }
   ]
  },
