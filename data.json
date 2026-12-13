@@ -1,26 +1,32 @@
 {
- "generated": "2026-12-11T22:27:33.622712-08:00",
- "ai": true,
+ "generated": "2026-12-12T21:08:33.973830-08:00",
+ "ai": false,
  "ai_status": {
-  "state": "ok",
-  "detail": "gemini-3.5-flash-lite"
+  "state": "failed",
+  "detail": "gemini-3.5-flash-lite: HTTP 503 {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",     \"status\": \"UNAVAILABLE\"   } }  | gemini-2.5-flash: HTTP 404 {   \"error\": {     \"code\": 404,     \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your c"
  },
- "overview": "Congress has passed a spending bill to avert a government shutdown, while international developments include ongoing ceasefire discussions regarding Ukraine and leadership shifts in Israel. In commercial real estate news, major medical office and corporate headquarters transactions highlight shifting strategies among prominent firms. San Francisco sees significant developments regarding local housing construction hurdles and public safety incidents. Meanwhile, in Hawaii, officials address corrections facilities and economic forecasts amidst ongoing regional updates.",
+ "overview": "",
  "sections": [
   {
    "key": "general",
    "title": "Top news",
    "items": [
     {
-     "title": "Senate passes funding bill to avert US government shutdown",
-     "summary": "The Senate voted in favour of spending legislation passed by the House, sending the bill to President Trump to avert a government shutdown.",
-     "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC"
+     "title": "Midterms End With Republican Victories in Louisiana House Runoffs",
+     "summary": "",
+     "url": "https://www.nytimes.com/2026/12/12/us/politics/12pol-louisiana-5th-district-runoff.html",
+     "source": "NYT"
     },
     {
-     "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-     "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and Trump-backed Christmas and New Year ceasefires.",
-     "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+     "title": "Milwaukee mosque leaders praise sacrifice of man killed by gunman",
+     "summary": "",
+     "url": "https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman",
+     "source": "NPR"
+    },
+    {
+     "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+     "summary": "",
+     "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
      "source": "BBC"
     }
    ]
@@ -31,14 +37,20 @@
    "items": [
     {
      "title": "Chiron to Sell 179 Medical Office Properties to TPG for $1.2B",
-     "summary": "Chiron Real Estate agreed to sell 179 medical office properties and two mezzanine loans to TPG Real Estate for up to $1.2 billion.",
+     "summary": "",
      "url": "https://commercialobserver.com/2026/12/chiron-medical-office-tpg/",
      "source": "Commercial Observer"
     },
     {
      "title": "Jack in the Box Plans Orange County HQ Move, Sale of San Diego Office",
-     "summary": "Jack in the Box plans to relocate its headquarters to Orange County and sell its San Diego office property to reduce debt.",
+     "summary": "",
      "url": "https://commercialobserver.com/2026/12/jack-in-the-box-plans-orange-county-hq-move-sale-of-san-diego-office/",
+     "source": "Commercial Observer"
+    },
+    {
+     "title": "Medical Office Building in Bedford-Stuyvesant Sells for $42M",
+     "summary": "",
+     "url": "https://commercialobserver.com/2026/12/233-nostrand-avenue-sale/",
      "source": "Commercial Observer"
     }
    ]
@@ -48,15 +60,21 @@
    "title": "San Francisco",
    "items": [
     {
-     "title": "Fed’s interest-rate hike makes S.F. housing harder to build, developers say",
-     "summary": "Developers say macroeconomic conditions, particularly the Fed's interest-rate hikes, are the largest factor preventing a housing boom in San Francisco.",
-     "url": "https://missionlocal.org/2026/12/san-francisco-interest-rate-housing-production-developers/",
+     "title": "Second victim dies after Haight-Ashbury stabbing, fire, and police shooting",
+     "summary": "",
+     "url": "https://sfstandard.com/2026/12/12/second-victim-dies-haight-ashbury-stabbing-fire-police-shooting/",
+     "source": "SF Standard"
+    },
+    {
+     "title": "‘We are all Jacky’: Thousands in S.F. protest killing of Chinese chef in New York",
+     "summary": "",
+     "url": "https://missionlocal.org/2026/12/thousands-protest-death-jacky-liang/",
      "source": "Mission Local"
     },
     {
-     "title": "His case led to Chesa Boudin’s ouster. He was just sentenced to 21 years in prison",
-     "summary": "Troy McAlister was sentenced to 21 years in prison for a 2020 pedestrian crash case that led to the ouster of former District Attorney Chesa Boudin.",
-     "url": "https://sfstandard.com/2026/12/11/case-led-chesa-boudin-s-ouster-just-sentenced-21-years-prison/",
+     "title": "Lowell High paraeducator identified as woman killed by off-duty border officer in Sunset",
+     "summary": "",
+     "url": "https://sfstandard.com/2026/12/12/olivia-kim-quinn-lowell-high-cbp-officer-shooting-sunset/",
      "source": "SF Standard"
     }
    ]
@@ -66,30 +84,43 @@
    "title": "Hawaii",
    "items": [
     {
-     "title": "Last Hawaiʻi Jail Inmates Removed From Shipping Containers",
-     "summary": "The director of Hawaii's correctional system issued a directive to state prisons and jails to end the use of shipping containers to house inmates.",
-     "url": "https://www.civilbeat.org/2026/12/last-hawaii-jail-inmates-removed-from-shipping-containers/",
+     "title": "Woman killed, man critically hurt in head-on crash on Maui",
+     "summary": "",
+     "url": "https://www.staradvertiser.com/2026/12/12/breaking-news/woman-killed-man-critically-hurt-in-head-on-crash-on-maui/",
+     "source": "Star-Advertiser"
+    },
+    {
+     "title": "Ceremony Marks New Effort To Identify USS Arizona Unknowns",
+     "summary": "",
+     "url": "https://www.civilbeat.org/2026/12/dpaa-uss-arizona-remains/",
      "source": "Civil Beat"
     },
     {
-     "title": "Lihue man, 59, killed in crash after experiencing medical emergency",
-     "summary": "A 59-year-old Lihue man died after crashing a pickup truck on Kuhio Highway following a medical emergency, according to police.",
-     "url": "https://www.staradvertiser.com/2026/12/11/breaking-news/lihue-man-59-killed-in-crash-after-experiencing-medical-emergency/",
+     "title": "Television and radio – Dec. 12, 2026",
+     "summary": "",
+     "url": "https://www.staradvertiser.com/2026/12/12/sports/television-and-radio-dec-12-2026/",
      "source": "Star-Advertiser"
     }
    ]
   }
  ],
  "sports": {
-  "date": "20261211",
+  "date": "20261212",
   "nba": {
-   "count": 1,
-   "warriors": [],
+   "count": 8,
+   "warriors": [
+    {
+     "matchup": "Warriors at Cavaliers",
+     "time": "5:00 PM",
+     "network": "",
+     "state": "post"
+    }
+   ],
    "national": [
     {
-     "matchup": "Spurs at Celtics",
-     "time": "5:00 PM",
-     "network": "Prime Video, ERADM",
+     "matchup": "Knicks at Heat",
+     "time": "5:30 PM",
+     "network": "ABC",
      "state": "post"
     }
    ]
@@ -107,34 +138,34 @@
    "start": "Wed Dec 9",
    "leaders": [
     {
-     "name": "Davis Riley",
-     "score": "-8"
-    },
-    {
-     "name": "Travis Trace",
-     "score": "-8"
-    },
-    {
      "name": "Rico Hoey",
-     "score": "-7"
+     "score": "-13"
+    },
+    {
+     "name": "Cole Hammer",
+     "score": "-10"
+    },
+    {
+     "name": "Greyson Sigg",
+     "score": "-9"
     }
    ]
   }
  },
  "wiki": {
-  "title": "Hurricane Frances",
-  "url": "https://en.wikipedia.org/wiki/Hurricane_Frances",
-  "extract": "Hurricane Frances was the second of four Atlantic hurricanes to affect the U.S. state of Florida during the 2004 season. A deadly and destructive tropical cyclone, Frances also struck the Bahamas and other portions of the Southeastern United States. A Cape Verde hurricane, it formed on August 25 from a tropical wave in the tropical Atlantic Ocean. Within 18 hours of developing, the depression strengthened into Tropical Storm Frances, the sixth named storm of the season. By late the next day, Frances attained hurricane status, and it strengthened further to a major hurricane by August 27. On the following day, Frances became a Category 4 hurricane on the Saffir–Simpson scale, attaining maximum sustained winds of 145 mph (230 km/h). At the time, the hurricane was passing about 135 mi (215 km) north of Saint Thomas, U.S. Virgin Islands.",
+  "title": "1995–96 Gillingham F.C. season",
+  "url": "https://en.wikipedia.org/wiki/1995%E2%80%9396_Gillingham_F.C._season",
+  "extract": "During the 1995–96 English football season, Gillingham F.C. competed in the Football League Third Division, the fourth tier of the English football league system. It was the 64th season in which Gillingham competed in the Football League, and the 46th since the club was voted back into the league in 1950. After being in severe financial difficulties for several months, Gillingham had been saved from going out of business during the summer of 1995 by new chairman Paul Scally, who purchased the club for a nominal fee and appointed Tony Pulis as the team's new manager. Having signed many new players, Gillingham began the season strongly with four consecutive wins and remained in the top three positions in the Third Division for the entire season, finishing in second place. The club thus gained promotion to the Second Division seven years after being relegated from the third tier.",
   "otd": [
    {
-    "year": 2012,
-    "text": "North Korea made its first successful satellite launch, as Kwangmyŏngsŏng-3 Unit 2 reached orbit.",
-    "url": "https://en.wikipedia.org/wiki/Kwangmy%C5%8Fngs%C5%8Fng-3_Unit_2"
+    "year": 2019,
+    "text": "Jo Swinson (pictured) steps down as Leader of the Liberal Democrats after losing her seat in the 2019 general election making her tenure the shortest in the party's history.",
+    "url": "https://en.wikipedia.org/wiki/Jo_Swinson"
    },
    {
-    "year": 2000,
-    "text": "The U.S. Supreme Court halted the recount of ballots cast in Florida for the presidential election, effectively making George W. Bush the winner against Al Gore.",
-    "url": "https://en.wikipedia.org/wiki/Supreme_Court_of_the_United_States"
+    "year": 2013,
+    "text": "Beyoncé (pictured) released her fifth studio album without any prior announcement or promotion; it sold 2.3 million copies before the end of the year.",
+    "url": "https://en.wikipedia.org/wiki/Beyonc%C3%A9"
    }
   ]
  },
