@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T21:08:33.973830-08:00",
+ "generated": "2026-12-13T20:18:47.236473-08:00",
  "ai": false,
  "ai_status": {
   "state": "failed",
@@ -12,22 +12,22 @@
    "title": "Top news",
    "items": [
     {
-     "title": "Midterms End With Republican Victories in Louisiana House Runoffs",
+     "title": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
      "summary": "",
-     "url": "https://www.nytimes.com/2026/12/12/us/politics/12pol-louisiana-5th-district-runoff.html",
+     "url": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
      "source": "NYT"
     },
     {
-     "title": "Milwaukee mosque leaders praise sacrifice of man killed by gunman",
+     "title": "Burnham will call out Putin if he joins G20 via video",
      "summary": "",
-     "url": "https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman",
-     "source": "NPR"
+     "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC"
     },
     {
-     "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+     "title": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
      "summary": "",
-     "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC"
+     "url": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
+     "source": "NPR"
     }
    ]
   },
@@ -36,21 +36,9 @@
    "title": "Commercial real estate",
    "items": [
     {
-     "title": "Chiron to Sell 179 Medical Office Properties to TPG for $1.2B",
+     "title": "Sunday Summary: Still Two and a Half Weeks Left",
      "summary": "",
-     "url": "https://commercialobserver.com/2026/12/chiron-medical-office-tpg/",
-     "source": "Commercial Observer"
-    },
-    {
-     "title": "Jack in the Box Plans Orange County HQ Move, Sale of San Diego Office",
-     "summary": "",
-     "url": "https://commercialobserver.com/2026/12/jack-in-the-box-plans-orange-county-hq-move-sale-of-san-diego-office/",
-     "source": "Commercial Observer"
-    },
-    {
-     "title": "Medical Office Building in Bedford-Stuyvesant Sells for $42M",
-     "summary": "",
-     "url": "https://commercialobserver.com/2026/12/233-nostrand-avenue-sale/",
+     "url": "https://commercialobserver.com/2026/12/sunday-summary-still-two-and-a-half-weeks-left/",
      "source": "Commercial Observer"
     }
    ]
@@ -60,21 +48,21 @@
    "title": "San Francisco",
    "items": [
     {
-     "title": "Second victim dies after Haight-Ashbury stabbing, fire, and police shooting",
+     "title": "Kawakami: ‘There’s more left’ — the 49ers’ NFC West triumph is just the first step",
      "summary": "",
-     "url": "https://sfstandard.com/2026/12/12/second-victim-dies-haight-ashbury-stabbing-fire-police-shooting/",
+     "url": "https://sfstandard.com/2026/12/13/49ers-nfc-west-champions-win-over-rams/",
      "source": "SF Standard"
     },
     {
-     "title": "‘We are all Jacky’: Thousands in S.F. protest killing of Chinese chef in New York",
+     "title": "Here’s what we know about a CBP officer’s killing of Olivia Kim Quinn",
      "summary": "",
-     "url": "https://missionlocal.org/2026/12/thousands-protest-death-jacky-liang/",
+     "url": "https://missionlocal.org/2026/12/olivia-kim-quinn-customs-border-protection-san-francisco-what-we-know/",
      "source": "Mission Local"
     },
     {
-     "title": "Lowell High paraeducator identified as woman killed by off-duty border officer in Sunset",
+     "title": "This SF supe is a rising bipartisan, behind-the-scenes operator",
      "summary": "",
-     "url": "https://sfstandard.com/2026/12/12/olivia-kim-quinn-lowell-high-cbp-officer-shooting-sunset/",
+     "url": "https://sfstandard.com/2026/12/13/power-play-supe-rising-operator/",
      "source": "SF Standard"
     }
    ]
@@ -84,88 +72,81 @@
    "title": "Hawaii",
    "items": [
     {
-     "title": "Woman killed, man critically hurt in head-on crash on Maui",
+     "title": "Ritorya Tamilo helps Wahine dominate Chaminade",
      "summary": "",
-     "url": "https://www.staradvertiser.com/2026/12/12/breaking-news/woman-killed-man-critically-hurt-in-head-on-crash-on-maui/",
+     "url": "https://www.staradvertiser.com/2026/12/13/sports/sports-breaking/ritorya-tamilo-helps-wahine-dominate-chaminade/",
      "source": "Star-Advertiser"
     },
     {
-     "title": "Ceremony Marks New Effort To Identify USS Arizona Unknowns",
+     "title": "Beth Fukumoto: How To Mend Hawaiʻi’s Most Dysfunctional Commission",
      "summary": "",
-     "url": "https://www.civilbeat.org/2026/12/dpaa-uss-arizona-remains/",
+     "url": "https://www.civilbeat.org/2026/12/how-to-mend-hawaiis-most-dysfunctional-commission/",
      "source": "Civil Beat"
     },
     {
-     "title": "Television and radio – Dec. 12, 2026",
+     "title": "Woman, 74, injured after vehicle overturns down Kunia embankment",
      "summary": "",
-     "url": "https://www.staradvertiser.com/2026/12/12/sports/television-and-radio-dec-12-2026/",
+     "url": "https://www.staradvertiser.com/2026/12/13/breaking-news/woman-74-injured-after-vehicle-overturns-down-kunia-embankment/",
      "source": "Star-Advertiser"
     }
    ]
   }
  ],
  "sports": {
-  "date": "20261212",
+  "date": "20261213",
   "nba": {
-   "count": 8,
-   "warriors": [
-    {
-     "matchup": "Warriors at Cavaliers",
-     "time": "5:00 PM",
-     "network": "",
-     "state": "post"
-    }
-   ],
-   "national": [
-    {
-     "matchup": "Knicks at Heat",
-     "time": "5:30 PM",
-     "network": "ABC",
-     "state": "post"
-    }
-   ]
+   "count": 6,
+   "warriors": [],
+   "national": []
   },
   "nfl": {
-   "count": 0,
-   "primetime": [],
+   "count": 13,
+   "primetime": [
+    {
+     "matchup": "Bills at Packers",
+     "time": "5:20 PM",
+     "network": "NBC",
+     "state": "in"
+    }
+   ],
    "all": []
   },
   "golf": {
    "none": false,
    "name": "PGA Tour Q-School presented by Korn Ferry",
-   "state": "in",
+   "state": "post",
    "detail": "",
    "start": "Wed Dec 9",
    "leaders": [
     {
      "name": "Rico Hoey",
+     "score": "-14"
+    },
+    {
+     "name": "Adrien Dumont de Chassart",
      "score": "-13"
     },
     {
-     "name": "Cole Hammer",
-     "score": "-10"
-    },
-    {
-     "name": "Greyson Sigg",
-     "score": "-9"
+     "name": "Matthew Watkins",
+     "score": "-11"
     }
    ]
   }
  },
  "wiki": {
-  "title": "1995–96 Gillingham F.C. season",
-  "url": "https://en.wikipedia.org/wiki/1995%E2%80%9396_Gillingham_F.C._season",
-  "extract": "During the 1995–96 English football season, Gillingham F.C. competed in the Football League Third Division, the fourth tier of the English football league system. It was the 64th season in which Gillingham competed in the Football League, and the 46th since the club was voted back into the league in 1950. After being in severe financial difficulties for several months, Gillingham had been saved from going out of business during the summer of 1995 by new chairman Paul Scally, who purchased the club for a nominal fee and appointed Tony Pulis as the team's new manager. Having signed many new players, Gillingham began the season strongly with four consecutive wins and remained in the top three positions in the Third Division for the entire season, finishing in second place. The club thus gained promotion to the Second Division seven years after being relegated from the third tier.",
+  "title": "Rugrats: Search for Reptar",
+  "url": "https://en.wikipedia.org/wiki/Rugrats%3A_Search_for_Reptar",
+  "extract": "Rugrats: Search for Reptar is a 1998 platform video game developed by n-Space and published by THQ. It was released in North America in the last quarter of 1998 and the PAL region in November 1998, exclusively for the PlayStation. Based on the television show Rugrats, the game follows the show's main character, Tommy Pickles, who has lost pieces of his Reptar puzzle and seeks to find them. It features stages based on episodes from the television show and minigames. Its sequel is Rugrats: Studio Tour (1999).",
   "otd": [
    {
-    "year": 2019,
-    "text": "Jo Swinson (pictured) steps down as Leader of the Liberal Democrats after losing her seat in the 2019 general election making her tenure the shortest in the party's history.",
-    "url": "https://en.wikipedia.org/wiki/Jo_Swinson"
+    "year": 2025,
+    "text": "Filmmakers Rob Reiner and Michele Singer Reiner are stabbed to death in their Brentwood, Los Angeles residence.",
+    "url": "https://en.wikipedia.org/wiki/Rob_Reiner"
    },
    {
-    "year": 2013,
-    "text": "Beyoncé (pictured) released her fifth studio album without any prior announcement or promotion; it sold 2.3 million copies before the end of the year.",
-    "url": "https://en.wikipedia.org/wiki/Beyonc%C3%A9"
+    "year": 2012,
+    "text": "A 20-year-old gunman shot twenty children and six adult staff members in a mass shooting at Sandy Hook Elementary School in Newtown, Connecticut.",
+    "url": "https://en.wikipedia.org/wiki/Sandy_Hook_Elementary_School_shooting"
    }
   ]
  },
