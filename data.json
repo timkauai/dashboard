@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T20:18:47.236473-08:00",
+ "generated": "2026-12-15T02:42:25.699317-08:00",
  "ai": false,
  "ai_status": {
   "state": "failed",
@@ -12,22 +12,22 @@
    "title": "Top news",
    "items": [
     {
-     "title": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
+     "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
      "summary": "",
-     "url": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
-     "source": "NYT"
-    },
-    {
-     "title": "Burnham will call out Putin if he joins G20 via video",
-     "summary": "",
-     "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+     "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
      "source": "BBC"
     },
     {
-     "title": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
+     "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
      "summary": "",
-     "url": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
+     "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
      "source": "NPR"
+    },
+    {
+     "title": "How to End Hamas’s Rule in Gaza",
+     "summary": "",
+     "url": "https://www.nytimes.com/2026/12/15/opinion/israel-eisenkot-gaza-hamas.html",
+     "source": "NYT"
     }
    ]
   },
@@ -36,9 +36,21 @@
    "title": "Commercial real estate",
    "items": [
     {
-     "title": "Sunday Summary: Still Two and a Half Weeks Left",
+     "title": "Construction Firm Urban Atelier Group Grows to 38K SF at Rudin’s 41 Madison Avenue",
      "summary": "",
-     "url": "https://commercialobserver.com/2026/12/sunday-summary-still-two-and-a-half-weeks-left/",
+     "url": "https://commercialobserver.com/2026/12/urban-atelier-lease-rudin-41-madison-avenue/",
+     "source": "Commercial Observer"
+    },
+    {
+     "title": "Tom Bow to Leave Durst Organization After 35-Year Run",
+     "summary": "",
+     "url": "https://commercialobserver.com/2026/12/tom-bow-departure-durst-organization/",
+     "source": "Commercial Observer"
+    },
+    {
+     "title": "Spear Physical Therapy Takes 3K-SF Retail Lease in Long Island City, Queens",
+     "summary": "",
+     "url": "https://commercialobserver.com/2026/12/spear-physical-therapy-lease-49-18-vernon-boulevard/",
      "source": "Commercial Observer"
     }
    ]
@@ -48,22 +60,22 @@
    "title": "San Francisco",
    "items": [
     {
-     "title": "Kawakami: ‘There’s more left’ — the 49ers’ NFC West triumph is just the first step",
+     "title": "Mayor Lurie wants voters to rejigger homeless spending mandates",
      "summary": "",
-     "url": "https://sfstandard.com/2026/12/13/49ers-nfc-west-champions-win-over-rams/",
-     "source": "SF Standard"
-    },
-    {
-     "title": "Here’s what we know about a CBP officer’s killing of Olivia Kim Quinn",
-     "summary": "",
-     "url": "https://missionlocal.org/2026/12/olivia-kim-quinn-customs-border-protection-san-francisco-what-we-know/",
+     "url": "https://missionlocal.org/2026/12/san-francisco-homeless-fund-proposal-proposition-c/",
      "source": "Mission Local"
     },
     {
-     "title": "This SF supe is a rising bipartisan, behind-the-scenes operator",
+     "title": "Private listing backlash: California regulators take aim at real estate ‘secret databases’",
      "summary": "",
-     "url": "https://sfstandard.com/2026/12/13/power-play-supe-rising-operator/",
+     "url": "https://sfstandard.com/2026/12/14/private-listing-california-crackdown/",
      "source": "SF Standard"
+    },
+    {
+     "title": "Tenants at problem S.F. housing complex tell landlords: ‘Get out’",
+     "summary": "",
+     "url": "https://missionlocal.org/2026/12/alice-griffith-john-stewart-san-francisco-advocacy/",
+     "source": "Mission Local"
     }
    ]
   },
@@ -72,43 +84,49 @@
    "title": "Hawaii",
    "items": [
     {
-     "title": "Ritorya Tamilo helps Wahine dominate Chaminade",
+     "title": "Through tireless repetition, Kahuku sharpshooter Kash Daley has been money",
      "summary": "",
-     "url": "https://www.staradvertiser.com/2026/12/13/sports/sports-breaking/ritorya-tamilo-helps-wahine-dominate-chaminade/",
+     "url": "https://www.staradvertiser.com/2026/12/15/sports/hawaii-prep-world/through-tireless-repetition-kahuku-sharpshooter-kash-daley-has-been-money/",
      "source": "Star-Advertiser"
     },
     {
-     "title": "Beth Fukumoto: How To Mend Hawaiʻi’s Most Dysfunctional Commission",
+     "title": "Word Row: Dec. 15",
      "summary": "",
-     "url": "https://www.civilbeat.org/2026/12/how-to-mend-hawaiis-most-dysfunctional-commission/",
+     "url": "https://www.civilbeat.org/2026/12/word-row-dec-15/",
      "source": "Civil Beat"
     },
     {
-     "title": "Woman, 74, injured after vehicle overturns down Kunia embankment",
+     "title": "Department of Health seeks authority to fine future polluters",
      "summary": "",
-     "url": "https://www.staradvertiser.com/2026/12/13/breaking-news/woman-74-injured-after-vehicle-overturns-down-kunia-embankment/",
+     "url": "https://www.staradvertiser.com/2026/12/15/hawaii-news/department-of-health-seeks-authority-to-fine-future-polluters/",
      "source": "Star-Advertiser"
     }
    ]
   }
  ],
  "sports": {
-  "date": "20261213",
+  "date": "20261215",
   "nba": {
-   "count": 6,
+   "count": 2,
    "warriors": [],
-   "national": []
+   "national": [
+    {
+     "matchup": "Spurs at Cavaliers",
+     "time": "5:00 PM",
+     "network": "NBC",
+     "state": "pre"
+    },
+    {
+     "matchup": "Nuggets at Trail Blazers",
+     "time": "8:00 PM",
+     "network": "NBC",
+     "state": "pre"
+    }
+   ]
   },
   "nfl": {
-   "count": 13,
-   "primetime": [
-    {
-     "matchup": "Bills at Packers",
-     "time": "5:20 PM",
-     "network": "NBC",
-     "state": "in"
-    }
-   ],
+   "count": 0,
+   "primetime": [],
    "all": []
   },
   "golf": {
@@ -134,19 +152,19 @@
   }
  },
  "wiki": {
-  "title": "Rugrats: Search for Reptar",
-  "url": "https://en.wikipedia.org/wiki/Rugrats%3A_Search_for_Reptar",
-  "extract": "Rugrats: Search for Reptar is a 1998 platform video game developed by n-Space and published by THQ. It was released in North America in the last quarter of 1998 and the PAL region in November 1998, exclusively for the PlayStation. Based on the television show Rugrats, the game follows the show's main character, Tommy Pickles, who has lost pieces of his Reptar puzzle and seeks to find them. It features stages based on episodes from the television show and minigames. Its sequel is Rugrats: Studio Tour (1999).",
+  "title": "Brian Eaton",
+  "url": "https://en.wikipedia.org/wiki/Brian_Eaton",
+  "extract": "Air Vice-Marshal Brian Alexander Eaton, was a senior commander in the Royal Australian Air Force (RAAF). Born in Tasmania and raised in Victoria, he joined the RAAF in 1936 and was promoted to flight lieutenant on the outbreak of World War II. He held training positions before being posted to No. 3 Squadron at the beginning of 1943, flying P‑40 Kittyhawk fighter-bombers in North Africa. Despite being shot down three times within ten days soon after arriving, Eaton quickly rose to become the unit's commanding officer and, by year's end, had been awarded the Distinguished Flying Cross. His leadership earned him the Distinguished Service Order and Bar in 1944–45, and command of No. 239 Wing RAF in Italy, with the temporary rank of group captain. He was also awarded the US Silver Star in 1946 in recognition of his war service.",
   "otd": [
    {
-    "year": 2025,
-    "text": "Filmmakers Rob Reiner and Michele Singer Reiner are stabbed to death in their Brentwood, Los Angeles residence.",
-    "url": "https://en.wikipedia.org/wiki/Rob_Reiner"
+    "year": 2019,
+    "text": "Citizenship Amendment Act protests: 10 to 15 local women blockaded a major road in Delhi, India, to protest the exclusion of Muslims from the amended Citizenship Act.",
+    "url": "https://en.wikipedia.org/wiki/Citizenship_Amendment_Act_protests"
    },
    {
-    "year": 2012,
-    "text": "A 20-year-old gunman shot twenty children and six adult staff members in a mass shooting at Sandy Hook Elementary School in Newtown, Connecticut.",
-    "url": "https://en.wikipedia.org/wiki/Sandy_Hook_Elementary_School_shooting"
+    "year": 2013,
+    "text": "The South Sudanese Civil War began when three opposition leaders voted to boycott the meeting of the National Liberation Council in Juba.",
+    "url": "https://en.wikipedia.org/wiki/South_Sudanese_Civil_War"
    }
   ]
  },
