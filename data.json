@@ -1,21 +1,33 @@
 {
- "generated": "2026-12-15T22:25:53.541684-08:00",
- "ai": true,
+ "generated": "2026-12-16T13:37:03.493732-08:00",
+ "ai": false,
  "ai_status": {
-  "state": "ok",
-  "detail": "gemini-3.5-flash-lite"
+  "state": "failed",
+  "detail": "gemini-3.5-flash-lite: HTTP 503 {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",     \"status\": \"UNAVAILABLE\"   } }  | gemini-2.5-flash: HTTP 404 {   \"error\": {     \"code\": 404,     \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your c"
  },
- "overview": "Today's top news features developments from the G20 summit in Miami, where discussions on the war in Ukraine took center stage. In commercial real estate, Brookfield reports that the U.S. market is poised for a recovery by 2027 led by alternative sectors. San Francisco continues to process the release of dashcam footage and community responses surrounding the fatal shooting of Olivia Kim Quinn. Meanwhile, Hawaii officials and county councils are addressing critical policy matters, including Maui vacation rental rezoning and legal definitions of criminal recidivism.",
+ "overview": "",
  "sections": [
   {
    "key": "general",
    "title": "Top news",
    "items": [
     {
-     "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-     "summary": "President Trump closed the two-day G20 summit at his Miami resort, stating Putin wants a peace deal while Zelensky does not.",
-     "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+     "title": "Letitia James, NY Attorney General, Opens Nvidia Investigation",
+     "summary": "",
+     "url": "https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai-attorney-general.html",
+     "source": "NYT"
+    },
+    {
+     "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+     "summary": "",
+     "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
      "source": "BBC"
+    },
+    {
+     "title": "'Morning Edition' hosts revisit their favorite interviews of 2026",
+     "summary": "",
+     "url": "https://www.npr.org/2026/12/16/g-s1-159699/morning-edition-favorite-interviews-2026",
+     "source": "NPR"
     }
    ]
   },
@@ -24,15 +36,21 @@
    "title": "Commercial real estate",
    "items": [
     {
-     "title": "U.S. Poised for CRE Recovery in 2027, Led by Alternative Sectors: Brookfield",
-     "summary": "Brookfield reported that declining supply has positioned U.S. commercial real estate for a recovery by 2027, led by alternative sectors.",
-     "url": "https://commercialobserver.com/2026/12/u-s-cre-recovery-2027-brookfield/",
+     "title": "As Many as 7 in 10 New York Jobs Affected by AI: Report",
+     "summary": "",
+     "url": "https://commercialobserver.com/2026/12/kathy-hochul-futureworks-report-ai-jobs-new-york/",
      "source": "Commercial Observer"
     },
     {
-     "title": "Torchlight Investors Buys $245M Non-Performing Loan of Santa Monica Multifamily",
-     "summary": "Torchlight Investors acquired a $245 million non-performing senior mortgage loan secured by the Park Santa Monica multifamily property.",
-     "url": "https://commercialobserver.com/2026/12/torchlight-investors-buys-245m-non-performing-loan-santa-monica-multifamily/",
+     "title": "Gap-Anchored Retail Condominium Sells to Aurora Capital for $27M",
+     "summary": "",
+     "url": "https://commercialobserver.com/2026/12/170-broadway-sale-aurora-capital/",
+     "source": "Commercial Observer"
+    },
+    {
+     "title": "FedEx Buys Its Distribution Center at 660 12th Avenue for $317M",
+     "summary": "",
+     "url": "https://commercialobserver.com/2026/12/fedex-buys-distribution-center-660-12th-avenue/",
      "source": "Commercial Observer"
     }
    ]
@@ -42,21 +60,21 @@
    "title": "San Francisco",
    "items": [
     {
-     "title": "Video: SFPD releases dashcam showing final minutes of Olivia Kim Quinn’s life",
-     "summary": "The San Francisco Police Department released four minutes of dashcam footage showing Olivia Kim Quinn's actions before her fatal shooting.",
-     "url": "https://missionlocal.org/2026/12/video-sfpd-olivia-kim-quinn-cbp-officer-shooting/",
+     "title": "Navy vet charged with murdering 2 at Bible study in Haight-Ashbury",
+     "summary": "",
+     "url": "https://sfstandard.com/2026/12/16/navy-vet-charged-murdering-2-haight-ashbury-bible-study/",
+     "source": "SF Standard"
+    },
+    {
+     "title": "Bayview Buzz: Spill your tea on the T-Line and celebrate Kwanzaa at the library",
+     "summary": "",
+     "url": "https://missionlocal.org/2026/12/bayview-buzz-spill-your-tea-on-the-t-line-and-celebrate-kwanzaa-at-the-library/",
      "source": "Mission Local"
     },
     {
-     "title": "S.F. supervisor asks to divert $12.8M toward homeless families",
-     "summary": "An S.F. supervisor requested to divert $12.8 million toward homeless families, potentially reigniting a housing revenue debate with the mayor.",
-     "url": "https://missionlocal.org/2026/12/sf-supervisor-jackie-fielder-homeless-families/",
-     "source": "Mission Local"
-    },
-    {
-     "title": "Party on, SF: The city wants to make it easier to throw downtown ragers outdoors",
-     "summary": "San Francisco proposed a cheaper and faster permit process to encourage more outdoor celebrations and events downtown.",
-     "url": "https://sfstandard.com/2026/12/15/permitsf-new-legislation-party-permits/",
+     "title": "Baby payday: SF to give cash to new and expectant moms",
+     "summary": "",
+     "url": "https://sfstandard.com/2026/12/16/san-francisco-cash-for-moms-baby-boost/",
      "source": "SF Standard"
     }
    ]
@@ -66,43 +84,50 @@
    "title": "Hawaii",
    "items": [
     {
-     "title": "Vacation Rentals Under Scrutiny As Maui Weighs Rezoning",
-     "summary": "The Maui County Council is weighing rezoning that puts hundreds of housing units in apartment-zoned areas under scrutiny.",
-     "url": "https://www.civilbeat.org/2026/12/vacation-rentals-under-scrutiny-as-maui-weighs-rezoning/",
+     "title": "Hawaiian Electric Blames Trees For Outages. Show Us The Data",
+     "summary": "",
+     "url": "https://www.civilbeat.org/2026/12/hawaiian-electric-blames-trees-for-outages-show-us-the-data/",
      "source": "Civil Beat"
     },
     {
-     "title": "Prosecutor, AG Slam Changing Definition Of Repeat Offender",
-     "summary": "Honolulu Prosecutor Steve Alm strongly opposed a Hawaii state council proposal to change the definition of repeat offenders.",
-     "url": "https://www.civilbeat.org/2026/12/prosecutor-ag-slam-changing-definition-of-repeat-offender/",
-     "source": "Civil Beat"
+     "title": "Man, 76, dies after being struck by SUV on Big Island",
+     "summary": "",
+     "url": "https://www.staradvertiser.com/2026/12/16/breaking-news/man-76-dies-after-being-struck-by-suv-on-big-island/",
+     "source": "Star-Advertiser"
     },
     {
-     "title": "Trump Administration Ordered To Remove FEMA Immigration Enforcement Rules",
-     "summary": "The Trump administration was ordered to remove FEMA immigration rules in a lawsuit where Hawaii is a plaintiff.",
-     "url": "https://www.civilbeat.org/2026/12/trump-administration-ordered-to-remove-fema-immigration-enforcement-rules/",
+     "title": "In Honolulu, Tall Grass Gets Cited, But Building Violations Get A Pass",
+     "summary": "",
+     "url": "https://www.civilbeat.org/2026/12/in-honolulu-tall-grass-gets-cited-but-building-violations-get-a-pass/",
      "source": "Civil Beat"
     }
    ]
   }
  ],
  "sports": {
-  "date": "20261215",
+  "date": "20261216",
   "nba": {
-   "count": 2,
-   "warriors": [],
+   "count": 13,
+   "warriors": [
+    {
+     "matchup": "Warriors at Pacers",
+     "time": "4:00 PM",
+     "network": "DAZN IND",
+     "state": "pre"
+    }
+   ],
    "national": [
     {
-     "matchup": "Spurs at Cavaliers",
-     "time": "5:00 PM",
-     "network": "NBC",
-     "state": "post"
+     "matchup": "Wizards at Celtics",
+     "time": "4:00 PM",
+     "network": "ESPN, MNMT",
+     "state": "pre"
     },
     {
-     "matchup": "Nuggets at Trail Blazers",
-     "time": "8:00 PM",
-     "network": "NBC",
-     "state": "in"
+     "matchup": "Lakers at Timberwolves",
+     "time": "6:30 PM",
+     "network": "ESPN, Spectrum Sports Net, Spectrum Sports Net +, DAZN MIN",
+     "state": "pre"
     }
    ]
   },
