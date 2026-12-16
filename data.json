@@ -1,33 +1,21 @@
 {
- "generated": "2026-12-15T02:42:25.699317-08:00",
- "ai": false,
+ "generated": "2026-12-15T22:25:53.541684-08:00",
+ "ai": true,
  "ai_status": {
-  "state": "failed",
-  "detail": "gemini-3.5-flash-lite: HTTP 503 {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",     \"status\": \"UNAVAILABLE\"   } }  | gemini-2.5-flash: HTTP 404 {   \"error\": {     \"code\": 404,     \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your c"
+  "state": "ok",
+  "detail": "gemini-3.5-flash-lite"
  },
- "overview": "",
+ "overview": "Today's top news features developments from the G20 summit in Miami, where discussions on the war in Ukraine took center stage. In commercial real estate, Brookfield reports that the U.S. market is poised for a recovery by 2027 led by alternative sectors. San Francisco continues to process the release of dashcam footage and community responses surrounding the fatal shooting of Olivia Kim Quinn. Meanwhile, Hawaii officials and county councils are addressing critical policy matters, including Maui vacation rental rezoning and legal definitions of criminal recidivism.",
  "sections": [
   {
    "key": "general",
    "title": "Top news",
    "items": [
     {
-     "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-     "summary": "",
-     "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+     "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+     "summary": "President Trump closed the two-day G20 summit at his Miami resort, stating Putin wants a peace deal while Zelensky does not.",
+     "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
      "source": "BBC"
-    },
-    {
-     "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
-     "summary": "",
-     "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
-     "source": "NPR"
-    },
-    {
-     "title": "How to End Hamas’s Rule in Gaza",
-     "summary": "",
-     "url": "https://www.nytimes.com/2026/12/15/opinion/israel-eisenkot-gaza-hamas.html",
-     "source": "NYT"
     }
    ]
   },
@@ -36,21 +24,15 @@
    "title": "Commercial real estate",
    "items": [
     {
-     "title": "Construction Firm Urban Atelier Group Grows to 38K SF at Rudin’s 41 Madison Avenue",
-     "summary": "",
-     "url": "https://commercialobserver.com/2026/12/urban-atelier-lease-rudin-41-madison-avenue/",
+     "title": "U.S. Poised for CRE Recovery in 2027, Led by Alternative Sectors: Brookfield",
+     "summary": "Brookfield reported that declining supply has positioned U.S. commercial real estate for a recovery by 2027, led by alternative sectors.",
+     "url": "https://commercialobserver.com/2026/12/u-s-cre-recovery-2027-brookfield/",
      "source": "Commercial Observer"
     },
     {
-     "title": "Tom Bow to Leave Durst Organization After 35-Year Run",
-     "summary": "",
-     "url": "https://commercialobserver.com/2026/12/tom-bow-departure-durst-organization/",
-     "source": "Commercial Observer"
-    },
-    {
-     "title": "Spear Physical Therapy Takes 3K-SF Retail Lease in Long Island City, Queens",
-     "summary": "",
-     "url": "https://commercialobserver.com/2026/12/spear-physical-therapy-lease-49-18-vernon-boulevard/",
+     "title": "Torchlight Investors Buys $245M Non-Performing Loan of Santa Monica Multifamily",
+     "summary": "Torchlight Investors acquired a $245 million non-performing senior mortgage loan secured by the Park Santa Monica multifamily property.",
+     "url": "https://commercialobserver.com/2026/12/torchlight-investors-buys-245m-non-performing-loan-santa-monica-multifamily/",
      "source": "Commercial Observer"
     }
    ]
@@ -60,22 +42,22 @@
    "title": "San Francisco",
    "items": [
     {
-     "title": "Mayor Lurie wants voters to rejigger homeless spending mandates",
-     "summary": "",
-     "url": "https://missionlocal.org/2026/12/san-francisco-homeless-fund-proposal-proposition-c/",
+     "title": "Video: SFPD releases dashcam showing final minutes of Olivia Kim Quinn’s life",
+     "summary": "The San Francisco Police Department released four minutes of dashcam footage showing Olivia Kim Quinn's actions before her fatal shooting.",
+     "url": "https://missionlocal.org/2026/12/video-sfpd-olivia-kim-quinn-cbp-officer-shooting/",
      "source": "Mission Local"
     },
     {
-     "title": "Private listing backlash: California regulators take aim at real estate ‘secret databases’",
-     "summary": "",
-     "url": "https://sfstandard.com/2026/12/14/private-listing-california-crackdown/",
+     "title": "S.F. supervisor asks to divert $12.8M toward homeless families",
+     "summary": "An S.F. supervisor requested to divert $12.8 million toward homeless families, potentially reigniting a housing revenue debate with the mayor.",
+     "url": "https://missionlocal.org/2026/12/sf-supervisor-jackie-fielder-homeless-families/",
+     "source": "Mission Local"
+    },
+    {
+     "title": "Party on, SF: The city wants to make it easier to throw downtown ragers outdoors",
+     "summary": "San Francisco proposed a cheaper and faster permit process to encourage more outdoor celebrations and events downtown.",
+     "url": "https://sfstandard.com/2026/12/15/permitsf-new-legislation-party-permits/",
      "source": "SF Standard"
-    },
-    {
-     "title": "Tenants at problem S.F. housing complex tell landlords: ‘Get out’",
-     "summary": "",
-     "url": "https://missionlocal.org/2026/12/alice-griffith-john-stewart-san-francisco-advocacy/",
-     "source": "Mission Local"
     }
    ]
   },
@@ -84,22 +66,22 @@
    "title": "Hawaii",
    "items": [
     {
-     "title": "Through tireless repetition, Kahuku sharpshooter Kash Daley has been money",
-     "summary": "",
-     "url": "https://www.staradvertiser.com/2026/12/15/sports/hawaii-prep-world/through-tireless-repetition-kahuku-sharpshooter-kash-daley-has-been-money/",
-     "source": "Star-Advertiser"
-    },
-    {
-     "title": "Word Row: Dec. 15",
-     "summary": "",
-     "url": "https://www.civilbeat.org/2026/12/word-row-dec-15/",
+     "title": "Vacation Rentals Under Scrutiny As Maui Weighs Rezoning",
+     "summary": "The Maui County Council is weighing rezoning that puts hundreds of housing units in apartment-zoned areas under scrutiny.",
+     "url": "https://www.civilbeat.org/2026/12/vacation-rentals-under-scrutiny-as-maui-weighs-rezoning/",
      "source": "Civil Beat"
     },
     {
-     "title": "Department of Health seeks authority to fine future polluters",
-     "summary": "",
-     "url": "https://www.staradvertiser.com/2026/12/15/hawaii-news/department-of-health-seeks-authority-to-fine-future-polluters/",
-     "source": "Star-Advertiser"
+     "title": "Prosecutor, AG Slam Changing Definition Of Repeat Offender",
+     "summary": "Honolulu Prosecutor Steve Alm strongly opposed a Hawaii state council proposal to change the definition of repeat offenders.",
+     "url": "https://www.civilbeat.org/2026/12/prosecutor-ag-slam-changing-definition-of-repeat-offender/",
+     "source": "Civil Beat"
+    },
+    {
+     "title": "Trump Administration Ordered To Remove FEMA Immigration Enforcement Rules",
+     "summary": "The Trump administration was ordered to remove FEMA immigration rules in a lawsuit where Hawaii is a plaintiff.",
+     "url": "https://www.civilbeat.org/2026/12/trump-administration-ordered-to-remove-fema-immigration-enforcement-rules/",
+     "source": "Civil Beat"
     }
    ]
   }
@@ -114,13 +96,13 @@
      "matchup": "Spurs at Cavaliers",
      "time": "5:00 PM",
      "network": "NBC",
-     "state": "pre"
+     "state": "post"
     },
     {
      "matchup": "Nuggets at Trail Blazers",
      "time": "8:00 PM",
      "network": "NBC",
-     "state": "pre"
+     "state": "in"
     }
    ]
   },
@@ -152,19 +134,19 @@
   }
  },
  "wiki": {
-  "title": "Brian Eaton",
-  "url": "https://en.wikipedia.org/wiki/Brian_Eaton",
-  "extract": "Air Vice-Marshal Brian Alexander Eaton, was a senior commander in the Royal Australian Air Force (RAAF). Born in Tasmania and raised in Victoria, he joined the RAAF in 1936 and was promoted to flight lieutenant on the outbreak of World War II. He held training positions before being posted to No. 3 Squadron at the beginning of 1943, flying P‑40 Kittyhawk fighter-bombers in North Africa. Despite being shot down three times within ten days soon after arriving, Eaton quickly rose to become the unit's commanding officer and, by year's end, had been awarded the Distinguished Flying Cross. His leadership earned him the Distinguished Service Order and Bar in 1944–45, and command of No. 239 Wing RAF in Italy, with the temporary rank of group captain. He was also awarded the US Silver Star in 1946 in recognition of his war service.",
+  "title": "Anna Anderson",
+  "url": "https://en.wikipedia.org/wiki/Anna_Anderson",
+  "extract": "Anna Anderson was an impostor who claimed to be Grand Duchess Anastasia Nikolaevna of Russia. Anastasia, the youngest daughter of the last Tsar and Tsarina of Russia, Nicholas II and Alexandra, was murdered along with her parents and siblings on 17 July 1918 by Bolshevik revolutionaries in Yekaterinburg, Russia, but the location of her body was unknown until 2007.",
   "otd": [
    {
-    "year": 2019,
-    "text": "Citizenship Amendment Act protests: 10 to 15 local women blockaded a major road in Delhi, India, to protest the exclusion of Muslims from the amended Citizenship Act.",
-    "url": "https://en.wikipedia.org/wiki/Citizenship_Amendment_Act_protests"
+    "year": 2014,
+    "text": "A hostage crisis in a Lindt chocolate café in Martin Place, Sydney, Australia, ended with police storming the building, killing the perpetrator and one of the hostages.",
+    "url": "https://en.wikipedia.org/wiki/Lindt_Cafe_siege"
    },
    {
-    "year": 2013,
-    "text": "The South Sudanese Civil War began when three opposition leaders voted to boycott the meeting of the National Liberation Council in Juba.",
-    "url": "https://en.wikipedia.org/wiki/South_Sudanese_Civil_War"
+    "year": 2012,
+    "text": "A woman was gang-raped and fatally assaulted on a bus in Delhi, generating protests across India against inadequate security for women.",
+    "url": "https://en.wikipedia.org/wiki/2012_Delhi_gang_rape_and_murder"
    }
   ]
  },
