@@ -1,33 +1,21 @@
 {
- "generated": "2026-12-16T13:37:03.493732-08:00",
- "ai": false,
+ "generated": "2026-12-17T10:17:02.870426-08:00",
+ "ai": true,
  "ai_status": {
-  "state": "failed",
-  "detail": "gemini-3.5-flash-lite: HTTP 503 {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",     \"status\": \"UNAVAILABLE\"   } }  | gemini-2.5-flash: HTTP 404 {   \"error\": {     \"code\": 404,     \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your c"
+  "state": "ok",
+  "detail": "gemini-3.5-flash-lite"
  },
- "overview": "",
+ "overview": "Global electricity infrastructure challenges made headlines as Nigeria suffered nationwide blackouts following consecutive grid collapses. In the commercial real estate sector, a significant $224 million loan was secured to refinance a major Sun Belt industrial portfolio. Domestically, San Francisco's Mayor Lurie addressed the city's housing affordability and outlined his vision for tech industry growth, while Silicon Valley continued to experience extreme residential demand and surging suburban rents. Meanwhile, in Hawaii, Kauaʻi became the third county to enact property tax relief legislation aimed at protecting generational lands and longtime families from skyrocketing valuations.",
  "sections": [
   {
    "key": "general",
    "title": "Top news",
    "items": [
     {
-     "title": "Letitia James, NY Attorney General, Opens Nvidia Investigation",
-     "summary": "",
-     "url": "https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai-attorney-general.html",
-     "source": "NYT"
-    },
-    {
-     "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-     "summary": "",
-     "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+     "title": "Nigeria hit by nationwide blackouts after power grid collapse",
+     "summary": "Nigeria experienced nationwide blackouts after suffering two power grid collapses in as many days, exposing long-standing electricity sector challenges.",
+     "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
      "source": "BBC"
-    },
-    {
-     "title": "'Morning Edition' hosts revisit their favorite interviews of 2026",
-     "summary": "",
-     "url": "https://www.npr.org/2026/12/16/g-s1-159699/morning-edition-favorite-interviews-2026",
-     "source": "NPR"
     }
    ]
   },
@@ -36,21 +24,9 @@
    "title": "Commercial real estate",
    "items": [
     {
-     "title": "As Many as 7 in 10 New York Jobs Affected by AI: Report",
-     "summary": "",
-     "url": "https://commercialobserver.com/2026/12/kathy-hochul-futureworks-report-ai-jobs-new-york/",
-     "source": "Commercial Observer"
-    },
-    {
-     "title": "Gap-Anchored Retail Condominium Sells to Aurora Capital for $27M",
-     "summary": "",
-     "url": "https://commercialobserver.com/2026/12/170-broadway-sale-aurora-capital/",
-     "source": "Commercial Observer"
-    },
-    {
-     "title": "FedEx Buys Its Distribution Center at 660 12th Avenue for $317M",
-     "summary": "",
-     "url": "https://commercialobserver.com/2026/12/fedex-buys-distribution-center-660-12th-avenue/",
+     "title": "Barings Refis Sun Belt Industrial Portfolio With $224M Loan",
+     "summary": "A joint venture secured a $223.6 million loan to refinance a 10-property industrial portfolio in the Southern United States.",
+     "url": "https://commercialobserver.com/2026/12/barings-sun-belt-industrial/",
      "source": "Commercial Observer"
     }
    ]
@@ -60,22 +36,22 @@
    "title": "San Francisco",
    "items": [
     {
-     "title": "Navy vet charged with murdering 2 at Bible study in Haight-Ashbury",
-     "summary": "",
-     "url": "https://sfstandard.com/2026/12/16/navy-vet-charged-murdering-2-haight-ashbury-bible-study/",
+     "title": "Silicon Valley apartments are so rare that a new Los Altos unit rented for $11K",
+     "summary": "Extreme pent-up demand for limited suburban housing in Silicon Valley drove a new Los Altos unit to rent for $11,000.",
+     "url": "https://sfstandard.com/2026/12/17/silicon-valley-apartments-rare-new-los-altos-unit-rented-11k/",
      "source": "SF Standard"
     },
     {
-     "title": "Bayview Buzz: Spill your tea on the T-Line and celebrate Kwanzaa at the library",
-     "summary": "",
-     "url": "https://missionlocal.org/2026/12/bayview-buzz-spill-your-tea-on-the-t-line-and-celebrate-kwanzaa-at-the-library/",
+     "title": "‘This city’s deeply unaffordable’: Two years in, Lurie confronts his biggest challenge",
+     "summary": "Reflecting on his first two years in office, San Francisco Mayor Lurie addressed the city's deep affordability crisis as his biggest challenge.",
+     "url": "https://sfstandard.com/2026/12/17/lurie-year-2-frustrated-sf-housing-affordability-crises-working/",
+     "source": "SF Standard"
+    },
+    {
+     "title": "Interview: Mayor Lurie says AI firms can’t repeat 2010s tech playbook",
+     "summary": "In a sit-down interview, Mayor Lurie stated that incoming artificial intelligence firms must not repeat the 2010s tech playbook.",
+     "url": "https://missionlocal.org/2026/12/mayor-daniel-lurie-interview-housing-ai-tech/",
      "source": "Mission Local"
-    },
-    {
-     "title": "Baby payday: SF to give cash to new and expectant moms",
-     "summary": "",
-     "url": "https://sfstandard.com/2026/12/16/san-francisco-cash-for-moms-baby-boost/",
-     "source": "SF Standard"
     }
    ]
   },
@@ -84,57 +60,51 @@
    "title": "Hawaii",
    "items": [
     {
-     "title": "Hawaiian Electric Blames Trees For Outages. Show Us The Data",
-     "summary": "",
-     "url": "https://www.civilbeat.org/2026/12/hawaiian-electric-blames-trees-for-outages-show-us-the-data/",
+     "title": "Saving Generational Lands: Kauaʻi Is 3rd County To Cut Taxes",
+     "summary": "Kauaʻi became the third Hawaii county to pass a tax relief law designed to help longtime families facing skyrocketing property taxes.",
+     "url": "https://www.civilbeat.org/2026/12/saving-generational-lands-kaua%ca%bbi-is-3rd-county-to-cut-taxes/",
      "source": "Civil Beat"
     },
     {
-     "title": "Man, 76, dies after being struck by SUV on Big Island",
-     "summary": "",
-     "url": "https://www.staradvertiser.com/2026/12/16/breaking-news/man-76-dies-after-being-struck-by-suv-on-big-island/",
+     "title": "Deep-sea mining permit moves closer to approval",
+     "summary": "NOAA advanced the nation's first application to recover minerals from the seafloor, moving deep-sea mining closer to approval.",
+     "url": "https://www.staradvertiser.com/2026/12/17/hawaii-news/deep-sea-mining-permit-moves-closer-to-approval/",
      "source": "Star-Advertiser"
     },
     {
-     "title": "In Honolulu, Tall Grass Gets Cited, But Building Violations Get A Pass",
-     "summary": "",
-     "url": "https://www.civilbeat.org/2026/12/in-honolulu-tall-grass-gets-cited-but-building-violations-get-a-pass/",
-     "source": "Civil Beat"
+     "title": "Unemployment spike, disasters would trigger aid",
+     "summary": "U.S. Senator Brian Schatz is leading an effort to establish a $2 billion federal fund for faster disaster and economic downturn aid.",
+     "url": "https://www.staradvertiser.com/2026/12/17/hawaii-news/unemployment-spike-disasters-would-trigger-aid/",
+     "source": "Star-Advertiser"
     }
    ]
   }
  ],
  "sports": {
-  "date": "20261216",
+  "date": "20261217",
   "nba": {
-   "count": 13,
-   "warriors": [
+   "count": 3,
+   "warriors": [],
+   "national": []
+  },
+  "nfl": {
+   "count": 1,
+   "primetime": [
     {
-     "matchup": "Warriors at Pacers",
-     "time": "4:00 PM",
-     "network": "DAZN IND",
+     "matchup": "49ers at Chargers",
+     "time": "5:15 PM",
+     "network": "Prime Video",
      "state": "pre"
     }
    ],
-   "national": [
+   "all": [
     {
-     "matchup": "Wizards at Celtics",
-     "time": "4:00 PM",
-     "network": "ESPN, MNMT",
-     "state": "pre"
-    },
-    {
-     "matchup": "Lakers at Timberwolves",
-     "time": "6:30 PM",
-     "network": "ESPN, Spectrum Sports Net, Spectrum Sports Net +, DAZN MIN",
+     "matchup": "49ers at Chargers",
+     "time": "5:15 PM",
+     "network": "Prime Video",
      "state": "pre"
     }
    ]
-  },
-  "nfl": {
-   "count": 0,
-   "primetime": [],
-   "all": []
   },
   "golf": {
    "none": false,
@@ -159,19 +129,19 @@
   }
  },
  "wiki": {
-  "title": "Anna Anderson",
-  "url": "https://en.wikipedia.org/wiki/Anna_Anderson",
-  "extract": "Anna Anderson was an impostor who claimed to be Grand Duchess Anastasia Nikolaevna of Russia. Anastasia, the youngest daughter of the last Tsar and Tsarina of Russia, Nicholas II and Alexandra, was murdered along with her parents and siblings on 17 July 1918 by Bolshevik revolutionaries in Yekaterinburg, Russia, but the location of her body was unknown until 2007.",
+  "title": "SMS Schleswig-Holstein",
+  "url": "https://en.wikipedia.org/wiki/SMS_Schleswig-Holstein",
+  "extract": "SMS Schleswig-Holstein was the last of the five pre-dreadnought-type Deutschland-class battleships built by the German Kaiserliche Marine. The ship, named for the province of Schleswig-Holstein, was laid down in the Germaniawerft shipyard in Kiel in August 1905 and commissioned into the fleet nearly three years later in July 1908. The ships of her class were already outdated by the time they entered service, being inferior in size, armor, firepower, and speed to the new generation of dreadnought battleships. She nevertheless saw extensive service over a career that lasted nearly forty years, across three iterations of the German Navy.",
   "otd": [
    {
-    "year": 2014,
-    "text": "A hostage crisis in a Lindt chocolate café in Martin Place, Sydney, Australia, ended with police storming the building, killing the perpetrator and one of the hostages.",
-    "url": "https://en.wikipedia.org/wiki/Lindt_Cafe_siege"
+    "year": 2021,
+    "text": "a psychiatric clinic was deliberately set on fire in Osaka, Japan killing 26 people.",
+    "url": "https://en.wikipedia.org/wiki/2021_Osaka_building_fire"
    },
    {
-    "year": 2012,
-    "text": "A woman was gang-raped and fatally assaulted on a bus in Delhi, generating protests across India against inadequate security for women.",
-    "url": "https://en.wikipedia.org/wiki/2012_Delhi_gang_rape_and_murder"
+    "year": 2016,
+    "text": "The first victims of a mass methanol poisoning, which eventually killed more than 70 people in Irkutsk, Russia, began arriving at hospitals.",
+    "url": "https://en.wikipedia.org/wiki/2016_Irkutsk_mass_methanol_poisoning"
    }
   ]
  },
