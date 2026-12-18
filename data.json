@@ -1,21 +1,33 @@
 {
- "generated": "2026-12-17T10:17:02.870426-08:00",
- "ai": true,
+ "generated": "2026-12-18T10:01:26.881482-08:00",
+ "ai": false,
  "ai_status": {
-  "state": "ok",
-  "detail": "gemini-3.5-flash-lite"
+  "state": "failed",
+  "detail": "gemini-3.5-flash-lite: HTTP 503 {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",     \"status\": \"UNAVAILABLE\"   } }  | gemini-2.5-flash: HTTP 404 {   \"error\": {     \"code\": 404,     \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your c"
  },
- "overview": "Global electricity infrastructure challenges made headlines as Nigeria suffered nationwide blackouts following consecutive grid collapses. In the commercial real estate sector, a significant $224 million loan was secured to refinance a major Sun Belt industrial portfolio. Domestically, San Francisco's Mayor Lurie addressed the city's housing affordability and outlined his vision for tech industry growth, while Silicon Valley continued to experience extreme residential demand and surging suburban rents. Meanwhile, in Hawaii, Kauaʻi became the third county to enact property tax relief legislation aimed at protecting generational lands and longtime families from skyrocketing valuations.",
+ "overview": "",
  "sections": [
   {
    "key": "general",
    "title": "Top news",
    "items": [
     {
-     "title": "Nigeria hit by nationwide blackouts after power grid collapse",
-     "summary": "Nigeria experienced nationwide blackouts after suffering two power grid collapses in as many days, exposing long-standing electricity sector challenges.",
-     "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+     "title": "Live Updates: Family and Officials Proclaim ‘We Are Jacky’ at Liang’s Funeral",
+     "summary": "",
+     "url": "https://www.nytimes.com/live/2026/12/18/nyregion/jacky-liang-funeral",
+     "source": "NYT"
+    },
+    {
+     "title": "We have never seen this many cyber-attacks. This is why they're happening",
+     "summary": "",
+     "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
      "source": "BBC"
+    },
+    {
+     "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+     "summary": "",
+     "url": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
+     "source": "NPR"
     }
    ]
   },
@@ -24,9 +36,21 @@
    "title": "Commercial real estate",
    "items": [
     {
-     "title": "Barings Refis Sun Belt Industrial Portfolio With $224M Loan",
-     "summary": "A joint venture secured a $223.6 million loan to refinance a 10-property industrial portfolio in the Southern United States.",
-     "url": "https://commercialobserver.com/2026/12/barings-sun-belt-industrial/",
+     "title": "2026’s Largest Investment Sales Outside of New York City",
+     "summary": "",
+     "url": "https://commercialobserver.com/2026/12/2026-largest-investment-sales-outside-of-new-york-city/",
+     "source": "Commercial Observer"
+    },
+    {
+     "title": "Camber Property Group Secures Financing for Stevenson Square’s Next Phase",
+     "summary": "",
+     "url": "https://commercialobserver.com/2026/12/camber-property-group-210m-financing-stevenson-square/",
+     "source": "Commercial Observer"
+    },
+    {
+     "title": "Mamdani Closes on Financing for 244 Affordable Senior Homes in Brooklyn",
+     "summary": "",
+     "url": "https://commercialobserver.com/2026/12/mamdani-financing-close-kingsborough-village/",
      "source": "Commercial Observer"
     }
    ]
@@ -36,22 +60,22 @@
    "title": "San Francisco",
    "items": [
     {
-     "title": "Silicon Valley apartments are so rare that a new Los Altos unit rented for $11K",
-     "summary": "Extreme pent-up demand for limited suburban housing in Silicon Valley drove a new Los Altos unit to rent for $11,000.",
-     "url": "https://sfstandard.com/2026/12/17/silicon-valley-apartments-rare-new-los-altos-unit-rented-11k/",
+     "title": "‘Silicon Valley has gone off the rails’: Billionaire Chris Larsen confronts AI risks",
+     "summary": "",
+     "url": "https://sfstandard.com/2026/12/18/billionaire-chris-larsen-pivots-nonprofit-focus-ai-s-existential-risks/",
      "source": "SF Standard"
     },
     {
-     "title": "‘This city’s deeply unaffordable’: Two years in, Lurie confronts his biggest challenge",
-     "summary": "Reflecting on his first two years in office, San Francisco Mayor Lurie addressed the city's deep affordability crisis as his biggest challenge.",
-     "url": "https://sfstandard.com/2026/12/17/lurie-year-2-frustrated-sf-housing-affordability-crises-working/",
-     "source": "SF Standard"
-    },
-    {
-     "title": "Interview: Mayor Lurie says AI firms can’t repeat 2010s tech playbook",
-     "summary": "In a sit-down interview, Mayor Lurie stated that incoming artificial intelligence firms must not repeat the 2010s tech playbook.",
-     "url": "https://missionlocal.org/2026/12/mayor-daniel-lurie-interview-housing-ai-tech/",
+     "title": "Tale of two Tenderloins: North and south conditions vary vastly",
+     "summary": "",
+     "url": "https://missionlocal.org/2026/12/a-tale-of-two-tenderloins/",
      "source": "Mission Local"
+    },
+    {
+     "title": "Kawakami: Threat levels and solutions to all the 49ers’ minor/major vulnerabilities",
+     "summary": "",
+     "url": "https://sfstandard.com/2026/12/18/49ers-super-bowl-threats-pineiro-kicking-injuries/",
+     "source": "SF Standard"
     }
    ]
   },
@@ -60,51 +84,44 @@
    "title": "Hawaii",
    "items": [
     {
-     "title": "Saving Generational Lands: Kauaʻi Is 3rd County To Cut Taxes",
-     "summary": "Kauaʻi became the third Hawaii county to pass a tax relief law designed to help longtime families facing skyrocketing property taxes.",
-     "url": "https://www.civilbeat.org/2026/12/saving-generational-lands-kaua%ca%bbi-is-3rd-county-to-cut-taxes/",
+     "title": "Latest Cat Colony Tracking Strategy: Scan Roadkill For Microchips",
+     "summary": "",
+     "url": "https://www.civilbeat.org/2026/12/tracking-hawaiis-cat-colonies-scan-roadkill-for-microchips/",
      "source": "Civil Beat"
     },
     {
-     "title": "Deep-sea mining permit moves closer to approval",
-     "summary": "NOAA advanced the nation's first application to recover minerals from the seafloor, moving deep-sea mining closer to approval.",
-     "url": "https://www.staradvertiser.com/2026/12/17/hawaii-news/deep-sea-mining-permit-moves-closer-to-approval/",
+     "title": "Micah Alejado, Titan Lacaden, coach Chris Brown stay with Hawaii",
+     "summary": "",
+     "url": "https://www.staradvertiser.com/2026/12/18/sports/alejado-lacaden-coach-brown-staying-st-coach-leaving/",
      "source": "Star-Advertiser"
     },
     {
-     "title": "Unemployment spike, disasters would trigger aid",
-     "summary": "U.S. Senator Brian Schatz is leading an effort to establish a $2 billion federal fund for faster disaster and economic downturn aid.",
-     "url": "https://www.staradvertiser.com/2026/12/17/hawaii-news/unemployment-spike-disasters-would-trigger-aid/",
-     "source": "Star-Advertiser"
+     "title": "Hawaiʻi Schools Sued For Refusing To Pay For Teen’s Mental Healthcare",
+     "summary": "",
+     "url": "https://www.civilbeat.org/2026/12/hawaii-schools-sued-for-refusing-to-pay-for-teens-mental-health-treatment/",
+     "source": "Civil Beat"
     }
    ]
   }
  ],
  "sports": {
-  "date": "20261217",
+  "date": "20261218",
   "nba": {
-   "count": 3,
-   "warriors": [],
-   "national": []
-  },
-  "nfl": {
-   "count": 1,
-   "primetime": [
+   "count": 12,
+   "warriors": [
     {
-     "matchup": "49ers at Chargers",
-     "time": "5:15 PM",
+     "matchup": "Warriors at Raptors",
+     "time": "4:00 PM",
      "network": "Prime Video",
      "state": "pre"
     }
    ],
-   "all": [
-    {
-     "matchup": "49ers at Chargers",
-     "time": "5:15 PM",
-     "network": "Prime Video",
-     "state": "pre"
-    }
-   ]
+   "national": []
+  },
+  "nfl": {
+   "count": 0,
+   "primetime": [],
+   "all": []
   },
   "golf": {
    "none": false,
@@ -129,19 +146,19 @@
   }
  },
  "wiki": {
-  "title": "SMS Schleswig-Holstein",
-  "url": "https://en.wikipedia.org/wiki/SMS_Schleswig-Holstein",
-  "extract": "SMS Schleswig-Holstein was the last of the five pre-dreadnought-type Deutschland-class battleships built by the German Kaiserliche Marine. The ship, named for the province of Schleswig-Holstein, was laid down in the Germaniawerft shipyard in Kiel in August 1905 and commissioned into the fleet nearly three years later in July 1908. The ships of her class were already outdated by the time they entered service, being inferior in size, armor, firepower, and speed to the new generation of dreadnought battleships. She nevertheless saw extensive service over a career that lasted nearly forty years, across three iterations of the German Navy.",
+  "title": "For Your Eyes Only (short story collection)",
+  "url": "https://en.wikipedia.org/wiki/For_Your_Eyes_Only_(short_story_collection)",
+  "extract": "For Your Eyes Only is a collection of short stories by Ian Fleming, and the eighth book to feature the fictional British Secret Service agent Commander James Bond. It was first published by Jonathan Cape on 11 April 1960. It marked a change of approach for Fleming, who had previously only written Bond stories as full-length novels.",
   "otd": [
    {
-    "year": 2021,
-    "text": "a psychiatric clinic was deliberately set on fire in Osaka, Japan killing 26 people.",
-    "url": "https://en.wikipedia.org/wiki/2021_Osaka_building_fire"
+    "year": 2023,
+    "text": "A series of mass protests began in Belgrade, Serbia, alleging electoral irregularities in the Serbian parliament and Belgrade city assembly elections.",
+    "url": "https://en.wikipedia.org/wiki/2023_Serbian_election_protests"
    },
    {
-    "year": 2016,
-    "text": "The first victims of a mass methanol poisoning, which eventually killed more than 70 people in Irkutsk, Russia, began arriving at hospitals.",
-    "url": "https://en.wikipedia.org/wiki/2016_Irkutsk_mass_methanol_poisoning"
+    "year": 2017,
+    "text": "An Amtrak Cascades passenger train derailed near DuPont, Washington, killing three people and injuring sixty-five others.",
+    "url": "https://en.wikipedia.org/wiki/Amtrak_Cascades"
    }
   ]
  },
