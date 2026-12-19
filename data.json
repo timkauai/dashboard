@@ -1,33 +1,21 @@
 {
- "generated": "2026-12-18T10:01:26.881482-08:00",
- "ai": false,
+ "generated": "2026-12-19T09:30:07.055674-08:00",
+ "ai": true,
  "ai_status": {
-  "state": "failed",
-  "detail": "gemini-3.5-flash-lite: HTTP 503 {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",     \"status\": \"UNAVAILABLE\"   } }  | gemini-2.5-flash: HTTP 404 {   \"error\": {     \"code\": 404,     \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your c"
+  "state": "ok",
+  "detail": "gemini-3.5-flash-lite"
  },
- "overview": "",
+ "overview": "Today's briefing covers key national developments, commercial real estate performance trends, local San Francisco governance, and regional news from Hawaii. U.S. office vacancy rates declined slightly in November, with major markets like New York, Los Angeles, and Miami outperforming the national average. In San Francisco, Mayor Lurie expanded a sobering center citywide despite pushback and stubborn local drug markets. Meanwhile, the state is moving forward with a twenty-two million dollar roundabout plan for downtown Hilo, and new agricultural leaders are taking the reins in the Hawaii legislature.",
  "sections": [
   {
    "key": "general",
    "title": "Top news",
    "items": [
     {
-     "title": "Live Updates: Family and Officials Proclaim ‘We Are Jacky’ at Liang’s Funeral",
-     "summary": "",
-     "url": "https://www.nytimes.com/live/2026/12/18/nyregion/jacky-liang-funeral",
+     "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+     "summary": "The U.S. is said to blame Russian spies for a deadly Serbian factory explosion at a major TNT producer that killed 14 people.",
+     "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
      "source": "NYT"
-    },
-    {
-     "title": "We have never seen this many cyber-attacks. This is why they're happening",
-     "summary": "",
-     "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC"
-    },
-    {
-     "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
-     "summary": "",
-     "url": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
-     "source": "NPR"
     }
    ]
   },
@@ -36,21 +24,9 @@
    "title": "Commercial real estate",
    "items": [
     {
-     "title": "2026’s Largest Investment Sales Outside of New York City",
-     "summary": "",
-     "url": "https://commercialobserver.com/2026/12/2026-largest-investment-sales-outside-of-new-york-city/",
-     "source": "Commercial Observer"
-    },
-    {
-     "title": "Camber Property Group Secures Financing for Stevenson Square’s Next Phase",
-     "summary": "",
-     "url": "https://commercialobserver.com/2026/12/camber-property-group-210m-financing-stevenson-square/",
-     "source": "Commercial Observer"
-    },
-    {
-     "title": "Mamdani Closes on Financing for 244 Affordable Senior Homes in Brooklyn",
-     "summary": "",
-     "url": "https://commercialobserver.com/2026/12/mamdani-financing-close-kingsborough-village/",
+     "title": "U.S. Office Vacancy Falls to 18.3% as NYC, L.A. and Miami Outperform",
+     "summary": "The national office vacancy rate declined slightly to 18.3 percent in November, with New York City, Los Angeles, and Miami outperforming.",
+     "url": "https://commercialobserver.com/2026/12/us-office-nyc-los-angeles-miami/",
      "source": "Commercial Observer"
     }
    ]
@@ -60,21 +36,9 @@
    "title": "San Francisco",
    "items": [
     {
-     "title": "‘Silicon Valley has gone off the rails’: Billionaire Chris Larsen confronts AI risks",
-     "summary": "",
-     "url": "https://sfstandard.com/2026/12/18/billionaire-chris-larsen-pivots-nonprofit-focus-ai-s-existential-risks/",
-     "source": "SF Standard"
-    },
-    {
-     "title": "Tale of two Tenderloins: North and south conditions vary vastly",
-     "summary": "",
-     "url": "https://missionlocal.org/2026/12/a-tale-of-two-tenderloins/",
-     "source": "Mission Local"
-    },
-    {
-     "title": "Kawakami: Threat levels and solutions to all the 49ers’ minor/major vulnerabilities",
-     "summary": "",
-     "url": "https://sfstandard.com/2026/12/18/49ers-super-bowl-threats-pineiro-kicking-injuries/",
+     "title": "Lurie expands $19M sobering center citywide amid empty chairs, stubborn drug markets",
+     "summary": "Mayor Lurie expanded a nineteen million dollar sobering center citywide amid empty chairs and stubborn drug markets, drawing pushback from SoMa.",
+     "url": "https://sfstandard.com/2026/12/18/lurie-expands-reset-sober-center-drug-markets/",
      "source": "SF Standard"
     }
    ]
@@ -84,44 +48,45 @@
    "title": "Hawaii",
    "items": [
     {
-     "title": "Latest Cat Colony Tracking Strategy: Scan Roadkill For Microchips",
-     "summary": "",
-     "url": "https://www.civilbeat.org/2026/12/tracking-hawaiis-cat-colonies-scan-roadkill-for-microchips/",
-     "source": "Civil Beat"
-    },
-    {
-     "title": "Micah Alejado, Titan Lacaden, coach Chris Brown stay with Hawaii",
-     "summary": "",
-     "url": "https://www.staradvertiser.com/2026/12/18/sports/alejado-lacaden-coach-brown-staying-st-coach-leaving/",
+     "title": "State proceeds with $22M roundabout plan for downtown Hilo",
+     "summary": "The state is moving forward with a twenty-two million dollar roundabout plan to transform a three-way intersection in downtown Hilo.",
+     "url": "https://www.staradvertiser.com/2026/12/19/hawaii-news/state-proceeds-with-22m-roundabout-plan-for-downtown-hilo/",
      "source": "Star-Advertiser"
-    },
-    {
-     "title": "Hawaiʻi Schools Sued For Refusing To Pay For Teen’s Mental Healthcare",
-     "summary": "",
-     "url": "https://www.civilbeat.org/2026/12/hawaii-schools-sued-for-refusing-to-pay-for-teens-mental-health-treatment/",
-     "source": "Civil Beat"
     }
    ]
   }
  ],
  "sports": {
-  "date": "20261218",
+  "date": "20261219",
   "nba": {
-   "count": 12,
-   "warriors": [
-    {
-     "matchup": "Warriors at Raptors",
-     "time": "4:00 PM",
-     "network": "Prime Video",
-     "state": "pre"
-    }
-   ],
+   "count": 4,
+   "warriors": [],
    "national": []
   },
   "nfl": {
-   "count": 0,
-   "primetime": [],
-   "all": []
+   "count": 2,
+   "primetime": [
+    {
+     "matchup": "Bears at Bills",
+     "time": "5:20 PM",
+     "network": "CBS",
+     "state": "pre"
+    }
+   ],
+   "all": [
+    {
+     "matchup": "Seahawks at Eagles",
+     "time": "2:00 PM",
+     "network": "Fox",
+     "state": "pre"
+    },
+    {
+     "matchup": "Bears at Bills",
+     "time": "5:20 PM",
+     "network": "CBS",
+     "state": "pre"
+    }
+   ]
   },
   "golf": {
    "none": false,
@@ -146,19 +111,19 @@
   }
  },
  "wiki": {
-  "title": "For Your Eyes Only (short story collection)",
-  "url": "https://en.wikipedia.org/wiki/For_Your_Eyes_Only_(short_story_collection)",
-  "extract": "For Your Eyes Only is a collection of short stories by Ian Fleming, and the eighth book to feature the fictional British Secret Service agent Commander James Bond. It was first published by Jonathan Cape on 11 April 1960. It marked a change of approach for Fleming, who had previously only written Bond stories as full-length novels.",
+  "title": "Martinique macaw",
+  "url": "https://en.wikipedia.org/wiki/Martinique_macaw",
+  "extract": "The Martinique macaw or orange-bellied macaw is a hypothetical extinct species of macaw which may have lived on the Lesser Antillean island of Martinique, in the eastern Caribbean Sea. It was scientifically described by Walter Rothschild in 1905, based on a 1630s description of blue and orange-yellow macaws by Jacques Bouton. No other evidence of its existence is known, but it may have been depicted in a 1626 painting. Some writers have suggested that the birds observed were actually blue-and-yellow macaws. The red-tailed blue-and-yellow macaw, another species named by Rothschild in 1907 based on a 1658 account, may be identical to the Martinique macaw, if either ever existed.",
   "otd": [
    {
-    "year": 2023,
-    "text": "A series of mass protests began in Belgrade, Serbia, alleging electoral irregularities in the Serbian parliament and Belgrade city assembly elections.",
-    "url": "https://en.wikipedia.org/wiki/2023_Serbian_election_protests"
+    "year": 2016,
+    "text": "Andrei Karlov, Russia's ambassador to Turkey, was assassinated at an art gallery in Ankara.",
+    "url": "https://en.wikipedia.org/wiki/Andrei_Karlov"
    },
    {
-    "year": 2017,
-    "text": "An Amtrak Cascades passenger train derailed near DuPont, Washington, killing three people and injuring sixty-five others.",
-    "url": "https://en.wikipedia.org/wiki/Amtrak_Cascades"
+    "year": 2013,
+    "text": "The European Space Agency's spacecraft Gaia was launched with the goal of constructing the largest and most precise star catalogue ever made.",
+    "url": "https://en.wikipedia.org/wiki/European_Space_Agency"
    }
   ]
  },
