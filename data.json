@@ -1,62 +1,63 @@
 {
- "generated": "2026-12-20T09:39:33.559395-08:00",
+ "generated": "2026-12-21T13:36:28.142578-08:00",
  "ai": true,
  "ai_status": {
   "state": "ok",
   "detail": "gemini-3.5-flash-lite"
  },
- "overview": "Congress approved a landmark college sports bill and blocked a major defense bill as the Senate wrapped up its work for the year. In San Francisco, commentators noted that a massive private housing fund cannot fix local rules without an overhaul from City Hall, while Union Square experiences a holiday boost. In Hawaii, lawmakers prepare for the upcoming legislative session with potential free meal and pre-K programs on the line, and Molly Picklum defeated Carissa Moore at the Pipe Masters. No commercial real estate items met the inclusion criteria for today's briefing.",
+ "overview": "Winter storms threaten holiday travel across the United States as freezing conditions leave thousands without power in the northwest. In the commercial real estate sector, lenders continue backing major portfolio refinancings and large corporate leases, highlighted by significant transactions in New York. San Francisco addresses municipal housing challenges while coping with severe weather risks and transit incidents. Meanwhile, Hawaii reports economic shifts including a dip in the jobless rate following recent hurricane recoveries, alongside updates on local government spending and housing initiatives.",
  "sections": [
   {
    "key": "general",
    "title": "Top news",
    "items": [
     {
-     "title": "Senate Blocks $1.15 Trillion Defense Bill, Threatening to End Six-Decade Streak",
-     "summary": "The Senate blocked a $1.15 trillion defense bill, threatening to end a six-decade streak of bipartisan action on the annual legislation.",
-     "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
-     "source": "NYT"
-    },
-    {
-     "title": "Congress Approves Landmark College Sports Bill, Sending It to Trump",
-     "summary": "Congress approved a landmark college sports bill and sent it to President Trump in an effort to stem chaos in college sports.",
-     "url": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html",
-     "source": "NYT"
-    },
-    {
-     "title": "Senate burns the midnight oil in last gasp of 119th Congress",
-     "summary": "The Senate wrapped up work for the year in the early hours of Sunday morning, approving a college sports overhaul without passing a defense bill.",
-     "url": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
-     "source": "NPR"
+     "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+     "summary": "More rain, snow, and powerful winds threaten winter travel and leave thousands without power in the northwest US.",
+     "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC"
     }
    ]
   },
   {
    "key": "cre",
    "title": "Commercial real estate",
-   "items": []
+   "items": [
+    {
+     "title": "Nuveen Real Estate Supplies $220M Refi for NYC-Area Self-Storage Portfolio",
+     "summary": "Nuveen Real Estate provided a $219.5 million loan to refinance an 11-asset self-storage portfolio in the New York metropolitan region.",
+     "url": "https://commercialobserver.com/2026/12/nuveen-real-estate-self-storage-nyc/",
+     "source": "Commercial Observer"
+    },
+    {
+     "title": "OpenAI Inks 190K-SF Lease at Rudin’s 32 Avenue of the Americas",
+     "summary": "Artificial intelligence firm OpenAI signed a 190,100-square-foot lease at Rudin's 32 Avenue of the Americas in Manhattan.",
+     "url": "https://commercialobserver.com/2026/12/openai-lease-rudin-32-avenue-of-the-americas/",
+     "source": "Commercial Observer"
+    }
+   ]
   },
   {
    "key": "sf",
    "title": "San Francisco",
    "items": [
     {
-     "title": "Opinion: OpenAI and Anthropic’s $240M housing fund can’t fix what City Hall won’t",
-     "summary": "An opinion piece argues that OpenAI and Anthropic's $240 million housing fund cannot solve San Francisco's shortage unless City Hall overhauls expensive building rules.",
-     "url": "https://sfstandard.com/opinion/2026/12/20/openai-anthropic-s-240m-housing-fund-can-t-fix-city-hall-won-t/",
+     "title": "Opinion: Memo to Lurie: SF’s dusty real estate portfolio is a housing plan waiting to happen",
+     "summary": "An opinion piece argues that San Francisco should utilize vacant garages, crumbling offices, and rec centers from its real estate portfolio for housing.",
+     "url": "https://sfstandard.com/opinion/2026/12/21/lurie-city-owned-property-housing/",
      "source": "SF Standard"
     },
     {
-     "title": "Union Square is slamming for the holidays. Next year could be even better",
-     "summary": "Boosters report that Union Square is busy for the holidays and suggest that next year could be an even bigger breakout year for shopping.",
-     "url": "https://sfstandard.com/2026/12/20/union-square-holiday-winter-walk-outlook/",
+     "title": "Flooding during Christmas week might be worse than Thanksgiving",
+     "summary": "Forecasters predict that Christmas week flooding in San Francisco could be worse than the flooding experienced on Thanksgiving.",
+     "url": "https://sfstandard.com/2026/12/21/flooding-christmas-week-might-worse-thanksgiving/",
      "source": "SF Standard"
     },
     {
-     "title": "Senate passes Valkyries resolution, unchanged, a day after Ted Cruz blocked it",
-     "summary": "The Senate passed a Valkyries resolution unchanged after a temporary block by Ted Cruz.",
-     "url": "https://sfstandard.com/2026/12/19/senate-passes-valkyries-resolution-ted-cruz-adam-schiff/",
-     "source": "SF Standard"
+     "title": "Person killed by Muni train in Inner Sunset",
+     "summary": "A person died after being struck by an N-Judah Muni train in San Francisco's Inner Sunset.",
+     "url": "https://missionlocal.org/2026/12/person-killed-muni-train-inner-sunset/",
+     "source": "Mission Local"
     }
    ]
   },
@@ -65,45 +66,64 @@
    "title": "Hawaii",
    "items": [
     {
-     "title": "Molly Picklum defeats Carissa Moore at Pipe Masters to win another world title",
-     "summary": "Molly Picklum defeated Hawaii's Carissa Moore in the final of the Pipe Masters on Oahu's North Shore to claim back-to-back surfing world titles.",
-     "url": "https://www.staradvertiser.com/2026/12/20/sports/sports-breaking/molly-picklum-defeats-carissa-moore-at-pipe-masters-to-win-another-world-title/",
+     "title": "Hawaii’s jobless rate dips to 2.7% in November",
+     "summary": "Hawaii's unemployment rate dipped to 2.7 percent in November as the labor market recovered from earlier hurricane disruptions on the Big Island and Kauai.",
+     "url": "https://www.staradvertiser.com/2026/12/21/hawaii-news/state-jobless-rate-dipped-to-2-7-in-november/",
      "source": "Star-Advertiser"
     },
     {
-     "title": "Free Meals, Pre-K, Afterschool Care On The Line At 2027 Legislature",
-     "summary": "Lawmakers in the upcoming 2027 legislature could offer parents relief by supporting free meals, pre-K, and afterschool care.",
-     "url": "https://www.civilbeat.org/2026/12/free-meals-afterschool-2027-hawaii-legislature/",
+     "title": "Environmentalists Notch Win In Maui County Coastal Land Battle",
+     "summary": "Environmentalists secured a win in a Maui County coastal land battle after unconstitutional coastal protections were removed to speed up Lahaina rebuilding.",
+     "url": "https://www.civilbeat.org/2026/12/environmentalists-notch-win-in-maui-county-coastal-land-battle/",
+     "source": "Civil Beat"
+    },
+    {
+     "title": "Honolulu Police Department shifts $21.6M due to salary deficit",
+     "summary": "The Honolulu Police Department is redirecting $21.6 million from equipment and operating expenses to address a projected fiscal salary shortfall.",
+     "url": "https://www.staradvertiser.com/2026/12/21/hawaii-news/hpd-shifts-21-6m-to-projected-salary-deficit/",
+     "source": "Star-Advertiser"
+    },
+    {
+     "title": "To Learn More About Oʻahu’s Homeless, Annual Count Now Two Days",
+     "summary": "Oahu's annual homeless count is expanding to two days to gather more complete information to help focus funding and programs.",
+     "url": "https://www.civilbeat.org/2026/12/to-learn-more-about-oahus-homeless-count-two-days/",
      "source": "Civil Beat"
     }
    ]
   }
  ],
  "sports": {
-  "date": "20261220",
+  "date": "20261221",
   "nba": {
    "count": 10,
-   "warriors": [
+   "warriors": [],
+   "national": [
     {
-     "matchup": "Warriors at Bucks",
-     "time": "5:00 PM",
-     "network": "NBA League Pass, MyMi, Bucks App",
+     "matchup": "Knicks at Cavaliers",
+     "time": "4:00 PM",
+     "network": "NBCSN",
      "state": "pre"
     }
-   ],
-   "national": []
+   ]
   },
   "nfl": {
-   "count": 12,
+   "count": 1,
    "primetime": [
     {
-     "matchup": "Lions at Vikings",
-     "time": "5:20 PM",
-     "network": "NBC",
+     "matchup": "Patriots at Chiefs",
+     "time": "5:15 PM",
+     "network": "ESPN, ABC",
      "state": "pre"
     }
    ],
-   "all": []
+   "all": [
+    {
+     "matchup": "Patriots at Chiefs",
+     "time": "5:15 PM",
+     "network": "ESPN, ABC",
+     "state": "pre"
+    }
+   ]
   },
   "golf": {
    "none": false,
@@ -128,19 +148,19 @@
   }
  },
  "wiki": {
-  "title": "In Memory of Theo Faiss",
-  "url": "https://en.wikipedia.org/wiki/In_Memory_of_Theo_Faiss",
-  "extract": "In Memory of Theo Faiss is the name of two related 1921 reliefs by the English sculptor Edith Maryon. A close associate of Anthroposophical Society leader Rudolf Steiner, Maryon made the work to commemorate the seven-year-old Theo Faiss, who was killed by an overturned horse-drawn wagon in 1914. Faiss had been well liked by the community in Dornach, Switzerland—the centre of Steiner's spiritual movement and the place where the Society was building the Goetheanum, a structure designed by Steiner, as its headquarters. In the years afterwards, Steiner frequently invoked Faiss's death, terming it a voluntary sacrifice that enveloped the Goetheanum with a protective spiritual sheath.",
+  "title": "Fredonian Rebellion",
+  "url": "https://en.wikipedia.org/wiki/Fredonian_Rebellion",
+  "extract": "The Fredonian Rebellion or Texan revolt of 1826 was the first attempt by Anglo-American settlers in Texas to secede from Mexico. The settlers, led by empresario Haden Edwards, declared independence from Mexican Texas and created the Republic of Fredonia near Nacogdoches. The short-lived republic encompassed the land the Mexican government had granted to Edwards in 1825 and included areas that had been previously settled. Edwards's actions soon alienated the established residents, and the increasing hostilities between them and settlers recruited by Edwards led Víctor Blanco of the Mexican government to revoke Edwards's contract.",
   "otd": [
    {
-    "year": 2007,
-    "text": "Pablo Picasso's Portrait of Suzanne Bloch was stolen from the São Paulo Museum of Art before being recovered about three weeks later.",
-    "url": "https://en.wikipedia.org/wiki/Pablo_Picasso"
+    "year": 2018,
+    "text": "Operatives of the British Special Boat Service boarded the container ship Grande Tema in the Thames Estuary to detain four stowaways who had threatened the crew.",
+    "url": "https://en.wikipedia.org/wiki/Special_Boat_Service"
    },
    {
-    "year": 2004,
-    "text": "£26.5 million in cash was stolen from the headquarters of Northern Bank in Belfast, Northern Ireland, in one of the largest bank robberies in British history.",
-    "url": "https://en.wikipedia.org/wiki/Northern_Bank_robbery"
+    "year": 2012,
+    "text": "Countries that were part of the Maya civilization celebrated the end-date of a 5,126-year-long cycle in the Mesoamerican Long Count calendar.",
+    "url": "https://en.wikipedia.org/wiki/Maya_civilization"
    }
   ]
  },
