@@ -1,21 +1,27 @@
 {
- "generated": "2026-12-21T13:36:28.142578-08:00",
+ "generated": "2026-12-22T11:51:36.107327-08:00",
  "ai": true,
  "ai_status": {
   "state": "ok",
   "detail": "gemini-3.5-flash-lite"
  },
- "overview": "Winter storms threaten holiday travel across the United States as freezing conditions leave thousands without power in the northwest. In the commercial real estate sector, lenders continue backing major portfolio refinancings and large corporate leases, highlighted by significant transactions in New York. San Francisco addresses municipal housing challenges while coping with severe weather risks and transit incidents. Meanwhile, Hawaii reports economic shifts including a dip in the jobless rate following recent hurricane recoveries, alongside updates on local government spending and housing initiatives.",
+ "overview": "Global tensions and economic pressures shape today's leading headlines, marked by international sabotage, shifting policy rules, and significant local updates. In the commercial real estate sector, developers continue securing substantial financing for major multifamily and hospitality projects across the country. Meanwhile, San Francisco officials navigate local policy challenges regarding municipal electricity prices and data centers. In Hawaii, state leaders address budget adjustments and demographic shifts while local planning authorities weigh upcoming luxury real estate expansions.",
  "sections": [
   {
    "key": "general",
    "title": "Top news",
    "items": [
     {
-     "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
-     "summary": "More rain, snow, and powerful winds threaten winter travel and leave thousands without power in the northwest US.",
-     "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC"
+     "title": "Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid",
+     "summary": "The Trump administration and Congress narrowed Medicare and Medicaid eligibility rules, leaving thousands of legal immigrants without care.",
+     "url": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
+     "source": "NYT"
+    },
+    {
+     "title": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
+     "summary": "Western intelligence officials state that drone explosions near Belgrade killing 20 people were part of a Russian sabotage campaign.",
+     "url": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
+     "source": "NYT"
     }
    ]
   },
@@ -24,15 +30,15 @@
    "title": "Commercial real estate",
    "items": [
     {
-     "title": "Nuveen Real Estate Supplies $220M Refi for NYC-Area Self-Storage Portfolio",
-     "summary": "Nuveen Real Estate provided a $219.5 million loan to refinance an 11-asset self-storage portfolio in the New York metropolitan region.",
-     "url": "https://commercialobserver.com/2026/12/nuveen-real-estate-self-storage-nyc/",
+     "title": "Corebridge Financial Loans $96M For Construction of Aventura Rental",
+     "summary": "Corebridge Financial supplied a $96 million construction loan for Veneto Aventura, a 208-apartment multifamily development in Florida.",
+     "url": "https://commercialobserver.com/2026/12/veneto-aventura-corebridge-financial/",
      "source": "Commercial Observer"
     },
     {
-     "title": "OpenAI Inks 190K-SF Lease at Rudin’s 32 Avenue of the Americas",
-     "summary": "Artificial intelligence firm OpenAI signed a 190,100-square-foot lease at Rudin's 32 Avenue of the Americas in Manhattan.",
-     "url": "https://commercialobserver.com/2026/12/openai-lease-rudin-32-avenue-of-the-americas/",
+     "title": "Gencom Secures $275M Refinancing for Billionaires’ Row Hotel",
+     "summary": "Banco Inbursa provided $275 million in refinancing to Gencom for the Thompson Central Park New York luxury hotel on Billionaires' Row.",
+     "url": "https://commercialobserver.com/2026/12/gencom-275m-refinancing-hotel-thompson-central-park/",
      "source": "Commercial Observer"
     }
    ]
@@ -42,22 +48,16 @@
    "title": "San Francisco",
    "items": [
     {
-     "title": "Opinion: Memo to Lurie: SF’s dusty real estate portfolio is a housing plan waiting to happen",
-     "summary": "An opinion piece argues that San Francisco should utilize vacant garages, crumbling offices, and rec centers from its real estate portfolio for housing.",
-     "url": "https://sfstandard.com/opinion/2026/12/21/lurie-city-owned-property-housing/",
-     "source": "SF Standard"
-    },
-    {
-     "title": "Flooding during Christmas week might be worse than Thanksgiving",
-     "summary": "Forecasters predict that Christmas week flooding in San Francisco could be worse than the flooding experienced on Thanksgiving.",
-     "url": "https://sfstandard.com/2026/12/21/flooding-christmas-week-might-worse-thanksgiving/",
-     "source": "SF Standard"
-    },
-    {
-     "title": "Person killed by Muni train in Inner Sunset",
-     "summary": "A person died after being struck by an N-Judah Muni train in San Francisco's Inner Sunset.",
-     "url": "https://missionlocal.org/2026/12/person-killed-muni-train-inner-sunset/",
+     "title": "S.F. extended its data-center moratorium. Don’t count on lower electricity bills.",
+     "summary": "Experts say San Francisco's extended citywide moratorium on data center development will do little to address rising electricity prices.",
+     "url": "https://missionlocal.org/2026/12/data-centers-electricity-rates-san-francisco/",
      "source": "Mission Local"
+    },
+    {
+     "title": "Final fantasy: California sues to shut down DraftKings games, claiming illegal betting",
+     "summary": "California Attorney General Rob Bonta sued to shut down DraftKings games, warning operators to comply with rules against illegal betting.",
+     "url": "https://sfstandard.com/2026/12/21/california-sues-draftkings-illegal-betting/",
+     "source": "SF Standard"
     }
    ]
   },
@@ -66,64 +66,51 @@
    "title": "Hawaii",
    "items": [
     {
-     "title": "Hawaii’s jobless rate dips to 2.7% in November",
-     "summary": "Hawaii's unemployment rate dipped to 2.7 percent in November as the labor market recovered from earlier hurricane disruptions on the Big Island and Kauai.",
-     "url": "https://www.staradvertiser.com/2026/12/21/hawaii-news/state-jobless-rate-dipped-to-2-7-in-november/",
-     "source": "Star-Advertiser"
-    },
-    {
-     "title": "Environmentalists Notch Win In Maui County Coastal Land Battle",
-     "summary": "Environmentalists secured a win in a Maui County coastal land battle after unconstitutional coastal protections were removed to speed up Lahaina rebuilding.",
-     "url": "https://www.civilbeat.org/2026/12/environmentalists-notch-win-in-maui-county-coastal-land-battle/",
+     "title": "‘Not Happy’: Kaua‘i Luxury Hotel Expansion Decision Coming",
+     "summary": "The Kauai Planning Commission has concluded its contested case hearing for a luxury hotel expansion project.",
+     "url": "https://www.civilbeat.org/2026/12/not-happy-kauai-luxury-hotel-expansion-decision-coming/",
      "source": "Civil Beat"
     },
     {
-     "title": "Honolulu Police Department shifts $21.6M due to salary deficit",
-     "summary": "The Honolulu Police Department is redirecting $21.6 million from equipment and operating expenses to address a projected fiscal salary shortfall.",
-     "url": "https://www.staradvertiser.com/2026/12/21/hawaii-news/hpd-shifts-21-6m-to-projected-salary-deficit/",
-     "source": "Star-Advertiser"
+     "title": "US Population Grew At Historically Slow Rate, Census Shows",
+     "summary": "Census data shows that Hawaii was one of 17 states that lost population as the U.S. grew at a historically slow rate.",
+     "url": "https://www.civilbeat.org/2026/12/us-population-grew-at-historically-slow-rate-census-shows/",
+     "source": "Civil Beat"
     },
     {
-     "title": "To Learn More About Oʻahu’s Homeless, Annual Count Now Two Days",
-     "summary": "Oahu's annual homeless count is expanding to two days to gather more complete information to help focus funding and programs.",
-     "url": "https://www.civilbeat.org/2026/12/to-learn-more-about-oahus-homeless-count-two-days/",
-     "source": "Civil Beat"
+     "title": "Green cites storms, federal cuts for Hawaii budget increase",
+     "summary": "Governor Josh Green's proposed state budget aims to lower housing and healthcare costs while increasing spending on education and disaster preparedness.",
+     "url": "https://www.staradvertiser.com/2026/12/22/hawaii-news/green-cites-storms-federal-cuts-for-budget-increase/",
+     "source": "Star-Advertiser"
     }
    ]
   }
  ],
  "sports": {
-  "date": "20261221",
+  "date": "20261222",
   "nba": {
-   "count": 10,
-   "warriors": [],
+   "count": 3,
+   "warriors": [
+    {
+     "matchup": "Mavericks at Warriors",
+     "time": "7:30 PM",
+     "network": "NBC, KFAA-TV, MavsTV",
+     "state": "pre"
+    }
+   ],
    "national": [
     {
-     "matchup": "Knicks at Cavaliers",
-     "time": "4:00 PM",
-     "network": "NBCSN",
+     "matchup": "Pistons at Thunder",
+     "time": "5:00 PM",
+     "network": "NBC, KSBI, Thunder App",
      "state": "pre"
     }
    ]
   },
   "nfl": {
-   "count": 1,
-   "primetime": [
-    {
-     "matchup": "Patriots at Chiefs",
-     "time": "5:15 PM",
-     "network": "ESPN, ABC",
-     "state": "pre"
-    }
-   ],
-   "all": [
-    {
-     "matchup": "Patriots at Chiefs",
-     "time": "5:15 PM",
-     "network": "ESPN, ABC",
-     "state": "pre"
-    }
-   ]
+   "count": 0,
+   "primetime": [],
+   "all": []
   },
   "golf": {
    "none": false,
@@ -148,19 +135,19 @@
   }
  },
  "wiki": {
-  "title": "Fredonian Rebellion",
-  "url": "https://en.wikipedia.org/wiki/Fredonian_Rebellion",
-  "extract": "The Fredonian Rebellion or Texan revolt of 1826 was the first attempt by Anglo-American settlers in Texas to secede from Mexico. The settlers, led by empresario Haden Edwards, declared independence from Mexican Texas and created the Republic of Fredonia near Nacogdoches. The short-lived republic encompassed the land the Mexican government had granted to Edwards in 1825 and included areas that had been previously settled. Edwards's actions soon alienated the established residents, and the increasing hostilities between them and settlers recruited by Edwards led Víctor Blanco of the Mexican government to revoke Edwards's contract.",
+  "title": "Title (song)",
+  "url": "https://en.wikipedia.org/wiki/Title_(song)",
+  "extract": "\"Title\" is a song by American singer-songwriter Meghan Trainor from her 2014 debut extended play recording of the same name. She wrote the track with its producer, Kevin Kadish. Epic Records considered it for release as Trainor's second single but eventually decided on \"Lips Are Movin\" (2014). The song is in a doo-wop style with Caribbean influences. Lyrically, Trainor demands that her partner define their relationship more clearly and call herself his girlfriend.",
   "otd": [
    {
     "year": 2018,
-    "text": "Operatives of the British Special Boat Service boarded the container ship Grande Tema in the Thames Estuary to detain four stowaways who had threatened the crew.",
-    "url": "https://en.wikipedia.org/wiki/Special_Boat_Service"
+    "text": "A tsunami, triggered by the partial collapse of Anak Krakatoa, killed 426 people and injured over 14,000 in coastal areas of Indonesia.",
+    "url": "https://en.wikipedia.org/wiki/2018_Sunda_Strait_tsunami"
    },
    {
-    "year": 2012,
-    "text": "Countries that were part of the Maya civilization celebrated the end-date of a 5,126-year-long cycle in the Mesoamerican Long Count calendar.",
-    "url": "https://en.wikipedia.org/wiki/Maya_civilization"
+    "year": 2014,
+    "text": "The United States Copyright Office stated that works lacking human authorship, such as a photograph taken by a monkey, could not be registered for copyright in the United States.",
+    "url": "https://en.wikipedia.org/wiki/United_States_Copyright_Office"
    }
   ]
  },
