@@ -1,63 +1,44 @@
 {
- "generated": "2026-12-22T11:51:36.107327-08:00",
+ "generated": "2026-12-23T11:30:48.628636-08:00",
  "ai": true,
  "ai_status": {
   "state": "ok",
   "detail": "gemini-3.5-flash-lite"
  },
- "overview": "Global tensions and economic pressures shape today's leading headlines, marked by international sabotage, shifting policy rules, and significant local updates. In the commercial real estate sector, developers continue securing substantial financing for major multifamily and hospitality projects across the country. Meanwhile, San Francisco officials navigate local policy challenges regarding municipal electricity prices and data centers. In Hawaii, state leaders address budget adjustments and demographic shifts while local planning authorities weigh upcoming luxury real estate expansions.",
+ "overview": "Recent developments bring notable news across national policy, regional business, and local communities, including holiday travel disruptions and international tensions. In business and real estate, commercial and industrial markets continue to shift amid evolving financing and investment trends. Locally, San Francisco deals with downtown development and municipal budget pressures. Meanwhile, Hawaii stories highlight significant regulatory and planning decisions affecting the islands.",
  "sections": [
   {
    "key": "general",
    "title": "Top news",
    "items": [
     {
-     "title": "Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid",
-     "summary": "The Trump administration and Congress narrowed Medicare and Medicaid eligibility rules, leaving thousands of legal immigrants without care.",
-     "url": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
-     "source": "NYT"
-    },
-    {
-     "title": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
-     "summary": "Western intelligence officials state that drone explosions near Belgrade killing 20 people were part of a Russian sabotage campaign.",
-     "url": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
-     "source": "NYT"
+     "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
+     "summary": "Severe weather is complicating holiday travel, featuring blizzard conditions in the Midwest, a deadly tornado in Texas, and heavy rain along the East Coast.",
+     "url": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
+     "source": "NPR"
     }
    ]
   },
   {
    "key": "cre",
    "title": "Commercial real estate",
-   "items": [
-    {
-     "title": "Corebridge Financial Loans $96M For Construction of Aventura Rental",
-     "summary": "Corebridge Financial supplied a $96 million construction loan for Veneto Aventura, a 208-apartment multifamily development in Florida.",
-     "url": "https://commercialobserver.com/2026/12/veneto-aventura-corebridge-financial/",
-     "source": "Commercial Observer"
-    },
-    {
-     "title": "Gencom Secures $275M Refinancing for Billionaires’ Row Hotel",
-     "summary": "Banco Inbursa provided $275 million in refinancing to Gencom for the Thompson Central Park New York luxury hotel on Billionaires' Row.",
-     "url": "https://commercialobserver.com/2026/12/gencom-275m-refinancing-hotel-thompson-central-park/",
-     "source": "Commercial Observer"
-    }
-   ]
+   "items": []
   },
   {
    "key": "sf",
    "title": "San Francisco",
    "items": [
     {
-     "title": "S.F. extended its data-center moratorium. Don’t count on lower electricity bills.",
-     "summary": "Experts say San Francisco's extended citywide moratorium on data center development will do little to address rising electricity prices.",
-     "url": "https://missionlocal.org/2026/12/data-centers-electricity-rates-san-francisco/",
-     "source": "Mission Local"
+     "title": "Lurie-linked downtown booster group stumbled through its first full year",
+     "summary": "The Downtown Development Corp., created to rally the mayor's business allies, stumbled through its first full year as it faced pressure to raise money and join projects fast.",
+     "url": "https://sfstandard.com/2026/12/23/san-francisco-downtown-development-corp-turmoil/",
+     "source": "SF Standard"
     },
     {
-     "title": "Final fantasy: California sues to shut down DraftKings games, claiming illegal betting",
-     "summary": "California Attorney General Rob Bonta sued to shut down DraftKings games, warning operators to comply with rules against illegal betting.",
-     "url": "https://sfstandard.com/2026/12/21/california-sues-draftkings-illegal-betting/",
-     "source": "SF Standard"
+     "title": "San Francisco budget is looking rosier, but deficit looms",
+     "summary": "San Francisco's revenues are increasing, but expenditures are growing even faster, pointing to a looming budget deficit.",
+     "url": "https://missionlocal.org/2026/12/san-francisco-budget-deficit-report/",
+     "source": "Mission Local"
     }
    ]
   },
@@ -66,43 +47,49 @@
    "title": "Hawaii",
    "items": [
     {
+     "title": "Fire Ants And Coqui Frogs Spread Amid Hiring Challenges",
+     "summary": "Invasive pests like fire ants and coqui frogs have proliferated on the Garden Isle as response organizations struggle with hiring challenges.",
+     "url": "https://www.civilbeat.org/2026/12/fire-ants-and-coqui-frogs-spread-amid-hiring-challenges/",
+     "source": "Civil Beat"
+    },
+    {
+     "title": "Hawaiʻi Businessman Pflueger Seeks Trump Pardon For Tax Fraud",
+     "summary": "Hawaiʻi businessman Alan Pflueger is seeking a Trump pardon for tax fraud following a 15-month prison sentence tied to a family dealership case.",
+     "url": "https://www.civilbeat.org/2026/12/hawai%ca%bbi-businessman-pflueger-seeks-trump-pardon-for-tax-fraud/",
+     "source": "Civil Beat"
+    },
+    {
      "title": "‘Not Happy’: Kaua‘i Luxury Hotel Expansion Decision Coming",
-     "summary": "The Kauai Planning Commission has concluded its contested case hearing for a luxury hotel expansion project.",
+     "summary": "The Kauaʻi Planning Commission has concluded its contested case hearing for a luxury hotel expansion project, with a decision coming soon.",
      "url": "https://www.civilbeat.org/2026/12/not-happy-kauai-luxury-hotel-expansion-decision-coming/",
      "source": "Civil Beat"
-    },
-    {
-     "title": "US Population Grew At Historically Slow Rate, Census Shows",
-     "summary": "Census data shows that Hawaii was one of 17 states that lost population as the U.S. grew at a historically slow rate.",
-     "url": "https://www.civilbeat.org/2026/12/us-population-grew-at-historically-slow-rate-census-shows/",
-     "source": "Civil Beat"
-    },
-    {
-     "title": "Green cites storms, federal cuts for Hawaii budget increase",
-     "summary": "Governor Josh Green's proposed state budget aims to lower housing and healthcare costs while increasing spending on education and disaster preparedness.",
-     "url": "https://www.staradvertiser.com/2026/12/22/hawaii-news/green-cites-storms-federal-cuts-for-budget-increase/",
-     "source": "Star-Advertiser"
     }
    ]
   }
  ],
  "sports": {
-  "date": "20261222",
+  "date": "20261223",
   "nba": {
-   "count": 3,
+   "count": 15,
    "warriors": [
     {
-     "matchup": "Mavericks at Warriors",
+     "matchup": "Warriors at Clippers",
      "time": "7:30 PM",
-     "network": "NBC, KFAA-TV, MavsTV",
+     "network": "NBA League Pass, ClipperVision",
      "state": "pre"
     }
    ],
    "national": [
     {
-     "matchup": "Pistons at Thunder",
-     "time": "5:00 PM",
-     "network": "NBC, KSBI, Thunder App",
+     "matchup": "Rockets at 76ers",
+     "time": "4:30 PM",
+     "network": "Prime Video",
+     "state": "pre"
+    },
+    {
+     "matchup": "Nuggets at Lakers",
+     "time": "7:00 PM",
+     "network": "Prime Video, Spectrum Sports Net, Spectrum Sports Net +",
      "state": "pre"
     }
    ]
@@ -135,19 +122,19 @@
   }
  },
  "wiki": {
-  "title": "Title (song)",
-  "url": "https://en.wikipedia.org/wiki/Title_(song)",
-  "extract": "\"Title\" is a song by American singer-songwriter Meghan Trainor from her 2014 debut extended play recording of the same name. She wrote the track with its producer, Kevin Kadish. Epic Records considered it for release as Trainor's second single but eventually decided on \"Lips Are Movin\" (2014). The song is in a doo-wop style with Caribbean influences. Lyrically, Trainor demands that her partner define their relationship more clearly and call herself his girlfriend.",
+  "title": "Richard Thomas Glyn",
+  "url": "https://en.wikipedia.org/wiki/Richard_Thomas_Glyn",
+  "extract": "Lieutenant-General Richard Thomas Glyn was a British Army officer. He joined the 82nd Regiment of Foot in 1850 after his father purchased him an ensign's commission. Glyn served with the regiment in the Crimean War and rose in rank to captain before transferring to the 24th Regiment of Foot in 1856. He served with that regiment during the Indian Mutiny and was appointed to command it in 1872. In 1875 he accompanied the regiment's 1st Battalion on service in the Cape Colony, fighting with them in the 9th Cape Frontier War of 1877–78.",
   "otd": [
    {
-    "year": 2018,
-    "text": "A tsunami, triggered by the partial collapse of Anak Krakatoa, killed 426 people and injured over 14,000 in coastal areas of Indonesia.",
-    "url": "https://en.wikipedia.org/wiki/2018_Sunda_Strait_tsunami"
+    "year": 2008,
+    "text": "The Guinean military engineered a coup d'état, announcing that it planned to rule the country for two years prior to a new presidential election.",
+    "url": "https://en.wikipedia.org/wiki/Republic_of_Guinea_Armed_Forces"
    },
    {
-    "year": 2014,
-    "text": "The United States Copyright Office stated that works lacking human authorship, such as a photograph taken by a monkey, could not be registered for copyright in the United States.",
-    "url": "https://en.wikipedia.org/wiki/United_States_Copyright_Office"
+    "year": 1997,
+    "text": "The Pioneer Helmet, one of only six Anglo-Saxon helmets to be discovered, was first placed on public display.",
+    "url": "https://en.wikipedia.org/wiki/Pioneer_Helmet"
    }
   ]
  },
