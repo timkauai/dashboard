@@ -1,43 +1,68 @@
 {
- "generated": "2026-12-23T11:30:48.628636-08:00",
+ "generated": "2026-12-24T11:28:02.421661-08:00",
  "ai": true,
  "ai_status": {
   "state": "ok",
   "detail": "gemini-3.5-flash-lite"
  },
- "overview": "Recent developments bring notable news across national policy, regional business, and local communities, including holiday travel disruptions and international tensions. In business and real estate, commercial and industrial markets continue to shift amid evolving financing and investment trends. Locally, San Francisco deals with downtown development and municipal budget pressures. Meanwhile, Hawaii stories highlight significant regulatory and planning decisions affecting the islands.",
+ "overview": "Severe weather brings rain, snow, and king tides to the West Coast, while national and international developments see continued conflict updates in Ukraine and immigration policy shifts. In commercial real estate, distress and valuation drops drive notable office acquisitions across major markets, while California's population decline threatens local multifamily sectors. Meanwhile, San Francisco and Bay Area updates feature local city weather warnings and targeted enforcement actions affecting regional delivery workers. In Hawaii, state and county updates include a controversial financial plan regarding Honolulu rail excise tax funds and the city's multimillion-dollar purchase of a North Shore property for a first-responder hub.",
  "sections": [
   {
    "key": "general",
    "title": "Top news",
    "items": [
     {
-     "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
-     "summary": "Severe weather is complicating holiday travel, featuring blizzard conditions in the Midwest, a deadly tornado in Texas, and heavy rain along the East Coast.",
-     "url": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
-     "source": "NPR"
+     "title": "More Storms Set to Bring Rain and Snow to Washington, Oregon and California",
+     "summary": "Simultaneous king tides combined with incoming storms will bring rain and snow to Washington, Oregon, and California, creating coastal flooding risks.",
+     "url": "https://www.nytimes.com/2026/12/24/weather/snow-storm-forecast-christmas-weather.html",
+     "source": "NYT"
+    },
+    {
+     "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
+     "summary": "President Trump-brokered holiday cease-fires in Ukraine brought a temporary respite despite minor violations, though the overall outlook remains unchanged.",
+     "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
+     "source": "NYT"
     }
    ]
   },
   {
    "key": "cre",
    "title": "Commercial real estate",
-   "items": []
+   "items": [
+    {
+     "title": "Garfield, Broad Creek Buy 210K-SF D.C. Office Building at Steep Discount",
+     "summary": "Garfield Investments and Broad Creek Capital acquired a 210,000-square-foot D.C. office building at a steep discount to expand their portfolio amidst depressed valuations.",
+     "url": "https://commercialobserver.com/2026/12/dc-garfield-broad-creek-office/",
+     "source": "Commercial Observer"
+    },
+    {
+     "title": "California Population Decline Adds Pressure to Multifamily Market",
+     "summary": "California recorded its largest population decline since 2021, threatening to increase pressure on multifamily landlords already facing rising costs.",
+     "url": "https://commercialobserver.com/2026/12/california-population-decline-housing/",
+     "source": "Commercial Observer"
+    },
+    {
+     "title": "Minneapolis’ City Center Office Sold for $1 Per-Square Foot",
+     "summary": "A 51-story office tower in downtown Minneapolis secured a distressed sale price of $1 per square foot, highlighting extreme commercial real estate distress.",
+     "url": "https://commercialobserver.com/2026/12/minneapolis-city-center-office-sold-1-per-square-foot/",
+     "source": "Commercial Observer"
+    }
+   ]
   },
   {
    "key": "sf",
    "title": "San Francisco",
    "items": [
     {
-     "title": "Lurie-linked downtown booster group stumbled through its first full year",
-     "summary": "The Downtown Development Corp., created to rally the mayor's business allies, stumbled through its first full year as it faced pressure to raise money and join projects fast.",
-     "url": "https://sfstandard.com/2026/12/23/san-francisco-downtown-development-corp-turmoil/",
+     "title": "Live blog: City braces for rain, king tides on Christmas Eve",
+     "summary": "City officials note that wet weather and king tides are expected to hit the area starting Thursday evening, with conditions worsening next week.",
+     "url": "https://sfstandard.com/2026/12/24/san-francisco-weather-flooding-rain-king-tides-christmas-eve/",
      "source": "SF Standard"
     },
     {
-     "title": "San Francisco budget is looking rosier, but deficit looms",
-     "summary": "San Francisco's revenues are increasing, but expenditures are growing even faster, pointing to a looming budget deficit.",
-     "url": "https://missionlocal.org/2026/12/san-francisco-budget-deficit-report/",
+     "title": "DoorDash, Uber, Amazon: ICE’s latest targets are Bay Area delivery drivers",
+     "summary": "Immigration and Customs Enforcement license plate scans are increasingly targeting Bay Area delivery drivers, putting workers at greater risk.",
+     "url": "https://missionlocal.org/2026/12/ice-license-plate-readers-delivery-drivers-bay-area/",
      "source": "Mission Local"
     }
    ]
@@ -47,57 +72,45 @@
    "title": "Hawaii",
    "items": [
     {
-     "title": "Fire Ants And Coqui Frogs Spread Amid Hiring Challenges",
-     "summary": "Invasive pests like fire ants and coqui frogs have proliferated on the Garden Isle as response organizations struggle with hiring challenges.",
-     "url": "https://www.civilbeat.org/2026/12/fire-ants-and-coqui-frogs-spread-amid-hiring-challenges/",
+     "title": "Gov. Green Set To Grab Excise Tax Funds – At Expense Of Honolulu Rail",
+     "summary": "Governor Green's new financial plan incorporates $1.2 billion in revenue diverted from the excise tax surcharge that funds the Honolulu rail project.",
+     "url": "https://www.civilbeat.org/2026/12/is-gov-green-grabbing-excise-tax-funds-at-expense-of-honolulu-rail/",
      "source": "Civil Beat"
     },
     {
-     "title": "Hawaiʻi Businessman Pflueger Seeks Trump Pardon For Tax Fraud",
-     "summary": "Hawaiʻi businessman Alan Pflueger is seeking a Trump pardon for tax fraud following a 15-month prison sentence tied to a family dealership case.",
-     "url": "https://www.civilbeat.org/2026/12/hawai%ca%bbi-businessman-pflueger-seeks-trump-pardon-for-tax-fraud/",
-     "source": "Civil Beat"
-    },
-    {
-     "title": "‘Not Happy’: Kaua‘i Luxury Hotel Expansion Decision Coming",
-     "summary": "The Kauaʻi Planning Commission has concluded its contested case hearing for a luxury hotel expansion project, with a decision coming soon.",
-     "url": "https://www.civilbeat.org/2026/12/not-happy-kauai-luxury-hotel-expansion-decision-coming/",
-     "source": "Civil Beat"
+     "title": "City buys North Shore property for first-responder hub",
+     "summary": "The City and County of Honolulu completed a $24.45 million acquisition of a North Shore commercial property for a planned first-responder hub.",
+     "url": "https://www.staradvertiser.com/2026/12/24/hawaii-news/city-buys-north-shore-property-for-first-responder-hub/",
+     "source": "Star-Advertiser"
     }
    ]
   }
  ],
  "sports": {
-  "date": "20261223",
+  "date": "20261224",
   "nba": {
-   "count": 15,
-   "warriors": [
+   "count": 0,
+   "warriors": [],
+   "national": []
+  },
+  "nfl": {
+   "count": 1,
+   "primetime": [
     {
-     "matchup": "Warriors at Clippers",
-     "time": "7:30 PM",
-     "network": "NBA League Pass, ClipperVision",
+     "matchup": "Texans at Eagles",
+     "time": "5:15 PM",
+     "network": "Prime Video",
      "state": "pre"
     }
    ],
-   "national": [
+   "all": [
     {
-     "matchup": "Rockets at 76ers",
-     "time": "4:30 PM",
+     "matchup": "Texans at Eagles",
+     "time": "5:15 PM",
      "network": "Prime Video",
-     "state": "pre"
-    },
-    {
-     "matchup": "Nuggets at Lakers",
-     "time": "7:00 PM",
-     "network": "Prime Video, Spectrum Sports Net, Spectrum Sports Net +",
      "state": "pre"
     }
    ]
-  },
-  "nfl": {
-   "count": 0,
-   "primetime": [],
-   "all": []
   },
   "golf": {
    "none": false,
@@ -122,19 +135,19 @@
   }
  },
  "wiki": {
-  "title": "Richard Thomas Glyn",
-  "url": "https://en.wikipedia.org/wiki/Richard_Thomas_Glyn",
-  "extract": "Lieutenant-General Richard Thomas Glyn was a British Army officer. He joined the 82nd Regiment of Foot in 1850 after his father purchased him an ensign's commission. Glyn served with the regiment in the Crimean War and rose in rank to captain before transferring to the 24th Regiment of Foot in 1856. He served with that regiment during the Indian Mutiny and was appointed to command it in 1872. In 1875 he accompanied the regiment's 1st Battalion on service in the Cape Colony, fighting with them in the 9th Cape Frontier War of 1877–78.",
+  "title": "Nativity (Christus)",
+  "url": "https://en.wikipedia.org/wiki/Nativity_(Christus)",
+  "extract": "The Nativity is a devotional mid-1450s oil-on-wood panel painting by the Early Netherlandish painter Petrus Christus. It shows a nativity scene with grisaille archways and trompe-l'œil sculptured reliefs. Christus was influenced by the first generation of Netherlandish artists, especially Jan van Eyck and Rogier van der Weyden, and the panel is characteristic of the simplicity and naturalism of art of that period. Placing archways as a framing device is a typical van der Weyden device, and here likely borrowed from that artist's Saint John Altarpiece and Miraflores Altarpiece. However, Christus adapts these painterly motifs to a uniquely mid-15th century sensibility, and the unusually large panel—perhaps painted as a central altarpiece panel for a triptych—is nuanced and visually complex. It shows his usual harmonious composition and employment of one-point-perspective, especially evident in the geometric forms of the shed's roof, and his bold use of color. It is one of Christus's most important works. Max Jakob Friedländer definitely attributed the panel to Christus in 1930, concluding that \"in scope and importance, [it] is superior to all other known creations of this master.\"",
   "otd": [
    {
-    "year": 2008,
-    "text": "The Guinean military engineered a coup d'état, announcing that it planned to rule the country for two years prior to a new presidential election.",
-    "url": "https://en.wikipedia.org/wiki/Republic_of_Guinea_Armed_Forces"
+    "year": 2021,
+    "text": "Burmese military forces killed at least 40 civilians during the Mo So massacre in Kayah State, Myanmar.",
+    "url": "https://en.wikipedia.org/wiki/Tatmadaw"
    },
    {
-    "year": 1997,
-    "text": "The Pioneer Helmet, one of only six Anglo-Saxon helmets to be discovered, was first placed on public display.",
-    "url": "https://en.wikipedia.org/wiki/Pioneer_Helmet"
+    "year": 2008,
+    "text": "The Lord's Resistance Army, a Ugandan rebel group, began attacks on several villages in the north of the Democratic Republic of the Congo, killing hundreds and committing numerous atrocities.",
+    "url": "https://en.wikipedia.org/wiki/Lord's_Resistance_Army"
    }
   ]
  },
