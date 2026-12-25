@@ -1,27 +1,21 @@
 {
- "generated": "2026-12-24T11:28:02.421661-08:00",
+ "generated": "2026-12-25T11:15:11.321738-08:00",
  "ai": true,
  "ai_status": {
   "state": "ok",
   "detail": "gemini-3.5-flash-lite"
  },
- "overview": "Severe weather brings rain, snow, and king tides to the West Coast, while national and international developments see continued conflict updates in Ukraine and immigration policy shifts. In commercial real estate, distress and valuation drops drive notable office acquisitions across major markets, while California's population decline threatens local multifamily sectors. Meanwhile, San Francisco and Bay Area updates feature local city weather warnings and targeted enforcement actions affecting regional delivery workers. In Hawaii, state and county updates include a controversial financial plan regarding Honolulu rail excise tax funds and the city's multimillion-dollar purchase of a North Shore property for a first-responder hub.",
+ "overview": "Severe winter storms continue to disrupt holiday travel across the United States. In commercial real estate, distress and valuation shifts are highlighted by a D.C. office building sale at a steep discount and California population declines pressing multifamily markets. Meanwhile, immigration enforcement targets delivery drivers in the Bay Area. In Hawaii, Governor Josh Green issued Christmas Eve pardons for over 10,000 individuals.",
  "sections": [
   {
    "key": "general",
    "title": "Top news",
    "items": [
     {
-     "title": "More Storms Set to Bring Rain and Snow to Washington, Oregon and California",
-     "summary": "Simultaneous king tides combined with incoming storms will bring rain and snow to Washington, Oregon, and California, creating coastal flooding risks.",
-     "url": "https://www.nytimes.com/2026/12/24/weather/snow-storm-forecast-christmas-weather.html",
-     "source": "NYT"
-    },
-    {
-     "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
-     "summary": "President Trump-brokered holiday cease-fires in Ukraine brought a temporary respite despite minor violations, though the overall outlook remains unchanged.",
-     "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
-     "source": "NYT"
+     "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+     "summary": "Winter storms are continuing into the long weekend, disrupting holiday travel and forcing hundreds of flight delays and cancellations.",
+     "url": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
+     "source": "NPR"
     }
    ]
   },
@@ -31,19 +25,19 @@
    "items": [
     {
      "title": "Garfield, Broad Creek Buy 210K-SF D.C. Office Building at Steep Discount",
-     "summary": "Garfield Investments and Broad Creek Capital acquired a 210,000-square-foot D.C. office building at a steep discount to expand their portfolio amidst depressed valuations.",
+     "summary": "Garfield Investments and Broad Creek Capital acquired a 210,000-square-foot D.C. office building at a steep discount to expand their portfolio.",
      "url": "https://commercialobserver.com/2026/12/dc-garfield-broad-creek-office/",
      "source": "Commercial Observer"
     },
     {
      "title": "California Population Decline Adds Pressure to Multifamily Market",
-     "summary": "California recorded its largest population decline since 2021, threatening to increase pressure on multifamily landlords already facing rising costs.",
+     "summary": "California recorded its largest population decline since 2021, increasing pressure on multifamily landlords already dealing with higher costs.",
      "url": "https://commercialobserver.com/2026/12/california-population-decline-housing/",
      "source": "Commercial Observer"
     },
     {
      "title": "Minneapolis’ City Center Office Sold for $1 Per-Square Foot",
-     "summary": "A 51-story office tower in downtown Minneapolis secured a distressed sale price of $1 per square foot, highlighting extreme commercial real estate distress.",
+     "summary": "Minneapolis's City Center office tower sold for one dollar per square foot, reflecting extreme commercial real estate distress.",
      "url": "https://commercialobserver.com/2026/12/minneapolis-city-center-office-sold-1-per-square-foot/",
      "source": "Commercial Observer"
     }
@@ -54,14 +48,8 @@
    "title": "San Francisco",
    "items": [
     {
-     "title": "Live blog: City braces for rain, king tides on Christmas Eve",
-     "summary": "City officials note that wet weather and king tides are expected to hit the area starting Thursday evening, with conditions worsening next week.",
-     "url": "https://sfstandard.com/2026/12/24/san-francisco-weather-flooding-rain-king-tides-christmas-eve/",
-     "source": "SF Standard"
-    },
-    {
      "title": "DoorDash, Uber, Amazon: ICE’s latest targets are Bay Area delivery drivers",
-     "summary": "Immigration and Customs Enforcement license plate scans are increasingly targeting Bay Area delivery drivers, putting workers at greater risk.",
+     "summary": "Immigration and Customs Enforcement license plate scans are increasingly targeting Bay Area delivery drivers working for companies like DoorDash, Uber, and Amazon.",
      "url": "https://missionlocal.org/2026/12/ice-license-plate-readers-delivery-drivers-bay-area/",
      "source": "Mission Local"
     }
@@ -72,42 +60,68 @@
    "title": "Hawaii",
    "items": [
     {
-     "title": "Gov. Green Set To Grab Excise Tax Funds – At Expense Of Honolulu Rail",
-     "summary": "Governor Green's new financial plan incorporates $1.2 billion in revenue diverted from the excise tax surcharge that funds the Honolulu rail project.",
-     "url": "https://www.civilbeat.org/2026/12/is-gov-green-grabbing-excise-tax-funds-at-expense-of-honolulu-rail/",
-     "source": "Civil Beat"
-    },
-    {
-     "title": "City buys North Shore property for first-responder hub",
-     "summary": "The City and County of Honolulu completed a $24.45 million acquisition of a North Shore commercial property for a planned first-responder hub.",
-     "url": "https://www.staradvertiser.com/2026/12/24/hawaii-news/city-buys-north-shore-property-for-first-responder-hub/",
+     "title": "Hawaii Gov. Green grants Christmas Eve pardons to over 10,000",
+     "summary": "Hawaii Governor Josh Green granted Christmas Eve pardons to over 10,000 people convicted of low-level drug offenses dating back to the 1970s.",
+     "url": "https://www.staradvertiser.com/2026/12/25/hawaii-news/green-grants-christmas-eve-pardons-to-over-10000/",
      "source": "Star-Advertiser"
     }
    ]
   }
  ],
  "sports": {
-  "date": "20261224",
+  "date": "20261225",
   "nba": {
-   "count": 0,
-   "warriors": [],
-   "national": []
+   "count": 5,
+   "warriors": [
+    {
+     "matchup": "Nuggets at Warriors",
+     "time": "7:30 PM",
+     "network": "ABC, ESPN",
+     "state": "pre"
+    }
+   ],
+   "national": [
+    {
+     "matchup": "Heat at Celtics",
+     "time": "11:30 AM",
+     "network": "ABC, ESPN, ERADM",
+     "state": "pre"
+    },
+    {
+     "matchup": "76ers at Lakers",
+     "time": "2:00 PM",
+     "network": "ABC, ESPN",
+     "state": "pre"
+    }
+   ]
   },
   "nfl": {
-   "count": 1,
+   "count": 3,
    "primetime": [
     {
-     "matchup": "Texans at Eagles",
+     "matchup": "Rams at Seahawks",
      "time": "5:15 PM",
-     "network": "Prime Video",
+     "network": "Fox",
      "state": "pre"
     }
    ],
    "all": [
     {
-     "matchup": "Texans at Eagles",
+     "matchup": "Packers at Bears",
+     "time": "10:00 AM",
+     "network": "Netflix",
+     "state": "in"
+    },
+    {
+     "matchup": "Bills at Broncos",
+     "time": "1:30 PM",
+     "network": "Netflix",
+     "state": "pre"
+    },
+    {
+     "matchup": "Rams at Seahawks",
      "time": "5:15 PM",
-     "network": "Prime Video",
+     "network": "Fox",
      "state": "pre"
     }
    ]
@@ -135,19 +149,19 @@
   }
  },
  "wiki": {
-  "title": "Nativity (Christus)",
-  "url": "https://en.wikipedia.org/wiki/Nativity_(Christus)",
-  "extract": "The Nativity is a devotional mid-1450s oil-on-wood panel painting by the Early Netherlandish painter Petrus Christus. It shows a nativity scene with grisaille archways and trompe-l'œil sculptured reliefs. Christus was influenced by the first generation of Netherlandish artists, especially Jan van Eyck and Rogier van der Weyden, and the panel is characteristic of the simplicity and naturalism of art of that period. Placing archways as a framing device is a typical van der Weyden device, and here likely borrowed from that artist's Saint John Altarpiece and Miraflores Altarpiece. However, Christus adapts these painterly motifs to a uniquely mid-15th century sensibility, and the unusually large panel—perhaps painted as a central altarpiece panel for a triptych—is nuanced and visually complex. It shows his usual harmonious composition and employment of one-point-perspective, especially evident in the geometric forms of the shed's roof, and his bold use of color. It is one of Christus's most important works. Max Jakob Friedländer definitely attributed the panel to Christus in 1930, concluding that \"in scope and importance, [it] is superior to all other known creations of this master.\"",
+  "title": "Unser Mund sei voll Lachens, BWV 110",
+  "url": "https://en.wikipedia.org/wiki/Unser_Mund_sei_voll_Lachens%2C_BWV_110",
+  "extract": "Unser Mund sei voll Lachens, BWV 110, is a church cantata by Johann Sebastian Bach. He composed the Christmas cantata in Leipzig for Christmas Day and first performed it on 25 December 1725.",
   "otd": [
    {
-    "year": 2021,
-    "text": "Burmese military forces killed at least 40 civilians during the Mo So massacre in Kayah State, Myanmar.",
-    "url": "https://en.wikipedia.org/wiki/Tatmadaw"
+    "year": 2024,
+    "text": "After the loss of aircraft systems, Azerbaijan Airlines Flight 8243 crashed near Aktau International Airport while attempting to perform an emergency landing after being hit by a Russian defense missile.",
+    "url": "https://en.wikipedia.org/wiki/Aircraft_systems"
    },
    {
-    "year": 2008,
-    "text": "The Lord's Resistance Army, a Ugandan rebel group, began attacks on several villages in the north of the Democratic Republic of the Congo, killing hundreds and committing numerous atrocities.",
-    "url": "https://en.wikipedia.org/wiki/Lord's_Resistance_Army"
+    "year": 2016,
+    "text": "A Tupolev Tu-154 of the Russian Ministry of Defence crashed into the Black Sea shortly after taking off from Sochi International Airport, killing all 92 people on board.",
+    "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-154"
    }
   ]
  },
