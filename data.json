@@ -1,57 +1,44 @@
 {
- "generated": "2026-12-25T11:15:11.321738-08:00",
+ "generated": "2026-12-26T09:58:28.985350-08:00",
  "ai": true,
  "ai_status": {
   "state": "ok",
   "detail": "gemini-3.5-flash-lite"
  },
- "overview": "Severe winter storms continue to disrupt holiday travel across the United States. In commercial real estate, distress and valuation shifts are highlighted by a D.C. office building sale at a steep discount and California population declines pressing multifamily markets. Meanwhile, immigration enforcement targets delivery drivers in the Bay Area. In Hawaii, Governor Josh Green issued Christmas Eve pardons for over 10,000 individuals.",
+ "overview": "Global tensions remain high as Russia hammers Kyiv following the conclusion of a holiday cease-fire negotiated by the Trump administration. In domestic news, the G.O.P. faces an economic crossroads as lawmakers navigate legislative standoffs and shifting policy priorities. No commercial real estate items were reported today. In San Francisco, real estate and business news includes a roundup of the year's most expensive mansion sales. In Hawaii, local developments include the advancement of a workforce housing project near Hilo and a charter school ground-breaking on Kauai.",
  "sections": [
   {
    "key": "general",
    "title": "Top news",
    "items": [
     {
-     "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
-     "summary": "Winter storms are continuing into the long weekend, disrupting holiday travel and forcing hundreds of flight delays and cancellations.",
-     "url": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
-     "source": "NPR"
+     "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+     "summary": "Russia hammered Kyiv with strikes after a holiday cease-fire negotiated by the Trump administration came to an end.",
+     "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+     "source": "NYT"
+    },
+    {
+     "title": "G.O.P. Arrives at an Economic Crossroads as Vance Makes a Populist Push",
+     "summary": "Old-school, small-government Republicans are hoping to regain influence on economic policy ahead of the 2028 presidential election.",
+     "url": "https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html",
+     "source": "NYT"
     }
    ]
   },
   {
    "key": "cre",
    "title": "Commercial real estate",
-   "items": [
-    {
-     "title": "Garfield, Broad Creek Buy 210K-SF D.C. Office Building at Steep Discount",
-     "summary": "Garfield Investments and Broad Creek Capital acquired a 210,000-square-foot D.C. office building at a steep discount to expand their portfolio.",
-     "url": "https://commercialobserver.com/2026/12/dc-garfield-broad-creek-office/",
-     "source": "Commercial Observer"
-    },
-    {
-     "title": "California Population Decline Adds Pressure to Multifamily Market",
-     "summary": "California recorded its largest population decline since 2021, increasing pressure on multifamily landlords already dealing with higher costs.",
-     "url": "https://commercialobserver.com/2026/12/california-population-decline-housing/",
-     "source": "Commercial Observer"
-    },
-    {
-     "title": "Minneapolis’ City Center Office Sold for $1 Per-Square Foot",
-     "summary": "Minneapolis's City Center office tower sold for one dollar per square foot, reflecting extreme commercial real estate distress.",
-     "url": "https://commercialobserver.com/2026/12/minneapolis-city-center-office-sold-1-per-square-foot/",
-     "source": "Commercial Observer"
-    }
-   ]
+   "items": []
   },
   {
    "key": "sf",
    "title": "San Francisco",
    "items": [
     {
-     "title": "DoorDash, Uber, Amazon: ICE’s latest targets are Bay Area delivery drivers",
-     "summary": "Immigration and Customs Enforcement license plate scans are increasingly targeting Bay Area delivery drivers working for companies like DoorDash, Uber, and Amazon.",
-     "url": "https://missionlocal.org/2026/12/ice-license-plate-readers-delivery-drivers-bay-area/",
-     "source": "Mission Local"
+     "title": "The most expensive SF mansion sales of 2026",
+     "summary": "A roundup of San Francisco's priciest residential real estate deals in 2026 highlights a mansion that sold for $10 million over asking.",
+     "url": "https://sfstandard.com/2026/12/26/expensive-sf-home-mansion-sales-2026/",
+     "source": "SF Standard"
     }
    ]
   },
@@ -60,68 +47,48 @@
    "title": "Hawaii",
    "items": [
     {
-     "title": "Hawaii Gov. Green grants Christmas Eve pardons to over 10,000",
-     "summary": "Hawaii Governor Josh Green granted Christmas Eve pardons to over 10,000 people convicted of low-level drug offenses dating back to the 1970s.",
-     "url": "https://www.staradvertiser.com/2026/12/25/hawaii-news/green-grants-christmas-eve-pardons-to-over-10000/",
+     "title": "Workforce housing project near Hilo moves forward",
+     "summary": "The final environmental assessment for a proposed workforce housing project on county-owned land near Hilo found no significant impact.",
+     "url": "https://www.staradvertiser.com/2026/12/26/hawaii-news/workforce-housing-project-near-hilo-moves-forward/",
+     "source": "Star-Advertiser"
+    },
+    {
+     "title": "Namahana public charter school breaks ground in Kilauea",
+     "summary": "Namahana public charter school on Kauai celebrated a groundbreaking event to mark the launch of its future campus expansion.",
+     "url": "https://www.staradvertiser.com/2026/12/26/hawaii-news/namahana-public-charter-school-breaks-ground-in-kilauea/",
      "source": "Star-Advertiser"
     }
    ]
   }
  ],
  "sports": {
-  "date": "20261225",
+  "date": "20261226",
   "nba": {
-   "count": 5,
-   "warriors": [
-    {
-     "matchup": "Nuggets at Warriors",
-     "time": "7:30 PM",
-     "network": "ABC, ESPN",
-     "state": "pre"
-    }
-   ],
-   "national": [
-    {
-     "matchup": "Heat at Celtics",
-     "time": "11:30 AM",
-     "network": "ABC, ESPN, ERADM",
-     "state": "pre"
-    },
-    {
-     "matchup": "76ers at Lakers",
-     "time": "2:00 PM",
-     "network": "ABC, ESPN",
-     "state": "pre"
-    }
-   ]
+   "count": 8,
+   "warriors": [],
+   "national": []
   },
   "nfl": {
-   "count": 3,
+   "count": 2,
    "primetime": [
     {
-     "matchup": "Rams at Seahawks",
-     "time": "5:15 PM",
-     "network": "Fox",
+     "matchup": "Commanders at Vikings",
+     "time": "5:00 PM",
+     "network": "NFL Net",
      "state": "pre"
     }
    ],
    "all": [
     {
-     "matchup": "Packers at Bears",
-     "time": "10:00 AM",
-     "network": "Netflix",
-     "state": "in"
-    },
-    {
-     "matchup": "Bills at Broncos",
+     "matchup": "Bengals at Colts",
      "time": "1:30 PM",
-     "network": "Netflix",
+     "network": "NFL Net",
      "state": "pre"
     },
     {
-     "matchup": "Rams at Seahawks",
-     "time": "5:15 PM",
-     "network": "Fox",
+     "matchup": "Commanders at Vikings",
+     "time": "5:00 PM",
+     "network": "NFL Net",
      "state": "pre"
     }
    ]
@@ -149,19 +116,19 @@
   }
  },
  "wiki": {
-  "title": "Unser Mund sei voll Lachens, BWV 110",
-  "url": "https://en.wikipedia.org/wiki/Unser_Mund_sei_voll_Lachens%2C_BWV_110",
-  "extract": "Unser Mund sei voll Lachens, BWV 110, is a church cantata by Johann Sebastian Bach. He composed the Christmas cantata in Leipzig for Christmas Day and first performed it on 25 December 1725.",
+  "title": "Downtown Line",
+  "url": "https://en.wikipedia.org/wiki/Downtown_Line",
+  "extract": "The Downtown Line (DTL) is a rail line on the Singapore Mass Rapid Transit (MRT) system. Operated by SBS Transit, the line runs from Bukit Panjang station in the north-west of the country towards Sungei Bedok station in the east, while also making a loop around the city centre. Coloured blue on the rail map, the DTL is the fifth MRT line on the network.",
   "otd": [
    {
-    "year": 2024,
-    "text": "After the loss of aircraft systems, Azerbaijan Airlines Flight 8243 crashed near Aktau International Airport while attempting to perform an emergency landing after being hit by a Russian defense missile.",
-    "url": "https://en.wikipedia.org/wiki/Aircraft_systems"
+    "year": 2025,
+    "text": "Israel recognises Somaliland as an independent state, becoming the first country to do so.",
+    "url": "https://en.wikipedia.org/wiki/Israel%E2%80%93Somaliland_relations"
    },
    {
-    "year": 2016,
-    "text": "A Tupolev Tu-154 of the Russian Ministry of Defence crashed into the Black Sea shortly after taking off from Sochi International Airport, killing all 92 people on board.",
-    "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-154"
+    "year": 2015,
+    "text": "A violent tornado moved through several suburbs of Dallas, United States, killing ten and injuring almost 500 others.",
+    "url": "https://en.wikipedia.org/wiki/2015_Garland%E2%80%93Rowlett_tornado"
    }
   ]
  },
