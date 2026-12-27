@@ -1,43 +1,50 @@
 {
- "generated": "2026-12-26T09:58:28.985350-08:00",
+ "generated": "2026-12-27T10:24:52.098209-08:00",
  "ai": true,
  "ai_status": {
   "state": "ok",
   "detail": "gemini-3.5-flash-lite"
  },
- "overview": "Global tensions remain high as Russia hammers Kyiv following the conclusion of a holiday cease-fire negotiated by the Trump administration. In domestic news, the G.O.P. faces an economic crossroads as lawmakers navigate legislative standoffs and shifting policy priorities. No commercial real estate items were reported today. In San Francisco, real estate and business news includes a roundup of the year's most expensive mansion sales. In Hawaii, local developments include the advancement of a workforce housing project near Hilo and a charter school ground-breaking on Kauai.",
+ "overview": "Today's briefing covers key developments across global politics, San Francisco real estate, and Hawaii policy. International reports highlight escalating geopolitical tensions, including Israeli strikes on Hezbollah and military readiness concerns. Locally, San Francisco continues to navigate a housing market transformed by artificial intelligence alongside severe storm flooding. Meanwhile, Hawaii lawmakers prepare an agenda featuring military land and homestead bills, alongside discussions on campaign finance reform.",
  "sections": [
   {
    "key": "general",
    "title": "Top news",
    "items": [
     {
-     "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
-     "summary": "Russia hammered Kyiv with strikes after a holiday cease-fire negotiated by the Trump administration came to an end.",
-     "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-     "source": "NYT"
-    },
-    {
-     "title": "G.O.P. Arrives at an Economic Crossroads as Vance Makes a Populist Push",
-     "summary": "Old-school, small-government Republicans are hoping to regain influence on economic policy ahead of the 2028 presidential election.",
-     "url": "https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html",
-     "source": "NYT"
+     "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+     "summary": "The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut.",
+     "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+     "source": "NPR"
     }
    ]
   },
   {
    "key": "cre",
    "title": "Commercial real estate",
-   "items": []
+   "items": [
+    {
+     "title": "Sunday Summary: Go Ahead, Make Our Day.",
+     "summary": "The commercial real estate industry reflects on the past year with a mindset of resilience and forging ahead despite challenges.",
+     "url": "https://commercialobserver.com/2026/12/sunday-summary-last-week-december/",
+     "source": "Commercial Observer"
+    }
+   ]
   },
   {
    "key": "sf",
    "title": "San Francisco",
    "items": [
     {
-     "title": "The most expensive SF mansion sales of 2026",
-     "summary": "A roundup of San Francisco's priciest residential real estate deals in 2026 highlights a mansion that sold for $10 million over asking.",
-     "url": "https://sfstandard.com/2026/12/26/expensive-sf-home-mansion-sales-2026/",
+     "title": "The year AI turned San Francisco real estate into a national spectacle",
+     "summary": "In 2026, the country could not stop talking about San Francisco's wild housing market driven by the artificial intelligence boom.",
+     "url": "https://sfstandard.com/2026/12/27/ai-san-francisco-housing-market/",
+     "source": "SF Standard"
+    },
+    {
+     "title": "Storm and king tide flood SF streets, close Marina Boulevard, and strand a Waymo",
+     "summary": "A storm and king tide flooded San Francisco streets, closed Marina Boulevard, and stranded a Waymo vehicle.",
+     "url": "https://sfstandard.com/2026/12/26/san-francisco-storm-king-tide-flooding-marina-boulevard/",
      "source": "SF Standard"
     }
    ]
@@ -47,51 +54,45 @@
    "title": "Hawaii",
    "items": [
     {
-     "title": "Workforce housing project near Hilo moves forward",
-     "summary": "The final environmental assessment for a proposed workforce housing project on county-owned land near Hilo found no significant impact.",
-     "url": "https://www.staradvertiser.com/2026/12/26/hawaii-news/workforce-housing-project-near-hilo-moves-forward/",
-     "source": "Star-Advertiser"
+     "title": "Military Land, Money For Hawaiian Homesteads Headed For Legislature’s 2027 Agenda",
+     "summary": "Bills regarding military land, money for Hawaiian homesteads, and gambling legalization are headed for the legislature's 2027 agenda.",
+     "url": "https://www.civilbeat.org/2026/12/military-land-money-for-hawaiian-homesteads-headed-for-legislatures-2027-agenda/",
+     "source": "Civil Beat"
     },
     {
-     "title": "Namahana public charter school breaks ground in Kilauea",
-     "summary": "Namahana public charter school on Kauai celebrated a groundbreaking event to mark the launch of its future campus expansion.",
-     "url": "https://www.staradvertiser.com/2026/12/26/hawaii-news/namahana-public-charter-school-breaks-ground-in-kilauea/",
-     "source": "Star-Advertiser"
+     "title": "Beth Fukumoto: Now’s The Time For Real Hawaiʻi Campaign Finance Reform",
+     "summary": "An opinion piece argues that Hawaii should defend its corporate money ban while tightening loopholes in contractor donations.",
+     "url": "https://www.civilbeat.org/2026/12/nows-the-time-real-hawaii-campaign-finance-reform/",
+     "source": "Civil Beat"
     }
    ]
   }
  ],
  "sports": {
-  "date": "20261226",
+  "date": "20261227",
   "nba": {
-   "count": 8,
-   "warriors": [],
-   "national": []
-  },
-  "nfl": {
-   "count": 2,
-   "primetime": [
+   "count": 12,
+   "warriors": [
     {
-     "matchup": "Commanders at Vikings",
-     "time": "5:00 PM",
-     "network": "NFL Net",
+     "matchup": "Timberwolves at Warriors",
+     "time": "5:30 PM",
+     "network": "NBA League Pass, DAZN MIN",
      "state": "pre"
     }
    ],
-   "all": [
+   "national": []
+  },
+  "nfl": {
+   "count": 9,
+   "primetime": [
     {
-     "matchup": "Bengals at Colts",
-     "time": "1:30 PM",
-     "network": "NFL Net",
-     "state": "pre"
-    },
-    {
-     "matchup": "Commanders at Vikings",
-     "time": "5:00 PM",
-     "network": "NFL Net",
+     "matchup": "Jaguars at Cowboys",
+     "time": "5:20 PM",
+     "network": "NBC",
      "state": "pre"
     }
-   ]
+   ],
+   "all": []
   },
   "golf": {
    "none": false,
@@ -116,19 +117,19 @@
   }
  },
  "wiki": {
-  "title": "Downtown Line",
-  "url": "https://en.wikipedia.org/wiki/Downtown_Line",
-  "extract": "The Downtown Line (DTL) is a rail line on the Singapore Mass Rapid Transit (MRT) system. Operated by SBS Transit, the line runs from Bukit Panjang station in the north-west of the country towards Sungei Bedok station in the east, while also making a loop around the city centre. Coloured blue on the rail map, the DTL is the fifth MRT line on the network.",
+  "title": "Deadalive",
+  "url": "https://en.wikipedia.org/wiki/Deadalive",
+  "extract": "\"Deadalive\" is the fifteenth episode of the eighth season of the science fiction television series The X-Files. It was written by executive producers Chris Carter and Frank Spotnitz, and was directed by Tony Wharmby. It explores the series' alien mythology story arc. Following its North American premiere on April 1, 2001, it received a Nielsen household rating of 7.3 and was watched by 12.4 million viewers. It garnered mixed reviews; while most critics were happy with the return of actor David Duchovny, some criticized the episode's plot holes. It later won the show's last Emmy Award for Outstanding Makeup.",
   "otd": [
    {
-    "year": 2025,
-    "text": "Israel recognises Somaliland as an independent state, becoming the first country to do so.",
-    "url": "https://en.wikipedia.org/wiki/Israel%E2%80%93Somaliland_relations"
+    "year": 2024,
+    "text": "Acting president and prime minister of South Korea Han Duck-soo was impeached by the National Assembly.",
+    "url": "https://en.wikipedia.org/wiki/President_of_South_Korea"
    },
    {
-    "year": 2015,
-    "text": "A violent tornado moved through several suburbs of Dallas, United States, killing ten and injuring almost 500 others.",
-    "url": "https://en.wikipedia.org/wiki/2015_Garland%E2%80%93Rowlett_tornado"
+    "year": 2009,
+    "text": "During protests in Tehran against the recent presidential election, Iranian security forces opened fire on demonstrators.",
+    "url": "https://en.wikipedia.org/wiki/2009_Iranian_presidential_election_protests"
    }
   ]
  },
