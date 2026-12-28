@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-27T10:24:52.098209-08:00",
+ "generated": "2026-12-28T15:16:26.024903-08:00",
  "ai": true,
  "ai_status": {
   "state": "ok",
   "detail": "gemini-3.5-flash-lite"
  },
- "overview": "Today's briefing covers key developments across global politics, San Francisco real estate, and Hawaii policy. International reports highlight escalating geopolitical tensions, including Israeli strikes on Hezbollah and military readiness concerns. Locally, San Francisco continues to navigate a housing market transformed by artificial intelligence alongside severe storm flooding. Meanwhile, Hawaii lawmakers prepare an agenda featuring military land and homestead bills, alongside discussions on campaign finance reform.",
+ "overview": "President Trump's military strikes on Cuba have drawn swift condemnations from Congress and world leaders, setting up a fresh battle over presidential war powers. In commercial real estate, self-storage construction across the United States dropped by sixteen percent in the second consecutive yearly slowdown. Meanwhile, San Francisco is bracing for back-to-back storms bringing heavy rain and potential flood watches through New Year's Day. In Hawaii, residents face hazardous natural conditions including massive surf and a Kilauea ashfall advisory alongside ongoing local governance developments.",
  "sections": [
   {
    "key": "general",
    "title": "Top news",
    "items": [
     {
-     "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
-     "summary": "The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut.",
-     "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
-     "source": "NPR"
+     "title": "Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress",
+     "summary": "The military operation against Cuba, undertaken without congressional authorization, sets up another fight over presidential war powers just days before Democrats take control.",
+     "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html",
+     "source": "NYT"
     }
    ]
   },
@@ -24,9 +24,9 @@
    "title": "Commercial real estate",
    "items": [
     {
-     "title": "Sunday Summary: Go Ahead, Make Our Day.",
-     "summary": "The commercial real estate industry reflects on the past year with a mindset of resilience and forging ahead despite challenges.",
-     "url": "https://commercialobserver.com/2026/12/sunday-summary-last-week-december/",
+     "title": "U.S. Self-Storage Construction Drops 16%",
+     "summary": "Self-storage development in the United States fell by 16 percent in 2026, marking the second consecutive yearly slowdown according to a StorageCafe report.",
+     "url": "https://commercialobserver.com/2026/12/national-self-storage-construction/",
      "source": "Commercial Observer"
     }
    ]
@@ -36,15 +36,9 @@
    "title": "San Francisco",
    "items": [
     {
-     "title": "The year AI turned San Francisco real estate into a national spectacle",
-     "summary": "In 2026, the country could not stop talking about San Francisco's wild housing market driven by the artificial intelligence boom.",
-     "url": "https://sfstandard.com/2026/12/27/ai-san-francisco-housing-market/",
-     "source": "SF Standard"
-    },
-    {
-     "title": "Storm and king tide flood SF streets, close Marina Boulevard, and strand a Waymo",
-     "summary": "A storm and king tide flooded San Francisco streets, closed Marina Boulevard, and stranded a Waymo vehicle.",
-     "url": "https://sfstandard.com/2026/12/26/san-francisco-storm-king-tide-flooding-marina-boulevard/",
+     "title": "San Francisco braces for back-to-back storms through New Year’s Day",
+     "summary": "San Francisco is under a flood watch from Tuesday to early Saturday with gusts of up to 60 mph possible as back-to-back storms arrive.",
+     "url": "https://sfstandard.com/2026/12/27/san-francisco-storm-forecast-flood-watch-new-years/",
      "source": "SF Standard"
     }
    ]
@@ -54,45 +48,59 @@
    "title": "Hawaii",
    "items": [
     {
-     "title": "Military Land, Money For Hawaiian Homesteads Headed For Legislature’s 2027 Agenda",
-     "summary": "Bills regarding military land, money for Hawaiian homesteads, and gambling legalization are headed for the legislature's 2027 agenda.",
-     "url": "https://www.civilbeat.org/2026/12/military-land-money-for-hawaiian-homesteads-headed-for-legislatures-2027-agenda/",
-     "source": "Civil Beat"
-    },
-    {
-     "title": "Beth Fukumoto: Now’s The Time For Real Hawaiʻi Campaign Finance Reform",
-     "summary": "An opinion piece argues that Hawaii should defend its corporate money ban while tightening loopholes in contractor donations.",
-     "url": "https://www.civilbeat.org/2026/12/nows-the-time-real-hawaii-campaign-finance-reform/",
-     "source": "Civil Beat"
+     "title": "Hawaii faces 35-foot surf, ashfall, wind advisories",
+     "summary": "A powerful northwest swell, Kilauea ashfall advisory, and gusty tradewinds are bringing hazardous conditions across Hawaii today.",
+     "url": "https://www.staradvertiser.com/2026/12/28/breaking-news/hawaii-faces-35-foot-surf-ashfall-wind-advisories/",
+     "source": "Star-Advertiser"
     }
    ]
   }
  ],
  "sports": {
-  "date": "20261227",
+  "date": "20261228",
   "nba": {
-   "count": 12,
+   "count": 4,
    "warriors": [
     {
-     "matchup": "Timberwolves at Warriors",
-     "time": "5:30 PM",
-     "network": "NBA League Pass, DAZN MIN",
+     "matchup": "Warriors at Suns",
+     "time": "6:00 PM",
+     "network": "NBA League Pass, Arizona's Family CBS5, Suns Live, KPHE, KPHO",
      "state": "pre"
     }
    ],
-   "national": []
-  },
-  "nfl": {
-   "count": 9,
-   "primetime": [
+   "national": [
     {
-     "matchup": "Jaguars at Cowboys",
-     "time": "5:20 PM",
+     "matchup": "Cavaliers at Celtics",
+     "time": "5:00 PM",
      "network": "NBC",
      "state": "pre"
+    },
+    {
+     "matchup": "Timberwolves at Nuggets",
+     "time": "7:30 PM",
+     "network": "NBC, DAZN MIN",
+     "state": "pre"
+    }
+   ]
+  },
+  "nfl": {
+   "count": 1,
+   "primetime": [
+    {
+     "matchup": "Giants at Lions",
+     "time": "5:15 PM",
+     "network": "ESPN, ABC",
+     "state": "pre"
     }
    ],
-   "all": []
+   "all": [
+    {
+     "matchup": "Giants at Lions",
+     "time": "5:15 PM",
+     "network": "ESPN, ABC",
+     "state": "pre"
+    }
+   ]
   },
   "golf": {
    "none": false,
@@ -117,19 +125,19 @@
   }
  },
  "wiki": {
-  "title": "Deadalive",
-  "url": "https://en.wikipedia.org/wiki/Deadalive",
-  "extract": "\"Deadalive\" is the fifteenth episode of the eighth season of the science fiction television series The X-Files. It was written by executive producers Chris Carter and Frank Spotnitz, and was directed by Tony Wharmby. It explores the series' alien mythology story arc. Following its North American premiere on April 1, 2001, it received a Nielsen household rating of 7.3 and was watched by 12.4 million viewers. It garnered mixed reviews; while most critics were happy with the return of actor David Duchovny, some criticized the episode's plot holes. It later won the show's last Emmy Award for Outstanding Makeup.",
+  "title": "Ice core",
+  "url": "https://en.wikipedia.org/wiki/Ice_core",
+  "extract": "An ice core is a core sample that is typically removed from an ice sheet or a high mountain glacier. Since the ice forms from the incremental buildup of annual layers of snow, lower layers are older than upper ones, and an ice core contains ice formed over a range of years. Cores are drilled with hand augers or powered drills; they can reach depths of over 3,400 m (11,200 ft), and contain ice up to 800,000 years old.",
   "otd": [
    {
-    "year": 2024,
-    "text": "Acting president and prime minister of South Korea Han Duck-soo was impeached by the National Assembly.",
-    "url": "https://en.wikipedia.org/wiki/President_of_South_Korea"
+    "year": 2018,
+    "text": "Netflix released Black Mirror: Bandersnatch, its first interactive content for adults.",
+    "url": "https://en.wikipedia.org/wiki/Netflix"
    },
    {
-    "year": 2009,
-    "text": "During protests in Tehran against the recent presidential election, Iranian security forces opened fire on demonstrators.",
-    "url": "https://en.wikipedia.org/wiki/2009_Iranian_presidential_election_protests"
+    "year": 2014,
+    "text": "Indonesia AirAsia Flight 8501 crashed into the Java Sea after the pilots mishandled a non-critical error in the cockpit, which resulted in all 162 people on board being killed in the crash.",
+    "url": "https://en.wikipedia.org/wiki/Indonesia_AirAsia_Flight_8501"
    }
   ]
  },
