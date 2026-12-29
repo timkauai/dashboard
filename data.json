@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-28T15:16:26.024903-08:00",
+ "generated": "2026-12-29T12:41:41.862448-08:00",
  "ai": true,
  "ai_status": {
   "state": "ok",
   "detail": "gemini-3.5-flash-lite"
  },
- "overview": "President Trump's military strikes on Cuba have drawn swift condemnations from Congress and world leaders, setting up a fresh battle over presidential war powers. In commercial real estate, self-storage construction across the United States dropped by sixteen percent in the second consecutive yearly slowdown. Meanwhile, San Francisco is bracing for back-to-back storms bringing heavy rain and potential flood watches through New Year's Day. In Hawaii, residents face hazardous natural conditions including massive surf and a Kilauea ashfall advisory alongside ongoing local governance developments.",
+ "overview": "Recent international developments include intense UN criticism following U.S. military strikes on a naval facility in Havana, Cuba, drawing strong condemnation from Hawaii lawmakers. Meanwhile, the Bay Area is bracing for a powerful incoming storm that threatens widespread flooding and power outages. Commercial real estate activity features significant transactions, including an industrial park acquisition in Southern California. In Hawaii, law enforcement agencies are ramping up enforcement and utilizing drones ahead of New Year celebrations.",
  "sections": [
   {
    "key": "general",
    "title": "Top news",
    "items": [
     {
-     "title": "Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress",
-     "summary": "The military operation against Cuba, undertaken without congressional authorization, sets up another fight over presidential war powers just days before Democrats take control.",
-     "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html",
-     "source": "NYT"
+     "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+     "summary": "UN Secretary General António Guterres accused the US of breaching international law with a strike on Cuba, which drew fierce criticism from China and Russia.",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC"
     }
    ]
   },
@@ -24,9 +24,9 @@
    "title": "Commercial real estate",
    "items": [
     {
-     "title": "U.S. Self-Storage Construction Drops 16%",
-     "summary": "Self-storage development in the United States fell by 16 percent in 2026, marking the second consecutive yearly slowdown according to a StorageCafe report.",
-     "url": "https://commercialobserver.com/2026/12/national-self-storage-construction/",
+     "title": "Mosaic Industrial Buys Orange County Business Park From Koll for $55M",
+     "summary": "Mosaic Industrial has acquired a 154,744-square-foot industrial, flex and office property in Irvine, California, from the Koll Company for $54.5 million.",
+     "url": "https://commercialobserver.com/2026/12/mosaic-industrial-california-koll/",
      "source": "Commercial Observer"
     }
    ]
@@ -36,9 +36,9 @@
    "title": "San Francisco",
    "items": [
     {
-     "title": "San Francisco braces for back-to-back storms through New Year’s Day",
-     "summary": "San Francisco is under a flood watch from Tuesday to early Saturday with gusts of up to 60 mph possible as back-to-back storms arrive.",
-     "url": "https://sfstandard.com/2026/12/27/san-francisco-storm-forecast-flood-watch-new-years/",
+     "title": "Powerful storm to lash Bay Area, threatening flooding and widespread power outages",
+     "summary": "A powerful storm is set to lash the Bay Area, threatening flooding and widespread power outages.",
+     "url": "https://sfstandard.com/2026/12/29/powerful-storm-lash-bay-area-threatening-flooding-widespread-power-outages/",
      "source": "SF Standard"
     }
    ]
@@ -48,59 +48,38 @@
    "title": "Hawaii",
    "items": [
     {
-     "title": "Hawaii faces 35-foot surf, ashfall, wind advisories",
-     "summary": "A powerful northwest swell, Kilauea ashfall advisory, and gusty tradewinds are bringing hazardous conditions across Hawaii today.",
-     "url": "https://www.staradvertiser.com/2026/12/28/breaking-news/hawaii-faces-35-foot-surf-ashfall-wind-advisories/",
+     "title": "Police make fireworks arrests as NYE crackdown ramps up",
+     "summary": "County, state and federal law enforcement agencies are teaming up with drones and dogs to crack down on illegal fireworks ahead of New Year's Eve.",
+     "url": "https://www.staradvertiser.com/2026/12/29/hawaii-news/police-make-fireworks-arrests-as-nye-crackdown-ramps-up/",
      "source": "Star-Advertiser"
     }
    ]
   }
  ],
  "sports": {
-  "date": "20261228",
+  "date": "20261229",
   "nba": {
-   "count": 4,
-   "warriors": [
-    {
-     "matchup": "Warriors at Suns",
-     "time": "6:00 PM",
-     "network": "NBA League Pass, Arizona's Family CBS5, Suns Live, KPHE, KPHO",
-     "state": "pre"
-    }
-   ],
+   "count": 9,
+   "warriors": [],
    "national": [
     {
-     "matchup": "Cavaliers at Celtics",
+     "matchup": "Heat at Mavericks",
      "time": "5:00 PM",
      "network": "NBC",
      "state": "pre"
     },
     {
-     "matchup": "Timberwolves at Nuggets",
+     "matchup": "Rockets at Lakers",
      "time": "7:30 PM",
-     "network": "NBC, DAZN MIN",
+     "network": "NBC, Spectrum Sports Net, Spectrum Sports Net +",
      "state": "pre"
     }
    ]
   },
   "nfl": {
-   "count": 1,
-   "primetime": [
-    {
-     "matchup": "Giants at Lions",
-     "time": "5:15 PM",
-     "network": "ESPN, ABC",
-     "state": "pre"
-    }
-   ],
-   "all": [
-    {
-     "matchup": "Giants at Lions",
-     "time": "5:15 PM",
-     "network": "ESPN, ABC",
-     "state": "pre"
-    }
-   ]
+   "count": 0,
+   "primetime": [],
+   "all": []
   },
   "golf": {
    "none": false,
@@ -125,19 +104,19 @@
   }
  },
  "wiki": {
-  "title": "Ice core",
-  "url": "https://en.wikipedia.org/wiki/Ice_core",
-  "extract": "An ice core is a core sample that is typically removed from an ice sheet or a high mountain glacier. Since the ice forms from the incremental buildup of annual layers of snow, lower layers are older than upper ones, and an ice core contains ice formed over a range of years. Cores are drilled with hand augers or powered drills; they can reach depths of over 3,400 m (11,200 ft), and contain ice up to 800,000 years old.",
+  "title": "The Hand That Signed the Paper",
+  "url": "https://en.wikipedia.org/wiki/The_Hand_That_Signed_the_Paper",
+  "extract": "The Hand That Signed the Paper is a 1994 novel and literary hoax. It was written by Helen Darville, and was published under the name Helen Demidenko. The novel tells the story of a Ukrainian family that collaborated with Nazi Germany during the Holocaust. While the novel initially received a positive reception and was the 1995 winner of Australia's top literary prize, the Miles Franklin Award, it eventually became the subject of a heated debate—first over accusations of antisemitism, followed by the revelation that Darville had adopted a false identity to imply that the novel was based on her own family history.",
   "otd": [
    {
-    "year": 2018,
-    "text": "Netflix released Black Mirror: Bandersnatch, its first interactive content for adults.",
-    "url": "https://en.wikipedia.org/wiki/Netflix"
+    "year": 2024,
+    "text": "Jeju Air Flight 2216 crashed at Muan International Airport while attempting to perform a belly-landing after losing engine thrust to a flock of Baikal teal.",
+    "url": "https://en.wikipedia.org/wiki/Jeju_Air_Flight_2216"
    },
    {
-    "year": 2014,
-    "text": "Indonesia AirAsia Flight 8501 crashed into the Java Sea after the pilots mishandled a non-critical error in the cockpit, which resulted in all 162 people on board being killed in the crash.",
-    "url": "https://en.wikipedia.org/wiki/Indonesia_AirAsia_Flight_8501"
+    "year": 1975,
+    "text": "Planted by unknown perpetrators, a bomb exploded (aftermath pictured) at LaGuardia Airport in New York City, killing 11 people and seriously injuring 74 others.",
+    "url": "https://en.wikipedia.org/wiki/1975_LaGuardia_Airport_bombing"
    }
   ]
  },
