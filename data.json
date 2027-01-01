@@ -1,26 +1,20 @@
 {
- "generated": "2026-12-31T12:28:07.949721-08:00",
+ "generated": "2027-01-01T12:45:23.937610-08:00",
  "ai": true,
  "ai_status": {
   "state": "ok",
   "detail": "gemini-3.5-flash-lite"
  },
- "overview": "Global markets and economic updates highlight a changing landscape as stock investors navigate shifting assumptions for the year and oil prices react to geopolitical tensions. In commercial real estate, persistent higher-for-longer interest rates mean professionals anticipate a busy year ahead with lenders handling distressed properties. Locally, San Francisco rings in the new year under a flood watch with storms continuing into January, while artificial intelligence continues to reshape the commercial real estate market. In Hawaii, Kauai offers a success story regarding indigenous power and locked-in low electricity rates for families.",
+ "overview": "As the new year begins, international tensions and trade policy updates make headlines alongside domestic legal shifts taking effect nationwide. Commercial real estate professionals anticipate a busy year ahead amid persisting higher-for-longer interest rates and shifting market dynamics. In San Francisco, the Bay Area rings in the new year under a flood watch with storms expected to continue. Meanwhile, Hawaii state laws taking effect for the new year include measures addressing housing, taxes, and privacy.",
  "sections": [
   {
    "key": "general",
    "title": "Top news",
    "items": [
     {
-     "title": "Stock Investors Survived 2026, but Few of Their Early Assumptions Did",
-     "summary": "Entering the final trading day, the S&P 500 is up 7 percent for the year after nearly ending in the red due to shifting A.I. trade doubts.",
-     "url": "https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html",
-     "source": "NYT"
-    },
-    {
-     "title": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll",
-     "summary": "Reports that President Trump is considering resuming attacks have jolted oil traders and caused a jump in oil prices.",
-     "url": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
+     "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+     "summary": "The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran as President Trump considers strikes.",
+     "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
      "source": "NYT"
     }
    ]
@@ -31,14 +25,8 @@
    "items": [
     {
      "title": "Commercial Real Estate in 2027: It’s Going to Be Busy",
-     "summary": "Commercial real estate professionals anticipate a busy 2027 as higher-for-longer interest rates persist and lenders play hardball with distressed properties.",
+     "summary": "Commercial real estate professionals anticipate a busy year as higher-for-longer interest rates persist and lenders deal with distressed properties.",
      "url": "https://commercialobserver.com/2026/12/commercial-real-estate-2027-deals-distress-financing/",
-     "source": "Commercial Observer"
-    },
-    {
-     "title": "Westfield Buys Remaining Stake in L.A.’s Westfield Topanga Mall for $392M",
-     "summary": "Westfield Group acquired its joint venture partner's remaining 45 percent stake in Los Angeles's Westfield Topanga Mall for $392 million.",
-     "url": "https://commercialobserver.com/2026/12/westfield-stake-in-la-westfield-topanga/",
      "source": "Commercial Observer"
     }
    ]
@@ -49,14 +37,8 @@
    "items": [
     {
      "title": "Bay Area rings in 2027 under flood watch as more rain arrives",
-     "summary": "The Bay Area is ringing in 2027 under a flood watch as storms arrive and are likely to continue into mid-January.",
+     "summary": "The Bay Area rings in 2027 under a flood watch as storms arrive, with rainy weather expected to continue into mid-January.",
      "url": "https://sfstandard.com/2026/12/31/bay-area-rings-2027-flood-watch-as-rain-arrives/",
-     "source": "SF Standard"
-    },
-    {
-     "title": "New money, old problems: How AI reshaped commercial real estate",
-     "summary": "Out-of-town newcomers are buying landmarks and developers are breaking ground as AI reshapes San Francisco commercial real estate.",
-     "url": "https://sfstandard.com/2026/12/31/san-francisco-commercial-real-estate-ai-boom-year-in-review/",
      "source": "SF Standard"
     }
    ]
@@ -66,89 +48,49 @@
    "title": "Hawaii",
    "items": [
     {
-     "title": "Olin Lagon: How Kauaʻi Went From Highest To Lowest Power Rates",
-     "summary": "Kauai ohana have a success story to tell about buying more indigenous power and locking in low electricity prices for decades.",
-     "url": "https://www.civilbeat.org/2026/12/how-did-kauai-go-from-highest-to-lowest-power-rates/",
-     "source": "Civil Beat"
-    },
-    {
-     "title": "Paid Family Leave Could Stall Again Despite Decades-Long Campaign",
-     "summary": "The delay of two studies could hamper ongoing legislative efforts to give Hawaii residents paid family leave.",
-     "url": "https://www.civilbeat.org/2026/12/paid-family-leave-could-stall-again-despite-decades-long-campaign/",
+     "title": "Resisting ICE — One Of Several New Hawaiʻi Laws",
+     "summary": "Over 20 new acts go into effect with the new year in Hawaii, including measures on housing, taxes, privacy, health, vehicles, elections and regulation.",
+     "url": "https://www.civilbeat.org/2027/01/resisting-ice-one-of-several-new-hawaii-laws-in-effect/",
      "source": "Civil Beat"
     }
    ]
   }
  ],
  "sports": {
-  "date": "20261231",
+  "date": "20270101",
   "nba": {
-   "count": 9,
+   "count": 6,
    "warriors": [],
-   "national": [
-    {
-     "matchup": "Nuggets at Timberwolves",
-     "time": "1:00 PM",
-     "network": "Prime Video",
-     "state": "pre"
-    }
-   ]
+   "national": []
   },
   "nfl": {
-   "count": 1,
-   "primetime": [
-    {
-     "matchup": "Ravens at Bengals",
-     "time": "5:15 PM",
-     "network": "Prime Video",
-     "state": "pre"
-    }
-   ],
-   "all": [
-    {
-     "matchup": "Ravens at Bengals",
-     "time": "5:15 PM",
-     "network": "Prime Video",
-     "state": "pre"
-    }
-   ]
+   "count": 0,
+   "primetime": [],
+   "all": []
   },
   "golf": {
    "none": false,
-   "name": "PGA Tour Q-School presented by Korn Ferry",
-   "state": "post",
+   "name": "The American Express",
+   "state": "pre",
    "detail": "",
-   "start": "Wed Dec 9",
-   "leaders": [
-    {
-     "name": "Rico Hoey",
-     "score": "-14"
-    },
-    {
-     "name": "Adrien Dumont de Chassart",
-     "score": "-13"
-    },
-    {
-     "name": "Matthew Watkins",
-     "score": "-11"
-    }
-   ]
+   "start": "Wed Jan 20",
+   "leaders": []
   }
  },
  "wiki": {
-  "title": "U.S. Route 31 in Michigan",
-  "url": "https://en.wikipedia.org/wiki/U.S._Route_31_in_Michigan",
-  "extract": "US Highway 31 (US 31) is a part of the United States Numbered Highway System that runs from Alabama to the northern tip of the Lower Peninsula of the US state of Michigan. In Michigan, it is a state trunkline highway that runs along the western portion of the Lower Peninsula, from the Indiana–Michigan state line at Bertrand Township north to its terminus at Interstate 75 (I-75) south of Mackinaw City. Along its 355.2-mile-long (571.6 km) route, US 31 follows the Michigan section of the St. Joseph Valley Parkway as well as other freeways and divided highways northward to Ludington. North of there, the trunkline is a rural undivided highway through the Northern Michigan tourist destinations of Traverse City and Petoskey before terminating south of Mackinaw City. Along its route, US 31 has been dedicated in memory of a few different organizations, and sections of it carry the Lake Michigan Circle Tour (LMCT) moniker. Four bridges used by the highway have been recognized for their historic character as well.",
+  "title": "York Park",
+  "url": "https://en.wikipedia.org/wiki/York_Park",
+  "extract": "York Park is an oval-shaped stadium located in the Inveresk and York Park Precinct in Launceston, Tasmania, Australia. The stadium is primarily used as an Australian rules football ground and hosts regular matches in the Australian Football League (AFL). The stadium will become the shared home ground of the Tasmania Football Club, upon their accession to the AFL in 2028. It is also the home ground of the North Launceston Football Club in the Northern Tasmanian Football Association (NTFA).",
   "otd": [
    {
-    "year": 2006,
-    "text": "War in Somalia: Transitional Federal Government forces attacked the last stronghold of the Islamic Courts Union in the town of Jilib.",
-    "url": "https://en.wikipedia.org/wiki/War_in_Somalia_(2006%E2%80%932009)"
+    "year": 2019,
+    "text": "The NASA space probe New Horizons flew by the trans-Neptunian object Arrokoth, making it the farthest object visited by a spacecraft.",
+    "url": "https://en.wikipedia.org/wiki/NASA"
    },
    {
-    "year": 1999,
-    "text": "Russian prime minister Vladimir Putin became acting president upon President Boris Yeltsin's unexpected resignation.",
-    "url": "https://en.wikipedia.org/wiki/Vladimir_Putin"
+    "year": 2017,
+    "text": "An attack on a nightclub in Istanbul, Turkey, during New Year's celebrations, killed 39 people and injured 79 others.",
+    "url": "https://en.wikipedia.org/wiki/Istanbul_nightclub_shooting"
    }
   ]
  },
